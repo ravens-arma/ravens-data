@@ -483,6 +483,69 @@
      "world_load_ms": 200.7
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.8",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "5C9691EA7FD7A79F",
+     "name": "KunarProvince",
+     "version": "1.0.51"
+    },
+    {
+     "guid": "60B524F7A5AE96A8",
+     "name": "ArmaTerrainCore",
+     "version": "1.1.10"
+    },
+    {
+     "guid": "69EAC5DC179C48C8",
+     "name": "Silence - PVE Remix Mod",
+     "version": "1.1.106"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 56,
+    "classes": 137,
+    "static_kb": 606,
+    "functions_types": 132,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 7,
+    "classes": 16,
+    "static_kb": 24,
+    "functions_types": 10,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 59,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-17",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.27",
+     "values": {
+      "script_files": 56,
+      "classes": 137,
+      "static_kb": 606,
+      "functions_types": 132,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 7,
+      "classes": 16,
+      "static_kb": 24,
+      "functions_types": 10,
+      "static_initializers": 0
+     },
+     "compile_ms": 33,
+     "world_load_ms": 853.8
+    }
+   ]
   }
  ]
 }

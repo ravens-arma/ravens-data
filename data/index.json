@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 44,
+  "submissions": 45,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -2987,6 +2987,42 @@
   "ci": true
  },
  {
+  "guid": "69054D896595F18D",
+  "name": "Ambient Middle East Civilians",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.8.0.10",
+  "needs": [
+   {
+    "guid": "64CEC8E005828E5D",
+    "name": "Middle East Insurgents",
+    "version": "1.3.6"
+   },
+   {
+    "guid": "68D8F6DC0619FF94",
+    "name": "Ambient Civilians",
+    "version": "1.0.24"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 21,
+   "classes": 60,
+   "static_kb": 135,
+   "functions_types": 23,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6266DCA9193C705E",
   "name": "Anizay",
   "game_version": "1.9.0.42",
@@ -3444,6 +3480,42 @@
   ],
   "status": "submitted",
   "submissions": 2,
+  "values": {
+   "script_files": 64,
+   "classes": 125,
+   "static_kb": 626,
+   "functions_types": 124,
+   "static_initializers": 140
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 2,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "695F3EBA39E5AC0F",
+  "name": "BFS - Custom Player Names CSI",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.4",
+  "built_for": "1.9.0.37",
+  "needs": [
+   {
+    "guid": "5B0D1E4380971EBD",
+    "name": "COALITION Squad Interface",
+    "version": "1.9.14"
+   },
+   {
+    "guid": "695CF766C1D378B4",
+    "name": "BFS - Custom Player Names",
+    "version": "0.0.5"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
   "values": {
    "script_files": 64,
    "classes": 125,
@@ -3979,7 +4051,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 31,
    "classes": 45,
@@ -4216,7 +4288,7 @@
   "mod_version": "1.0.8",
   "built_for": "1.7.0.49",
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -4343,7 +4415,7 @@
   "mod_version": "1.0.15",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 3,
+  "submissions": 4,
   "values": {
    "script_files": 60,
    "classes": 159,
@@ -4488,6 +4560,30 @@
   "ci": true
  },
  {
+  "guid": "5B0D1E4380971EBD",
+  "name": "COALITION Squad Interface",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.9.14",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 53,
+   "classes": 111,
+   "static_kb": 588,
+   "functions_types": 116,
+   "static_initializers": 140
+  },
+  "own": {
+   "script_files": 53,
+   "classes": 111,
+   "static_kb": 588,
+   "functions_types": 116,
+   "static_initializers": 140
+  },
+  "ci": true
+ },
+ {
   "guid": "60926835F4A7B0CA",
   "name": "COE2",
   "game_version": "1.9.0.42",
@@ -4523,6 +4619,47 @@
    "script_files": 87,
    "classes": 125,
    "static_kb": 278,
+   "functions_types": 60,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
+  "guid": "60926835F4A7B0CA",
+  "name": "COE2",
+  "game_version": "1.9.0.42",
+  "mod_version": "2.3.6",
+  "built_for": "1.9.0.37",
+  "needs": [
+   {
+    "guid": "5ED61DC0AFE17E8E",
+    "name": "Kex Scenario Core",
+    "version": "0.4.45"
+   },
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.44"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 318,
+   "classes": 511,
+   "static_kb": 801,
+   "functions_types": 167,
+   "static_initializers": 21
+  },
+  "own": {
+   "script_files": 87,
+   "classes": 125,
+   "static_kb": 279,
    "functions_types": 60,
    "static_initializers": 1
   },
@@ -4585,6 +4722,52 @@
    "script_files": 2,
    "classes": 5,
    "static_kb": 32,
+   "functions_types": 7,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "B8F3C9A26D147E50",
+  "name": "COE2 Building Presence",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "built_for": "1.8.0.13",
+  "needs": [
+   {
+    "guid": "5ED61DC0AFE17E8E",
+    "name": "Kex Scenario Core",
+    "version": "0.4.45"
+   },
+   {
+    "guid": "60926835F4A7B0CA",
+    "name": "COE2",
+    "version": "2.3.6"
+   },
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.44"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 320,
+   "classes": 516,
+   "static_kb": 832,
+   "functions_types": 174,
+   "static_initializers": 21
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 5,
+   "static_kb": 31,
    "functions_types": 7,
    "static_initializers": 0
   },
@@ -5004,6 +5187,57 @@
   "ci": true
  },
  {
+  "guid": "6A935A70063F13E8",
+  "name": "COE2 x Deko Hacking",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.22",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5ED61DC0AFE17E8E",
+    "name": "Kex Scenario Core",
+    "version": "0.4.45"
+   },
+   {
+    "guid": "60926835F4A7B0CA",
+    "name": "COE2",
+    "version": "2.3.6"
+   },
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "6A89697B0864AC36",
+    "name": "Deko Hacking",
+    "version": "1.0.65"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 442,
+   "classes": 926,
+   "static_kb": 2226,
+   "functions_types": 491,
+   "static_initializers": 31
+  },
+  "own": {
+   "script_files": 25,
+   "classes": 111,
+   "static_kb": 360,
+   "functions_types": 89,
+   "static_initializers": 2
+  },
+  "ci": true
+ },
+ {
   "guid": "68FCF11534562F2E",
   "name": "Competent AI driving",
   "game_version": "1.9.0.42",
@@ -5082,7 +5316,7 @@
   "mod_version": "1.2.0",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 45,
    "classes": 313,
@@ -5119,6 +5353,30 @@
    "classes": 184,
    "static_kb": 1107,
    "functions_types": 189,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6A4F3EF9908A604F",
+  "name": "Congos Tactical Graphics",
+  "game_version": "1.9.0.42",
+  "mod_version": "3.2.0",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 43,
+   "classes": 160,
+   "static_kb": 968,
+   "functions_types": 175,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 43,
+   "classes": 160,
+   "static_kb": 968,
+   "functions_types": 175,
    "static_initializers": 0
   },
   "ci": true
@@ -5509,6 +5767,42 @@
   "ci": true
  },
  {
+  "guid": "6AC31403A357B39A",
+  "name": "Dead Body Drag",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "built_for": "1.8.0.13",
+  "needs": [
+   {
+    "guid": "65AD7C379CBD394D",
+    "name": "ACE Carrying Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.44"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 131,
+   "classes": 214,
+   "static_kb": 289,
+   "functions_types": 64,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 8,
+   "static_kb": 17,
+   "functions_types": 5,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "69D4B8A05C764676",
   "name": "Death sound effect",
   "game_version": "1.9.0.42",
@@ -5652,6 +5946,30 @@
   "ci": true
  },
  {
+  "guid": "6A89697B0864AC36",
+  "name": "Deko Hacking",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.65",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 99,
+   "classes": 304,
+   "static_kb": 1065,
+   "functions_types": 240,
+   "static_initializers": 8
+  },
+  "own": {
+   "script_files": 99,
+   "classes": 304,
+   "static_kb": 1065,
+   "functions_types": 240,
+   "static_initializers": 8
+  },
+  "ci": true
+ },
+ {
   "guid": "6A53544AB569AFF1",
   "name": "DEVO Discord Status",
   "game_version": "1.9.0.42",
@@ -5778,7 +6096,7 @@
   "mod_version": "1.0.6",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 5,
+  "submissions": 6,
   "values": {
    "script_files": 38,
    "classes": 175,
@@ -5929,7 +6247,7 @@
   "mod_version": "1.10.0",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 24,
    "classes": 32,
@@ -6481,7 +6799,7 @@
   "mod_version": "1.7.2",
   "built_for": "1.8.0.10",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 7,
    "classes": 8,
@@ -6625,7 +6943,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 5,
+  "submissions": 6,
   "values": {
    "script_files": 36,
    "classes": 55,
@@ -6769,7 +7087,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 3,
+  "submissions": 4,
   "values": {
    "script_files": 33,
    "classes": 99,
@@ -7013,7 +7331,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 3,
+  "submissions": 4,
   "values": {
    "script_files": 40,
    "classes": 120,
@@ -7099,7 +7417,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 5,
+  "submissions": 6,
   "values": {
    "script_files": 33,
    "classes": 99,
@@ -7223,7 +7541,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 3,
+  "submissions": 4,
   "values": {
    "script_files": 35,
    "classes": 101,
@@ -7431,7 +7749,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 40,
    "classes": 116,
@@ -7936,7 +8254,7 @@
   "mod_version": "1.9.1",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 3,
+  "submissions": 4,
   "values": {
    "script_files": 12,
    "classes": 14,
@@ -8063,7 +8381,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 2,
    "classes": 6,
@@ -8625,6 +8943,30 @@
   "ci": true
  },
  {
+  "guid": "64CEC8E005828E5D",
+  "name": "Middle East Insurgents",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.3.6",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 6,
+   "classes": 9,
+   "static_kb": 13,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 6,
+   "classes": 9,
+   "static_kb": 13,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "247A115D8642F189",
   "name": "Middle Eastern Irregulars",
   "game_version": "1.9.0.42",
@@ -8660,6 +9002,42 @@
   ],
   "status": "submitted",
   "submissions": 3,
+  "values": {
+   "script_files": 7,
+   "classes": 16,
+   "static_kb": 42,
+   "functions_types": 8,
+   "static_initializers": 77
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 7,
+   "static_kb": 29,
+   "functions_types": 6,
+   "static_initializers": 77
+  },
+  "ci": true
+ },
+ {
+  "guid": "247A115D8642F189",
+  "name": "Middle Eastern Irregulars",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "built_for": "1.8.0.13",
+  "needs": [
+   {
+    "guid": "2E9A9A2776A918B1",
+    "name": "Arabic Voices",
+    "version": "1.0.0"
+   },
+   {
+    "guid": "64CEC8E005828E5D",
+    "name": "Middle East Insurgents",
+    "version": "1.3.6"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
   "values": {
    "script_files": 7,
    "classes": 16,
@@ -9304,7 +9682,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 30,
    "classes": 56,
@@ -9352,7 +9730,7 @@
   "mod_version": "1.0.3",
   "built_for": "1.9.0.47",
   "status": "submitted",
-  "submissions": 6,
+  "submissions": 7,
   "values": {
    "script_files": 6,
    "classes": 9,
@@ -9474,7 +9852,7 @@
   "mod_version": "1.9.9",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 3,
+  "submissions": 4,
   "values": {
    "script_files": 77,
    "classes": 186,
@@ -9510,7 +9888,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 43,
    "classes": 58,
@@ -10198,7 +10576,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 4,
+  "submissions": 5,
   "values": {
    "script_files": 552,
    "classes": 1282,
@@ -11190,6 +11568,207 @@
   "ci": true
  },
  {
+  "guid": "69AF0C354A786ED3",
+  "name": "SFD NATO_BUNDESWEHR",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.15",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "3B8081D9CAD979D2",
+    "name": "WCS_RHS_Scopes",
+    "version": "9.1.1"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "59673B087BFF710C",
+    "name": "Bundeswehr Mod",
+    "version": "0.3.0"
+   },
+   {
+    "guid": "5D0551624969C92E",
+    "name": "Zeliks Character",
+    "version": "1.1.21"
+   },
+   {
+    "guid": "5E8CA06EE59E7F13",
+    "name": "Prontos Brit Kit",
+    "version": "1.2.66"
+   },
+   {
+    "guid": "606B100247F5C709",
+    "name": "Bacon Loadout Editor",
+    "version": "1.9.0"
+   },
+   {
+    "guid": "607890C143259412",
+    "name": "Bundeswehr Equipment - Stable",
+    "version": "3.0.0"
+   },
+   {
+    "guid": "6152CB0BD0684837",
+    "name": "WCS_Clothing",
+    "version": "9.1.1"
+   },
+   {
+    "guid": "615806DC6C57AF02",
+    "name": "WCS_NATO",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "615818DA7C0343FD",
+    "name": "WCS_RU",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "616D46068078051D",
+    "name": "IR Laser Light Show",
+    "version": "0.1.15"
+   },
+   {
+    "guid": "61C74A8B647617DA",
+    "name": "WCS_Attachments",
+    "version": "9.1.1"
+   },
+   {
+    "guid": "624702ECDEC10628",
+    "name": "Prontos L403A1",
+    "version": "1.0.21"
+   },
+   {
+    "guid": "629929B931C6E4C8",
+    "name": "GFO - Group Flag Overhaul",
+    "version": "1.0.4"
+   },
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   },
+   {
+    "guid": "62A668F513428630",
+    "name": "WCS_Scopes",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "631A9C6C92283C44",
+    "name": "Pronto Hub",
+    "version": "1.0.101"
+   },
+   {
+    "guid": "631C3C1AEE9C90BC",
+    "name": "WCS_Sounds",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "6453312931757090",
+    "name": "Midnights Equipment",
+    "version": "1.1.75"
+   },
+   {
+    "guid": "64656BF043969017",
+    "name": "Prontos Attachments",
+    "version": "1.0.21"
+   },
+   {
+    "guid": "65117E01FC88FE08",
+    "name": "RTG Armbands",
+    "version": "1.0.5"
+   },
+   {
+    "guid": "652C4AE57E042BFA",
+    "name": "Midnight Core",
+    "version": "2.0.31"
+   },
+   {
+    "guid": "6586079789278413",
+    "name": "ACE Medical Core Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65CF7AE8574E06D2",
+    "name": "WCS_Weapons",
+    "version": "9.1.2"
+   },
+   {
+    "guid": "65F929DF622BAD50",
+    "name": "WCS_RHS_Weapons",
+    "version": "9.1.1"
+   },
+   {
+    "guid": "6602C1EC7E5A4A87",
+    "name": "WCS_Clothing_Assets",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "68577A6878A7ECAC",
+    "name": "Goliaths DiveSuit",
+    "version": "1.0.15"
+   },
+   {
+    "guid": "68F006D910E7546F",
+    "name": "WCS_Weapon_Scripts",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "6A6509AC32B5A49A",
+    "name": "Minnesinger Clothes",
+    "version": "0.9.11"
+   },
+   {
+    "guid": "6A717EEA63A35E67",
+    "name": "WCS_RHS_Attachments",
+    "version": "9.0.2"
+   },
+   {
+    "guid": "6AAE2A3269AD5C39",
+    "name": "WCS_RHS_Sounds",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "6AAEEB19367529A1",
+    "name": "WCS_RHS_Clothing",
+    "version": "9.1.1"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5281"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1308,
+   "classes": 3578,
+   "static_kb": 7944,
+   "functions_types": 1296,
+   "static_initializers": 87
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 43,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "69B252D91D8172C2",
   "name": "SH-SimulatedMovement",
   "game_version": "1.9.0.42",
@@ -11597,6 +12176,37 @@
   "ci": true
  },
  {
+  "guid": "6AF951B8EC906073",
+  "name": "Silence PVE - Civilians",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.106"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 54,
+   "classes": 131,
+   "static_kb": 603,
+   "functions_types": 127,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 5,
+   "classes": 10,
+   "static_kb": 21,
+   "functions_types": 5,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6AFA45C0DB47E817",
   "name": "Silence PVE - DCO Commanders",
   "game_version": "1.9.0.42",
@@ -11801,6 +12411,42 @@
    "classes": 2378,
    "static_kb": 9470,
    "functions_types": 1732,
+   "static_initializers": -4
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 8,
+   "static_kb": 30,
+   "functions_types": 8,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AFA45C0DB47E817",
+  "name": "Silence PVE - DCO Commanders",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5EDAAE0D3CC60D6B",
+    "name": "DCO_AI Reforger",
+    "version": "0.4.149"
+   },
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.106"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 455,
+   "classes": 2381,
+   "static_kb": 9486,
+   "functions_types": 1735,
    "static_initializers": -4
   },
   "own": {
@@ -12117,6 +12763,47 @@
   "ci": true
  },
  {
+  "guid": "6AF93E5B96F3017E",
+  "name": "Silence PVE - Kunar",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.8",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5C9691EA7FD7A79F",
+    "name": "KunarProvince",
+    "version": "1.0.51"
+   },
+   {
+    "guid": "60B524F7A5AE96A8",
+    "name": "ArmaTerrainCore",
+    "version": "1.1.10"
+   },
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.106"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 56,
+   "classes": 137,
+   "static_kb": 606,
+   "functions_types": 132,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 16,
+   "static_kb": 24,
+   "functions_types": 10,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6AF950B4F482FAFE",
   "name": "Silence PVE - Player Scaling",
   "game_version": "1.9.0.42",
@@ -12338,6 +13025,37 @@
    "classes": 121,
    "static_kb": 572,
    "functions_types": 121,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 3,
+   "static_kb": 7,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AF950B4F482FAFE",
+  "name": "Silence PVE - Player Scaling",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.2",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.106"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 52,
+   "classes": 124,
+   "static_kb": 589,
+   "functions_types": 124,
    "static_initializers": 0
   },
   "own": {
@@ -12649,6 +13367,42 @@
    "script_files": 7,
    "classes": 25,
    "static_kb": 38,
+   "functions_types": 15,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AFB02DEE85D5A44",
+  "name": "Silence PVE - Ruha",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "653CB36244ADBE0F",
+    "name": "Ruha",
+    "version": "1.0.9"
+   },
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.106"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 58,
+   "classes": 148,
+   "static_kb": 621,
+   "functions_types": 138,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 25,
+   "static_kb": 39,
    "functions_types": 15,
    "static_initializers": 1
   },
@@ -13260,7 +14014,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 30,
    "classes": 56,

@@ -413,6 +413,59 @@
      "world_load_ms": -114.6
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.4",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "69EAC5DC179C48C8",
+     "name": "Silence - PVE Remix Mod",
+     "version": "1.1.106"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 54,
+    "classes": 131,
+    "static_kb": 603,
+    "functions_types": 127,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 5,
+    "classes": 10,
+    "static_kb": 21,
+    "functions_types": 5,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 59,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-17",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.27",
+     "values": {
+      "script_files": 54,
+      "classes": 131,
+      "static_kb": 603,
+      "functions_types": 127,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 5,
+      "classes": 10,
+      "static_kb": 21,
+      "functions_types": 5,
+      "static_initializers": 0
+     },
+     "compile_ms": 1.9,
+     "world_load_ms": 868.4
+    }
+   ]
   }
  ]
 }

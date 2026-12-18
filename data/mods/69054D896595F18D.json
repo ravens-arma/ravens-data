@@ -83,6 +83,64 @@
      "world_load_ms": -1852.8
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.4",
+   "built_for": "1.8.0.10",
+   "needs": [
+    {
+     "guid": "64CEC8E005828E5D",
+     "name": "Middle East Insurgents",
+     "version": "1.3.6"
+    },
+    {
+     "guid": "68D8F6DC0619FF94",
+     "name": "Ambient Civilians",
+     "version": "1.0.24"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 21,
+    "classes": 60,
+    "static_kb": 135,
+    "functions_types": 23,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 59,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-17",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.27",
+     "values": {
+      "script_files": 21,
+      "classes": 60,
+      "static_kb": 135,
+      "functions_types": 23,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 27.5,
+     "world_load_ms": 1273
+    }
+   ]
   }
  ]
 }
