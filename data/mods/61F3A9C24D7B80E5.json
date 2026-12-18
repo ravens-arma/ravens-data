@@ -170,6 +170,79 @@
      "world_load_ms": -1855.2
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "2.7.0",
+   "built_for": "1.9.0.37",
+   "needs": [
+    {
+     "guid": "5ED61DC0AFE17E8E",
+     "name": "Kex Scenario Core",
+     "version": "0.4.45"
+    },
+    {
+     "guid": "60926835F4A7B0CA",
+     "name": "COE2",
+     "version": "2.3.6"
+    },
+    {
+     "guid": "65AD7C249E4ECDFB",
+     "name": "ACE Captives Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.45"
+    },
+    {
+     "guid": "6A0A9031594BEFB0",
+     "name": "COE2 Persistent Ops PvE",
+     "version": "1.5.26"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 386,
+    "classes": 707,
+    "static_kb": 2077,
+    "functions_types": 404,
+    "static_initializers": 53
+   },
+   "own": {
+    "script_files": 33,
+    "classes": 133,
+    "static_kb": 1077,
+    "functions_types": 200,
+    "static_initializers": 15
+   },
+   "submissions": [
+    {
+     "issue": 62,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 386,
+      "classes": 707,
+      "static_kb": 2077,
+      "functions_types": 404,
+      "static_initializers": 53
+     },
+     "own": {
+      "script_files": 33,
+      "classes": 133,
+      "static_kb": 1077,
+      "functions_types": 200,
+      "static_initializers": 15
+     },
+     "compile_ms": 124.5,
+     "world_load_ms": -721
+    }
+   ]
   }
  ]
 }

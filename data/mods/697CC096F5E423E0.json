@@ -93,6 +93,74 @@
      "world_load_ms": -1702.5
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.7",
+   "built_for": "1.7.0.54",
+   "needs": [
+    {
+     "guid": "6586079789278413",
+     "name": "ACE Medical Core Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.45"
+    },
+    {
+     "guid": "65AD7D4F994EA327",
+     "name": "ACE Medical Circulation Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65B343F799FB521B",
+     "name": "ACE Medical Hitzones Dev",
+     "version": "1.5.44"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 284,
+    "classes": 395,
+    "static_kb": 592,
+    "functions_types": 125,
+    "static_initializers": 18
+   },
+   "own": {
+    "script_files": 10,
+    "classes": 10,
+    "static_kb": 30,
+    "functions_types": 7,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 62,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 284,
+      "classes": 395,
+      "static_kb": 592,
+      "functions_types": 125,
+      "static_initializers": 18
+     },
+     "own": {
+      "script_files": 10,
+      "classes": 10,
+      "static_kb": 30,
+      "functions_types": 7,
+      "static_initializers": 0
+     },
+     "compile_ms": 54.3,
+     "world_load_ms": -431.1
+    }
+   ]
   }
  ]
 }

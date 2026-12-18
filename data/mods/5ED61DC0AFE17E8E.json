@@ -107,6 +107,64 @@
      "world_load_ms": -1879.1
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.4.45",
+   "built_for": "1.9.0.37",
+   "needs": [
+    {
+     "guid": "65AD7C249E4ECDFB",
+     "name": "ACE Captives Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.45"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 231,
+    "classes": 386,
+    "static_kb": 522,
+    "functions_types": 107,
+    "static_initializers": 20
+   },
+   "own": {
+    "script_files": 84,
+    "classes": 157,
+    "static_kb": 216,
+    "functions_types": 42,
+    "static_initializers": 8
+   },
+   "submissions": [
+    {
+     "issue": 62,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 231,
+      "classes": 386,
+      "static_kb": 522,
+      "functions_types": 107,
+      "static_initializers": 20
+     },
+     "own": {
+      "script_files": 84,
+      "classes": 157,
+      "static_kb": 216,
+      "functions_types": 42,
+      "static_initializers": 8
+     },
+     "compile_ms": 31.8,
+     "world_load_ms": -1181.6
+    }
+   ]
   }
  ]
 }

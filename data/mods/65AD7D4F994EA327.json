@@ -189,6 +189,64 @@
      "world_load_ms": 2560.7
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.5.44",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "6586079789278413",
+     "name": "ACE Medical Core Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.45"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 259,
+    "classes": 370,
+    "static_kb": 540,
+    "functions_types": 111,
+    "static_initializers": 16
+   },
+   "own": {
+    "script_files": 77,
+    "classes": 106,
+    "static_kb": 181,
+    "functions_types": 37,
+    "static_initializers": 4
+   },
+   "submissions": [
+    {
+     "issue": 62,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 259,
+      "classes": 370,
+      "static_kb": 540,
+      "functions_types": 111,
+      "static_initializers": 16
+     },
+     "own": {
+      "script_files": 77,
+      "classes": 106,
+      "static_kb": 181,
+      "functions_types": 37,
+      "static_initializers": 4
+     },
+     "compile_ms": 42,
+     "world_load_ms": -1951.2
+    }
+   ]
   }
  ]
 }

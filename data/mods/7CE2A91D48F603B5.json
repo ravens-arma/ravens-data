@@ -158,6 +158,74 @@
      "world_load_ms": -1841.8
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.0",
+   "built_for": "1.8.0.13",
+   "needs": [
+    {
+     "guid": "5ED61DC0AFE17E8E",
+     "name": "Kex Scenario Core",
+     "version": "0.4.45"
+    },
+    {
+     "guid": "60926835F4A7B0CA",
+     "name": "COE2",
+     "version": "2.3.6"
+    },
+    {
+     "guid": "65AD7C249E4ECDFB",
+     "name": "ACE Captives Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.45"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 319,
+    "classes": 515,
+    "static_kb": 851,
+    "functions_types": 176,
+    "static_initializers": 21
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 4,
+    "static_kb": 50,
+    "functions_types": 9,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 62,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 319,
+      "classes": 515,
+      "static_kb": 851,
+      "functions_types": 176,
+      "static_initializers": 21
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 4,
+      "static_kb": 50,
+      "functions_types": 9,
+      "static_initializers": 0
+     },
+     "compile_ms": -12.1,
+     "world_load_ms": -2219
+    }
+   ]
   }
  ]
 }

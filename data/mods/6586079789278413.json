@@ -131,6 +131,59 @@
      "world_load_ms": 2743.5
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.5.44",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.45"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 182,
+    "classes": 264,
+    "static_kb": 359,
+    "functions_types": 74,
+    "static_initializers": 12
+   },
+   "own": {
+    "script_files": 60,
+    "classes": 66,
+    "static_kb": 93,
+    "functions_types": 16,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 62,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 182,
+      "classes": 264,
+      "static_kb": 359,
+      "functions_types": 74,
+      "static_initializers": 12
+     },
+     "own": {
+      "script_files": 60,
+      "classes": 66,
+      "static_kb": 93,
+      "functions_types": 16,
+      "static_initializers": 0
+     },
+     "compile_ms": 67.8,
+     "world_load_ms": 359.7
+    }
+   ]
   }
  ]
 }

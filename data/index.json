@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 47,
+  "submissions": 48,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -1447,6 +1447,37 @@
   "ci": true
  },
  {
+  "guid": "68F77A54920B80AF",
+  "name": "ACE Ballistics Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.44",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 126,
+   "classes": 203,
+   "static_kb": 275,
+   "functions_types": 61,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 4,
+   "classes": 5,
+   "static_kb": 9,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "646D52AF8BB3FF15",
   "name": "ACE Captives",
   "game_version": "1.9.0.42",
@@ -1503,6 +1534,37 @@
    "script_files": 25,
    "classes": 31,
    "static_kb": 39,
+   "functions_types": 7,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "65AD7C249E4ECDFB",
+  "name": "ACE Captives Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.44",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 147,
+   "classes": 229,
+   "static_kb": 306,
+   "functions_types": 65,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 25,
+   "classes": 31,
+   "static_kb": 40,
    "functions_types": 7,
    "static_initializers": 0
   },
@@ -1581,6 +1643,37 @@
     "guid": "65AD7D0D9941A380",
     "name": "ACE Core Dev",
     "version": "1.5.44"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 130,
+   "classes": 206,
+   "static_kb": 272,
+   "functions_types": 59,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 8,
+   "classes": 8,
+   "static_kb": 6,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "65AD7C379CBD394D",
+  "name": "ACE Carrying Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.44",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
    }
   ],
   "status": "submitted",
@@ -1788,6 +1881,37 @@
   "ci": true
  },
  {
+  "guid": "65AD7CF69FAF1FDD",
+  "name": "ACE Compass Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.44",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 131,
+   "classes": 208,
+   "static_kb": 282,
+   "functions_types": 60,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 9,
+   "classes": 10,
+   "static_kb": 16,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "664AFDC993C9CE1A",
   "name": "ACE Cook-Off Dev",
   "game_version": "1.9.0.42",
@@ -1898,6 +2022,30 @@
   "ci": true
  },
  {
+  "guid": "65AD7D0D9941A380",
+  "name": "ACE Core Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.45",
+  "built_for": "unknown",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 122,
+   "classes": 198,
+   "static_kb": 266,
+   "functions_types": 58,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 122,
+   "classes": 198,
+   "static_kb": 266,
+   "functions_types": 58,
+   "static_initializers": 12
+  },
+  "ci": true
+ },
+ {
   "guid": "61B7763A8AEB53B7",
   "name": "ACE Explosives",
   "game_version": "1.9.0.42",
@@ -1954,6 +2102,37 @@
    "script_files": 17,
    "classes": 20,
    "static_kb": 25,
+   "functions_types": 7,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "65AD7D1E9EEAFA53",
+  "name": "ACE Explosives Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.44",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 139,
+   "classes": 218,
+   "static_kb": 295,
+   "functions_types": 65,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 17,
+   "classes": 20,
+   "static_kb": 29,
    "functions_types": 7,
    "static_initializers": 0
   },
@@ -2201,6 +2380,37 @@
   "ci": true
  },
  {
+  "guid": "65AD7D4099944EBD",
+  "name": "ACE Magazine Repack Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.44",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 127,
+   "classes": 203,
+   "static_kb": 268,
+   "functions_types": 58,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 5,
+   "classes": 5,
+   "static_kb": 2,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "65E6D76B990D1947",
   "name": "ACE Magazine Repack MANW",
   "game_version": "1.9.0.42",
@@ -2338,6 +2548,47 @@
   "ci": true
  },
  {
+  "guid": "671F73D99978B4F2",
+  "name": "ACE Medical Breathing Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.44",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "6586079789278413",
+    "name": "ACE Medical Core Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   },
+   {
+    "guid": "65AD7D4F994EA327",
+    "name": "ACE Medical Circulation Dev",
+    "version": "1.5.44"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 303,
+   "classes": 419,
+   "static_kb": 627,
+   "functions_types": 126,
+   "static_initializers": 18
+  },
+  "own": {
+   "script_files": 44,
+   "classes": 49,
+   "static_kb": 87,
+   "functions_types": 15,
+   "static_initializers": 2
+  },
+  "ci": true
+ },
+ {
   "guid": "65AD7D4F994EA327",
   "name": "ACE Medical Circulation Dev",
   "game_version": "1.9.0.42",
@@ -2389,6 +2640,42 @@
     "guid": "65AD7D0D9941A380",
     "name": "ACE Core Dev",
     "version": "1.5.44"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 259,
+   "classes": 370,
+   "static_kb": 540,
+   "functions_types": 111,
+   "static_initializers": 16
+  },
+  "own": {
+   "script_files": 77,
+   "classes": 106,
+   "static_kb": 181,
+   "functions_types": 37,
+   "static_initializers": 4
+  },
+  "ci": true
+ },
+ {
+  "guid": "65AD7D4F994EA327",
+  "name": "ACE Medical Circulation Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.44",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "6586079789278413",
+    "name": "ACE Medical Core Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
    }
   ],
   "status": "submitted",
@@ -2503,6 +2790,37 @@
   "ci": true
  },
  {
+  "guid": "6586079789278413",
+  "name": "ACE Medical Core Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.44",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 182,
+   "classes": 264,
+   "static_kb": 359,
+   "functions_types": 74,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 60,
+   "classes": 66,
+   "static_kb": 93,
+   "functions_types": 16,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "65860252A17554C7",
   "name": "ACE Medical Hitzones",
   "game_version": "1.9.0.42",
@@ -2562,6 +2880,42 @@
    "script_files": 197,
    "classes": 279,
    "static_kb": 379,
+   "functions_types": 81,
+   "static_initializers": 13
+  },
+  "own": {
+   "script_files": 15,
+   "classes": 15,
+   "static_kb": 22,
+   "functions_types": 7,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
+  "guid": "65B343F799FB521B",
+  "name": "ACE Medical Hitzones Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.44",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "6586079789278413",
+    "name": "ACE Medical Core Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 197,
+   "classes": 279,
+   "static_kb": 381,
    "functions_types": 81,
    "static_initializers": 13
   },
@@ -2829,6 +3183,52 @@
    "static_kb": 3324,
    "functions_types": 546,
    "static_initializers": 60
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "69D0C0E789FF456C",
+  "name": "ACE RHS Compat Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.34",
+  "built_for": "1.7.0.54",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5320"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5320"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5320"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 674,
+   "classes": 1453,
+   "static_kb": 3813,
+   "functions_types": 609,
+   "static_initializers": 69
   },
   "own": {
    "script_files": 0,
@@ -3262,6 +3662,37 @@
   }
  },
  {
+  "guid": "65AD7CE59E8DB349",
+  "name": "ACE Trenches Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.44",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 129,
+   "classes": 207,
+   "static_kb": 274,
+   "functions_types": 60,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 9,
+   "static_kb": 8,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "667B230F9505C8BA",
   "name": "ACE Weather Dev",
   "game_version": "1.9.0.42",
@@ -3350,6 +3781,37 @@
     "guid": "65AD7D0D9941A380",
     "name": "ACE Core Dev",
     "version": "1.5.44"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 123,
+   "classes": 200,
+   "static_kb": 266,
+   "functions_types": 58,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 2,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6A6B47EE931B1A21",
+  "name": "ACE Wirecutters Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.44",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
    }
   ],
   "status": "submitted",
@@ -5077,6 +5539,82 @@
   "ci": true
  },
  {
+  "guid": "64DAF13861D46EC1",
+  "name": "Bundeswehr Soldat Spawn US",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "built_for": "1.2.1.202",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5320"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5320"
+   },
+   {
+    "guid": "607890C143259412",
+    "name": "Bundeswehr Equipment - Stable",
+    "version": "3.0.0"
+   },
+   {
+    "guid": "615806DC6C57AF02",
+    "name": "WCS_NATO",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "615818DA7C0343FD",
+    "name": "WCS_RU",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   },
+   {
+    "guid": "62A668F513428630",
+    "name": "WCS_Scopes",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "631C3C1AEE9C90BC",
+    "name": "WCS_Sounds",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "68F006D910E7546F",
+    "name": "WCS_Weapon_Scripts",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5320"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 884,
+   "classes": 2427,
+   "static_kb": 5759,
+   "functions_types": 948,
+   "static_initializers": 58
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6A935E67B4A79974",
   "name": "Bundeswehr_Northcom_Voices",
   "game_version": "1.9.0.42",
@@ -5768,6 +6306,52 @@
   "ci": true
  },
  {
+  "guid": "7CE2A91D48F603B5",
+  "name": "COE2 Patrolling Vehicles",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "built_for": "1.8.0.13",
+  "needs": [
+   {
+    "guid": "5ED61DC0AFE17E8E",
+    "name": "Kex Scenario Core",
+    "version": "0.4.45"
+   },
+   {
+    "guid": "60926835F4A7B0CA",
+    "name": "COE2",
+    "version": "2.3.6"
+   },
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 319,
+   "classes": 515,
+   "static_kb": 851,
+   "functions_types": 176,
+   "static_initializers": 21
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 4,
+   "static_kb": 50,
+   "functions_types": 9,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6A0A9031594BEFB0",
   "name": "COE2 Persistent Ops PvE",
   "game_version": "1.9.0.42",
@@ -5830,6 +6414,52 @@
   "ci": true
  },
  {
+  "guid": "6A0A9031594BEFB0",
+  "name": "COE2 Persistent Ops PvE",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.26",
+  "built_for": "1.8.0.13",
+  "needs": [
+   {
+    "guid": "5ED61DC0AFE17E8E",
+    "name": "Kex Scenario Core",
+    "version": "0.4.45"
+   },
+   {
+    "guid": "60926835F4A7B0CA",
+    "name": "COE2",
+    "version": "2.3.6"
+   },
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 353,
+   "classes": 574,
+   "static_kb": 1000,
+   "functions_types": 204,
+   "static_initializers": 38
+  },
+  "own": {
+   "script_files": 35,
+   "classes": 63,
+   "static_kb": 199,
+   "functions_types": 37,
+   "static_initializers": 17
+  },
+  "ci": true
+ },
+ {
   "guid": "69A419A35223CA0B",
   "name": "COE2 Takistan",
   "game_version": "1.9.0.42",
@@ -5878,6 +6508,67 @@
    "script_files": 320,
    "classes": 514,
    "static_kb": 936,
+   "functions_types": 168,
+   "static_initializers": 21
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "69A419A35223CA0B",
+  "name": "COE2 Takistan",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "built_for": "1.7.0.49",
+  "needs": [
+   {
+    "guid": "5ED61DC0AFE17E8E",
+    "name": "Kex Scenario Core",
+    "version": "0.4.45"
+   },
+   {
+    "guid": "60926835F4A7B0CA",
+    "name": "COE2",
+    "version": "2.3.6"
+   },
+   {
+    "guid": "60B524F7A5AE96A8",
+    "name": "ArmaTerrainCore",
+    "version": "1.1.10"
+   },
+   {
+    "guid": "615EEBD9BDFEEE9B",
+    "name": "Takistan",
+    "version": "1.0.6"
+   },
+   {
+    "guid": "61F0D506562D9BC9",
+    "name": "Outside Terrain Core",
+    "version": "1.1.0"
+   },
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 320,
+   "classes": 514,
+   "static_kb": 938,
    "functions_types": 168,
    "static_initializers": 21
   },
@@ -6144,6 +6835,57 @@
     "guid": "65AD7D0D9941A380",
     "name": "ACE Core Dev",
     "version": "1.5.44"
+   },
+   {
+    "guid": "6A89697B0864AC36",
+    "name": "Deko Hacking",
+    "version": "1.0.65"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 442,
+   "classes": 926,
+   "static_kb": 2226,
+   "functions_types": 491,
+   "static_initializers": 31
+  },
+  "own": {
+   "script_files": 25,
+   "classes": 111,
+   "static_kb": 360,
+   "functions_types": 89,
+   "static_initializers": 2
+  },
+  "ci": true
+ },
+ {
+  "guid": "6A935A70063F13E8",
+  "name": "COE2 x Deko Hacking",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.22",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5ED61DC0AFE17E8E",
+    "name": "Kex Scenario Core",
+    "version": "0.4.45"
+   },
+   {
+    "guid": "60926835F4A7B0CA",
+    "name": "COE2",
+    "version": "2.3.6"
+   },
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
    },
    {
     "guid": "6A89697B0864AC36",
@@ -6502,6 +7244,57 @@
    "script_files": 33,
    "classes": 133,
    "static_kb": 1078,
+   "functions_types": 200,
+   "static_initializers": 15
+  },
+  "ci": true
+ },
+ {
+  "guid": "61F3A9C24D7B80E5",
+  "name": "CPO Frontline PvE",
+  "game_version": "1.9.0.42",
+  "mod_version": "2.7.0",
+  "built_for": "1.9.0.37",
+  "needs": [
+   {
+    "guid": "5ED61DC0AFE17E8E",
+    "name": "Kex Scenario Core",
+    "version": "0.4.45"
+   },
+   {
+    "guid": "60926835F4A7B0CA",
+    "name": "COE2",
+    "version": "2.3.6"
+   },
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   },
+   {
+    "guid": "6A0A9031594BEFB0",
+    "name": "COE2 Persistent Ops PvE",
+    "version": "1.5.26"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 386,
+   "classes": 707,
+   "static_kb": 2077,
+   "functions_types": 404,
+   "static_initializers": 53
+  },
+  "own": {
+   "script_files": 33,
+   "classes": 133,
+   "static_kb": 1077,
    "functions_types": 200,
    "static_initializers": 15
   },
@@ -7149,6 +7942,52 @@
   "ci": true
  },
  {
+  "guid": "6462F8F99E61E816",
+  "name": "EDFA RHS no bundeswehr",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "built_for": "1.2.1.173",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5320"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5320"
+   },
+   {
+    "guid": "626F5A84B496CAEA",
+    "name": "EDF Core",
+    "version": "1.0.5"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5320"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 553,
+   "classes": 1256,
+   "static_kb": 3565,
+   "functions_types": 553,
+   "static_initializers": 57
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "665C00EFCCAE1AB3",
   "name": "EE_Suppression",
   "game_version": "1.9.0.42",
@@ -7645,6 +8484,52 @@
    "static_kb": 3061,
    "functions_types": 490,
    "static_initializers": 49
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "69293A6FC6AA582B",
+  "name": "FschJgZg_Keiler_ZU23_RHS",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "built_for": "1.6.0.119",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5320"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5320"
+   },
+   {
+    "guid": "5C9AD9EF76F6B5EA",
+    "name": "ZU-23",
+    "version": "1.7.1"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5320"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 554,
+   "classes": 1259,
+   "static_kb": 3549,
+   "functions_types": 554,
+   "static_initializers": 57
   },
   "own": {
    "script_files": 0,
@@ -10219,6 +11104,42 @@
   "ci": true
  },
  {
+  "guid": "5ED61DC0AFE17E8E",
+  "name": "Kex Scenario Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.4.45",
+  "built_for": "1.9.0.37",
+  "needs": [
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 231,
+   "classes": 386,
+   "static_kb": 522,
+   "functions_types": 107,
+   "static_initializers": 20
+  },
+  "own": {
+   "script_files": 84,
+   "classes": 157,
+   "static_kb": 216,
+   "functions_types": 42,
+   "static_initializers": 8
+  },
+  "ci": true
+ },
+ {
   "guid": "B076785601A267E3",
   "name": "Kinetic SFX",
   "game_version": "1.9.0.42",
@@ -11092,6 +12013,47 @@
   "ci": true
  },
  {
+  "guid": "6A05287AF042071B",
+  "name": "NIRE - Expanded Saline Bags",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.2.3",
+  "built_for": "1.8.0.13",
+  "needs": [
+   {
+    "guid": "6586079789278413",
+    "name": "ACE Medical Core Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   },
+   {
+    "guid": "65AD7D4F994EA327",
+    "name": "ACE Medical Circulation Dev",
+    "version": "1.5.44"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 260,
+   "classes": 372,
+   "static_kb": 549,
+   "functions_types": 113,
+   "static_initializers": 16
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 2,
+   "static_kb": 9,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "A83D91C74F2E6B50",
   "name": "NIRE - GM VehicleControl",
   "game_version": "1.9.0.42",
@@ -11166,6 +12128,62 @@
    "script_files": 23,
    "classes": 30,
    "static_kb": 320,
+   "functions_types": 49,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "D36C5B996922FFDE",
+  "name": "NIRE - Medical Interface",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.4.0",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "6586079789278413",
+    "name": "ACE Medical Core Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7C379CBD394D",
+    "name": "ACE Carrying Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   },
+   {
+    "guid": "65AD7D4F994EA327",
+    "name": "ACE Medical Circulation Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65B343F799FB521B",
+    "name": "ACE Medical Hitzones Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "6A05287AF042071B",
+    "name": "NIRE - Expanded Saline Bags",
+    "version": "1.2.3"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 306,
+   "classes": 425,
+   "static_kb": 897,
+   "functions_types": 169,
+   "static_initializers": 18
+  },
+  "own": {
+   "script_files": 23,
+   "classes": 30,
+   "static_kb": 321,
    "functions_types": 49,
    "static_initializers": 0
   },
@@ -11911,6 +12929,52 @@
   "ci": true
  },
  {
+  "guid": "65D08E0825A12E2C",
+  "name": "Realistic Combat Drones - RHS",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.10",
+  "built_for": "1.9.0.37",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5320"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5320"
+   },
+   {
+    "guid": "65AD60E204191D37",
+    "name": "Realistic Combat Drones",
+    "version": "2.3.9"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5320"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 599,
+   "classes": 1329,
+   "static_kb": 3770,
+   "functions_types": 586,
+   "static_initializers": 57
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6AAB77ACAAAE062E",
   "name": "Realistic Rotor Wash",
   "game_version": "1.9.0.42",
@@ -12014,6 +13078,30 @@
   "built_for": "1.9.0.37",
   "status": "submitted",
   "submissions": 4,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "1337C0DE5DABBEEF",
+  "name": "RHS - Content Pack 01",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.17.5320",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -15522,6 +16610,52 @@
   "ci": true
  },
  {
+  "guid": "697CC096F5E423E0",
+  "name": "SplintACE",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.7",
+  "built_for": "1.7.0.54",
+  "needs": [
+   {
+    "guid": "6586079789278413",
+    "name": "ACE Medical Core Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   },
+   {
+    "guid": "65AD7D4F994EA327",
+    "name": "ACE Medical Circulation Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65B343F799FB521B",
+    "name": "ACE Medical Hitzones Dev",
+    "version": "1.5.44"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 284,
+   "classes": 395,
+   "static_kb": 592,
+   "functions_types": 125,
+   "static_initializers": 18
+  },
+  "own": {
+   "script_files": 10,
+   "classes": 10,
+   "static_kb": 30,
+   "functions_types": 7,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6A2F4BAC4D08F9F4",
   "name": "Static Line Parachutes",
   "game_version": "1.9.0.42",
@@ -16107,6 +17241,42 @@
    "script_files": 5,
    "classes": 8,
    "static_kb": 25,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "F583B9B2D9C0B25B",
+  "name": "Triad ACE Trenches",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.8.0.13",
+  "needs": [
+   {
+    "guid": "65AD7CE59E8DB349",
+    "name": "ACE Trenches Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 134,
+   "classes": 215,
+   "static_kb": 303,
+   "functions_types": 63,
+   "static_initializers": 12
+  },
+  "own": {
+   "script_files": 5,
+   "classes": 8,
+   "static_kb": 29,
    "functions_types": 3,
    "static_initializers": 0
   },
