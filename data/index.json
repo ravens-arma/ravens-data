@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 37,
+  "submissions": 38,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -4846,7 +4846,7 @@
   "mod_version": "1.0.6",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 38,
    "classes": 175,
@@ -5645,7 +5645,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 36,
    "classes": 55,
@@ -5718,6 +5718,42 @@
   ],
   "status": "submitted",
   "submissions": 2,
+  "values": {
+   "script_files": 33,
+   "classes": 99,
+   "static_kb": 94,
+   "functions_types": 17,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "65183608D6DA5728",
+  "name": "GRS - Belts \u0026 Bags \u0026 Droplegs",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.61",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "6515672F96701110",
+    "name": "GRS - Essentials",
+    "version": "1.0.71"
+   },
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
   "values": {
    "script_files": 33,
    "classes": 99,
@@ -5857,6 +5893,67 @@
   "ci": true
  },
  {
+  "guid": "6518EA4DDEA42E15",
+  "name": "GRS - Bundle",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.12",
+  "built_for": "1.8.0.13",
+  "needs": [
+   {
+    "guid": "6515672F96701110",
+    "name": "GRS - Essentials",
+    "version": "1.0.71"
+   },
+   {
+    "guid": "65157D09F042428A",
+    "name": "GRS - Apparel",
+    "version": "1.0.69"
+   },
+   {
+    "guid": "651834C8D77BF86B",
+    "name": "GRS - Modular Vests \u0026 Rigs",
+    "version": "1.0.46"
+   },
+   {
+    "guid": "65183608D6DA5728",
+    "name": "GRS - Belts \u0026 Bags \u0026 Droplegs",
+    "version": "1.0.61"
+   },
+   {
+    "guid": "657B064AE0E231DF",
+    "name": "GRS - Patches",
+    "version": "1.0.27"
+   },
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   },
+   {
+    "guid": "6A4C66E4F04065A3",
+    "name": "GRS - Watches",
+    "version": "1.0.6"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 40,
+   "classes": 120,
+   "static_kb": 117,
+   "functions_types": 20,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "65DACC64CE785B6C",
   "name": "GRS - Dev Framework",
   "game_version": "1.9.0.42",
@@ -5925,7 +6022,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 33,
    "classes": 99,
@@ -7909,7 +8006,7 @@
   "mod_version": "1.0.3",
   "built_for": "1.9.0.47",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 6,
    "classes": 9,
@@ -8635,6 +8732,67 @@
   ],
   "status": "submitted",
   "submissions": 2,
+  "values": {
+   "script_files": 552,
+   "classes": 1282,
+   "static_kb": 3157,
+   "functions_types": 504,
+   "static_initializers": 49
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6A547BE1D26B67E3",
+  "name": "RHS X GRS",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "built_for": "1.8.0.13",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "6515672F96701110",
+    "name": "GRS - Essentials",
+    "version": "1.0.71"
+   },
+   {
+    "guid": "651834C8D77BF86B",
+    "name": "GRS - Modular Vests \u0026 Rigs",
+    "version": "1.0.46"
+   },
+   {
+    "guid": "657B064AE0E231DF",
+    "name": "GRS - Patches",
+    "version": "1.0.27"
+   },
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5281"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
   "values": {
    "script_files": 552,
    "classes": 1282,
@@ -9708,6 +9866,37 @@
   "ci": true
  },
  {
+  "guid": "6AF951B8EC906073",
+  "name": "Silence PVE - Civilians",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.90"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 50,
+   "classes": 124,
+   "static_kb": 539,
+   "functions_types": 115,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 5,
+   "classes": 10,
+   "static_kb": 23,
+   "functions_types": 5,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6AFA45C0DB47E817",
   "name": "Silence PVE - DCO Commanders",
   "game_version": "1.9.0.42",
@@ -9775,6 +9964,42 @@
    "classes": 7,
    "static_kb": 29,
    "functions_types": 9,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AFA45C0DB47E817",
+  "name": "Silence PVE - DCO Commanders",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5EDAAE0D3CC60D6B",
+    "name": "DCO_AI Reforger",
+    "version": "0.4.149"
+   },
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.90"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 451,
+   "classes": 2374,
+   "static_kb": 9422,
+   "functions_types": 1724,
+   "static_initializers": -4
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 8,
+   "static_kb": 27,
+   "functions_types": 8,
    "static_initializers": 0
   },
   "ci": true
@@ -9920,6 +10145,47 @@
   "ci": true
  },
  {
+  "guid": "6AF93E5B96F3017E",
+  "name": "Silence PVE - Kunar",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.8",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5C9691EA7FD7A79F",
+    "name": "KunarProvince",
+    "version": "1.0.51"
+   },
+   {
+    "guid": "60B524F7A5AE96A8",
+    "name": "ArmaTerrainCore",
+    "version": "1.1.10"
+   },
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.90"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 52,
+   "classes": 130,
+   "static_kb": 543,
+   "functions_types": 119,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 16,
+   "static_kb": 27,
+   "functions_types": 9,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6AF950B4F482FAFE",
   "name": "Silence PVE - Player Scaling",
   "game_version": "1.9.0.42",
@@ -10023,6 +10289,37 @@
    "script_files": 3,
    "classes": 3,
    "static_kb": 5,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AF950B4F482FAFE",
+  "name": "Silence PVE - Player Scaling",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.2",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.90"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 48,
+   "classes": 117,
+   "static_kb": 524,
+   "functions_types": 112,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 3,
+   "static_kb": 8,
    "functions_types": 2,
    "static_initializers": 0
   },
@@ -10185,6 +10482,42 @@
    "classes": 25,
    "static_kb": 39,
    "functions_types": 14,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AFB02DEE85D5A44",
+  "name": "Silence PVE - Ruha",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "653CB36244ADBE0F",
+    "name": "Ruha",
+    "version": "1.0.9"
+   },
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.90"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 54,
+   "classes": 141,
+   "static_kb": 557,
+   "functions_types": 126,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 25,
+   "static_kb": 39,
+   "functions_types": 13,
    "static_initializers": 1
   },
   "ci": true
