@@ -95,6 +95,74 @@
      "world_load_ms": 402.2
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.29",
+   "built_for": "1.6.0.119",
+   "needs": [
+    {
+     "guid": "657B064AE0E231DF",
+     "name": "GRS - Patches",
+     "version": "1.0.27"
+    },
+    {
+     "guid": "65DACC64CE785B6C",
+     "name": "GRS - Dev Framework",
+     "version": "1.0.56"
+    },
+    {
+     "guid": "684D2BF6887913EC",
+     "name": "SHS- IVAS",
+     "version": "1.0.161"
+    },
+    {
+     "guid": "688719AD953F7AD6",
+     "name": "SHS Modular Framework",
+     "version": "1.2.17"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 204,
+    "classes": 719,
+    "static_kb": 1596,
+    "functions_types": 273,
+    "static_initializers": 39
+   },
+   "own": {
+    "script_files": 24,
+    "classes": 129,
+    "static_kb": 9,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 46,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-11",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 204,
+      "classes": 719,
+      "static_kb": 1596,
+      "functions_types": 273,
+      "static_initializers": 39
+     },
+     "own": {
+      "script_files": 24,
+      "classes": 129,
+      "static_kb": 9,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 67.1,
+     "world_load_ms": -740.7
+    }
+   ]
   }
  ]
 }

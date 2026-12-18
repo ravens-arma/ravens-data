@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 34,
+  "submissions": 35,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -2765,7 +2765,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 64,
    "classes": 125,
@@ -3976,7 +3976,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 320,
    "classes": 514,
@@ -4174,7 +4174,7 @@
   "mod_version": "1.1.0",
   "built_for": "1.9.0.37",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 35,
    "classes": 311,
@@ -4222,7 +4222,7 @@
   "mod_version": "0.1.5",
   "built_for": "1.9.0.37",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 25,
    "classes": 54,
@@ -4253,7 +4253,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 31,
    "classes": 70,
@@ -4483,7 +4483,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 181,
    "classes": 579,
@@ -4583,7 +4583,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 131,
    "classes": 214,
@@ -6701,7 +6701,7 @@
   "mod_version": "1.0.2",
   "built_for": "1.9.0.37",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 11,
    "classes": 40,
@@ -7298,7 +7298,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 276,
    "classes": 720,
@@ -9332,6 +9332,30 @@
   "ci": true
  },
  {
+  "guid": "688719AD953F7AD6",
+  "name": "SHS Modular Framework",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.2.17",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 55,
+   "classes": 254,
+   "static_kb": 288,
+   "functions_types": 47,
+   "static_initializers": 4
+  },
+  "own": {
+   "script_files": 55,
+   "classes": 254,
+   "static_kb": 288,
+   "functions_types": 47,
+   "static_initializers": 4
+  },
+  "ci": true
+ },
+ {
   "guid": "684D2BF6887913EC",
   "name": "SHS- IVAS",
   "game_version": "1.9.0.42",
@@ -9351,6 +9375,37 @@
    "classes": 546,
    "static_kb": 1484,
    "functions_types": 256,
+   "static_initializers": 39
+  },
+  "own": {
+   "script_files": 91,
+   "classes": 293,
+   "static_kb": 1198,
+   "functions_types": 210,
+   "static_initializers": 35
+  },
+  "ci": true
+ },
+ {
+  "guid": "684D2BF6887913EC",
+  "name": "SHS- IVAS",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.161",
+  "built_for": "1.9.0.37",
+  "needs": [
+   {
+    "guid": "688719AD953F7AD6",
+    "name": "SHS Modular Framework",
+    "version": "1.2.17"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 146,
+   "classes": 547,
+   "static_kb": 1486,
+   "functions_types": 257,
    "static_initializers": 39
   },
   "own": {
@@ -9865,6 +9920,52 @@
   "ci": true
  },
  {
+  "guid": "66E16703F645404C",
+  "name": "SM-Hs Modular Helmets Pack",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.29",
+  "built_for": "1.6.0.119",
+  "needs": [
+   {
+    "guid": "657B064AE0E231DF",
+    "name": "GRS - Patches",
+    "version": "1.0.27"
+   },
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   },
+   {
+    "guid": "684D2BF6887913EC",
+    "name": "SHS- IVAS",
+    "version": "1.0.161"
+   },
+   {
+    "guid": "688719AD953F7AD6",
+    "name": "SHS Modular Framework",
+    "version": "1.2.17"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 204,
+   "classes": 719,
+   "static_kb": 1596,
+   "functions_types": 273,
+   "static_initializers": 39
+  },
+  "own": {
+   "script_files": 24,
+   "classes": 129,
+   "static_kb": 9,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "65D050C86106E5BC",
   "name": "Smokeable Smokes",
   "game_version": "1.9.0.42",
@@ -10161,7 +10262,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 4,
    "classes": 6,
@@ -10217,7 +10318,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 5,
    "classes": 7,
@@ -10342,7 +10443,7 @@
   "mod_version": "1.0.8",
   "built_for": "1.9.0.37",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 5,
    "classes": 11,

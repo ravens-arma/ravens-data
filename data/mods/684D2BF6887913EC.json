@@ -80,6 +80,59 @@
      "world_load_ms": 160.9
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.161",
+   "built_for": "1.9.0.37",
+   "needs": [
+    {
+     "guid": "688719AD953F7AD6",
+     "name": "SHS Modular Framework",
+     "version": "1.2.17"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 146,
+    "classes": 547,
+    "static_kb": 1486,
+    "functions_types": 257,
+    "static_initializers": 39
+   },
+   "own": {
+    "script_files": 91,
+    "classes": 293,
+    "static_kb": 1198,
+    "functions_types": 210,
+    "static_initializers": 35
+   },
+   "submissions": [
+    {
+     "issue": 46,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-11",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 146,
+      "classes": 547,
+      "static_kb": 1486,
+      "functions_types": 257,
+      "static_initializers": 39
+     },
+     "own": {
+      "script_files": 91,
+      "classes": 293,
+      "static_kb": 1198,
+      "functions_types": 210,
+      "static_initializers": 35
+     },
+     "compile_ms": 66.2,
+     "world_load_ms": -1545.1
+    }
+   ]
   }
  ]
 }
