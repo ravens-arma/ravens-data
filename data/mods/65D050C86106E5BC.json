@@ -105,6 +105,30 @@
      },
      "compile_ms": 23.5,
      "world_load_ms": 1005.1
+    },
+    {
+     "issue": 47,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-11",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.25",
+     "values": {
+      "script_files": 54,
+      "classes": 78,
+      "static_kb": 168,
+      "functions_types": 33,
+      "static_initializers": 3
+     },
+     "own": {
+      "script_files": 51,
+      "classes": 64,
+      "static_kb": 166,
+      "functions_types": 32,
+      "static_initializers": 3
+     },
+     "compile_ms": 16.8,
+     "world_load_ms": -1603.2
     }
    ]
   }

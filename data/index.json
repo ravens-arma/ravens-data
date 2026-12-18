@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 35,
+  "submissions": 36,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -2137,7 +2137,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 278,
    "classes": 725,
@@ -2255,7 +2255,7 @@
   "mod_version": "1.0.24",
   "built_for": "1.9.0.37",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 15,
    "classes": 51,
@@ -2291,7 +2291,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 21,
    "classes": 60,
@@ -3688,7 +3688,7 @@
   "mod_version": "1.9.13",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 53,
    "classes": 111,
@@ -3729,7 +3729,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 318,
    "classes": 511,
@@ -3791,7 +3791,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 320,
    "classes": 516,
@@ -3853,7 +3853,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 319,
    "classes": 515,
@@ -3915,7 +3915,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 353,
    "classes": 574,
@@ -4102,7 +4102,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 442,
    "classes": 944,
@@ -4392,7 +4392,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 386,
    "classes": 707,
@@ -4702,7 +4702,7 @@
   "mod_version": "1.0.62",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 100,
    "classes": 329,
@@ -4840,6 +4840,30 @@
   "ci": true
  },
  {
+  "guid": "92D0A12C5DDB2DD2",
+  "name": "Dynamic Wounds and Bleeding",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.6",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 38,
+   "classes": 175,
+   "static_kb": 1733,
+   "functions_types": 257,
+   "static_initializers": 23
+  },
+  "own": {
+   "script_files": 38,
+   "classes": 175,
+   "static_kb": 1733,
+   "functions_types": 257,
+   "static_initializers": 23
+  },
+  "ci": true
+ },
+ {
   "guid": "C88213484E2EEF83",
   "name": "Edelweiss Patches",
   "game_version": "1.9.0.42",
@@ -4879,7 +4903,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 156,
    "classes": 389,
@@ -5603,6 +5627,42 @@
   "ci": true
  },
  {
+  "guid": "65157D09F042428A",
+  "name": "GRS - Apparel",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.69",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "657B064AE0E231DF",
+    "name": "GRS - Patches",
+    "version": "1.0.27"
+   },
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 36,
+   "classes": 55,
+   "static_kb": 93,
+   "functions_types": 18,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 12,
+   "static_kb": -1,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "65183608D6DA5728",
   "name": "GRS - Belts \u0026 Bags \u0026 Droplegs",
   "game_version": "1.9.0.42",
@@ -5657,7 +5717,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 33,
    "classes": 99,
@@ -5779,7 +5839,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 40,
    "classes": 120,
@@ -5835,6 +5895,37 @@
   ],
   "status": "submitted",
   "submissions": 2,
+  "values": {
+   "script_files": 33,
+   "classes": 99,
+   "static_kb": 94,
+   "functions_types": 17,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 58,
+   "static_kb": 5,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6515672F96701110",
+  "name": "GRS - Essentials",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.71",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
   "values": {
    "script_files": 33,
    "classes": 99,
@@ -5917,7 +6008,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 35,
    "classes": 101,
@@ -6024,6 +6115,57 @@
   ],
   "status": "submitted",
   "submissions": 2,
+  "values": {
+   "script_files": 40,
+   "classes": 116,
+   "static_kb": 130,
+   "functions_types": 24,
+   "static_initializers": 3
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 7,
+   "static_kb": 16,
+   "functions_types": 4,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
+  "guid": "6A151CBBC7B43726",
+  "name": "GRS Armor Plates",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "built_for": "1.9.0.37",
+  "needs": [
+   {
+    "guid": "6515672F96701110",
+    "name": "GRS - Essentials",
+    "version": "1.0.71"
+   },
+   {
+    "guid": "651834C8D77BF86B",
+    "name": "GRS - Modular Vests \u0026 Rigs",
+    "version": "1.0.45"
+   },
+   {
+    "guid": "657B064AE0E231DF",
+    "name": "GRS - Patches",
+    "version": "1.0.27"
+   },
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   },
+   {
+    "guid": "6A2975EAD3E138CE",
+    "name": "arsenal",
+    "version": "0.0.43"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
   "values": {
    "script_files": 40,
    "classes": 116,
@@ -6677,7 +6819,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 231,
    "classes": 386,
@@ -6847,7 +6989,7 @@
   "mod_version": "1.8.0",
   "built_for": "1.8.0.10",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 10,
    "classes": 16,
@@ -7105,7 +7247,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 7,
    "classes": 16,
@@ -7442,7 +7584,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 260,
    "classes": 372,
@@ -7498,7 +7640,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 306,
    "classes": 425,
@@ -7719,7 +7861,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 37,
    "classes": 116,
@@ -7744,6 +7886,30 @@
   "built_for": "1.8.0.10",
   "status": "submitted",
   "submissions": 2,
+  "values": {
+   "script_files": 6,
+   "classes": 9,
+   "static_kb": 71,
+   "functions_types": 8,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 6,
+   "classes": 9,
+   "static_kb": 71,
+   "functions_types": 8,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "68996556700D5CA1",
+  "name": "Prontos Parachutes",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "built_for": "1.9.0.47",
+  "status": "submitted",
+  "submissions": 1,
   "values": {
    "script_files": 6,
    "classes": 9,
@@ -7841,7 +8007,7 @@
   "mod_version": "1.9.6",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 73,
    "classes": 176,
@@ -8057,7 +8223,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 564,
    "classes": 1255,
@@ -8285,7 +8451,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 5,
+  "submissions": 6,
   "values": {
    "script_files": 517,
    "classes": 1181,
@@ -8468,7 +8634,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 552,
    "classes": 1282,
@@ -8713,7 +8879,7 @@
   "mod_version": "1.0.3",
   "built_for": "1.8.0.10",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 3,
    "classes": 3,
@@ -9242,7 +9408,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 1308,
    "classes": 3578,
@@ -9512,6 +9678,37 @@
   "ci": true
  },
  {
+  "guid": "6AF951B8EC906073",
+  "name": "Silence PVE - Civilians",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.84"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 49,
+   "classes": 119,
+   "static_kb": 526,
+   "functions_types": 112,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 4,
+   "classes": 9,
+   "static_kb": 19,
+   "functions_types": 4,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6AFA45C0DB47E817",
   "name": "Silence PVE - DCO Commanders",
   "game_version": "1.9.0.42",
@@ -9543,6 +9740,42 @@
    "classes": 8,
    "static_kb": 30,
    "functions_types": 8,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AFA45C0DB47E817",
+  "name": "Silence PVE - DCO Commanders",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5EDAAE0D3CC60D6B",
+    "name": "DCO_AI Reforger",
+    "version": "0.4.149"
+   },
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.84"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 450,
+   "classes": 2369,
+   "static_kb": 9409,
+   "functions_types": 1722,
+   "static_initializers": -4
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 7,
+   "static_kb": 29,
+   "functions_types": 9,
    "static_initializers": 0
   },
   "ci": true
@@ -9647,6 +9880,47 @@
   "ci": true
  },
  {
+  "guid": "6AF93E5B96F3017E",
+  "name": "Silence PVE - Kunar",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.8",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5C9691EA7FD7A79F",
+    "name": "KunarProvince",
+    "version": "1.0.51"
+   },
+   {
+    "guid": "60B524F7A5AE96A8",
+    "name": "ArmaTerrainCore",
+    "version": "1.1.10"
+   },
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.84"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 51,
+   "classes": 125,
+   "static_kb": 528,
+   "functions_types": 116,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 6,
+   "classes": 15,
+   "static_kb": 21,
+   "functions_types": 8,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6AF950B4F482FAFE",
   "name": "Silence PVE - Player Scaling",
   "game_version": "1.9.0.42",
@@ -9720,6 +9994,37 @@
    "classes": 3,
    "static_kb": 6,
    "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AF950B4F482FAFE",
+  "name": "Silence PVE - Player Scaling",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.2",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.84"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 48,
+   "classes": 113,
+   "static_kb": 512,
+   "functions_types": 110,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 3,
+   "static_kb": 5,
+   "functions_types": 2,
    "static_initializers": 0
   },
   "ci": true
@@ -9845,6 +10150,42 @@
    "classes": 25,
    "static_kb": 39,
    "functions_types": 15,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AFB02DEE85D5A44",
+  "name": "Silence PVE - Ruha",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "653CB36244ADBE0F",
+    "name": "Ruha",
+    "version": "1.0.9"
+   },
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.84"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 54,
+   "classes": 137,
+   "static_kb": 546,
+   "functions_types": 123,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 25,
+   "static_kb": 39,
+   "functions_types": 14,
    "static_initializers": 1
   },
   "ci": true
@@ -10009,7 +10350,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 54,
    "classes": 78,
@@ -10055,7 +10396,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 284,
    "classes": 395,
@@ -10211,7 +10552,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 4,
+  "submissions": 5,
   "values": {
    "script_files": 2,
    "classes": 3,
