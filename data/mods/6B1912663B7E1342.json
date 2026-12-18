@@ -1,0 +1,64 @@
+{
+ "guid": "6B1912663B7E1342",
+ "name": "TestProjectKiezmann",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.3",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "621D3771875C1D3D",
+     "name": "Car Radio4All - PARTLY BROKEN",
+     "version": "1.0.8"
+    },
+    {
+     "guid": "62E354B50264C08F",
+     "name": "Project Sonar - Radio Stations",
+     "version": "1.1.21"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 30,
+    "classes": 56,
+    "static_kb": 136,
+    "functions_types": 28,
+    "static_initializers": 2
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 57,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-16",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.27",
+     "values": {
+      "script_files": 30,
+      "classes": 56,
+      "static_kb": 136,
+      "functions_types": 28,
+      "static_initializers": 2
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": -83.2,
+     "world_load_ms": -157.6
+    }
+   ]
+  }
+ ]
+}

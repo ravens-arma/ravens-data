@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 43,
+  "submissions": 44,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -3979,7 +3979,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 31,
    "classes": 45,
@@ -4216,7 +4216,7 @@
   "mod_version": "1.0.8",
   "built_for": "1.7.0.49",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 0,
    "classes": 0,
@@ -4343,7 +4343,7 @@
   "mod_version": "1.0.15",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 60,
    "classes": 159,
@@ -4953,6 +4953,57 @@
   "ci": true
  },
  {
+  "guid": "6A935A70063F13E8",
+  "name": "COE2 x Deko Hacking",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.22",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5ED61DC0AFE17E8E",
+    "name": "Kex Scenario Core",
+    "version": "0.4.45"
+   },
+   {
+    "guid": "60926835F4A7B0CA",
+    "name": "COE2",
+    "version": "2.3.6"
+   },
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "6A89697B0864AC36",
+    "name": "Deko Hacking",
+    "version": "1.0.64"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 442,
+   "classes": 922,
+   "static_kb": 2207,
+   "functions_types": 486,
+   "static_initializers": 31
+  },
+  "own": {
+   "script_files": 25,
+   "classes": 111,
+   "static_kb": 362,
+   "functions_types": 89,
+   "static_initializers": 2
+  },
+  "ci": true
+ },
+ {
   "guid": "68FCF11534562F2E",
   "name": "Competent AI driving",
   "game_version": "1.9.0.42",
@@ -5020,6 +5071,30 @@
    "classes": 311,
    "static_kb": 1154,
    "functions_types": 232,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AD6C63AAC2A63D1",
+  "name": "Congos Mission Architect",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.2.0",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 45,
+   "classes": 313,
+   "static_kb": 886,
+   "functions_types": 209,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 45,
+   "classes": 313,
+   "static_kb": 886,
+   "functions_types": 209,
    "static_initializers": 0
   },
   "ci": true
@@ -5553,6 +5628,30 @@
   "ci": true
  },
  {
+  "guid": "6A89697B0864AC36",
+  "name": "Deko Hacking",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.64",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 99,
+   "classes": 300,
+   "static_kb": 1047,
+   "functions_types": 235,
+   "static_initializers": 8
+  },
+  "own": {
+   "script_files": 99,
+   "classes": 300,
+   "static_kb": 1047,
+   "functions_types": 235,
+   "static_initializers": 8
+  },
+  "ci": true
+ },
+ {
   "guid": "6A53544AB569AFF1",
   "name": "DEVO Discord Status",
   "game_version": "1.9.0.42",
@@ -5679,7 +5778,7 @@
   "mod_version": "1.0.6",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 4,
+  "submissions": 5,
   "values": {
    "script_files": 38,
    "classes": 175,
@@ -5830,7 +5929,7 @@
   "mod_version": "1.10.0",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 24,
    "classes": 32,
@@ -6376,6 +6475,30 @@
   "ci": true
  },
  {
+  "guid": "684CE8AA3B1D6573",
+  "name": "GC Suppression",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.7.2",
+  "built_for": "1.8.0.10",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 7,
+   "classes": 8,
+   "static_kb": 44,
+   "functions_types": 5,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 8,
+   "static_kb": 44,
+   "functions_types": 5,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
   "guid": "68D40B4560B0AF78",
   "name": "GM Markers",
   "game_version": "1.9.0.42",
@@ -6502,7 +6625,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 4,
+  "submissions": 5,
   "values": {
    "script_files": 36,
    "classes": 55,
@@ -6646,7 +6769,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 33,
    "classes": 99,
@@ -6890,7 +7013,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 40,
    "classes": 120,
@@ -6976,7 +7099,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 4,
+  "submissions": 5,
   "values": {
    "script_files": 33,
    "classes": 99,
@@ -7100,7 +7223,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 35,
    "classes": 101,
@@ -7239,6 +7362,57 @@
     "guid": "651834C8D77BF86B",
     "name": "GRS - Modular Vests \u0026 Rigs",
     "version": "1.0.45"
+   },
+   {
+    "guid": "657B064AE0E231DF",
+    "name": "GRS - Patches",
+    "version": "1.0.27"
+   },
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   },
+   {
+    "guid": "6A2975EAD3E138CE",
+    "name": "arsenal",
+    "version": "0.0.43"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 40,
+   "classes": 116,
+   "static_kb": 130,
+   "functions_types": 24,
+   "static_initializers": 3
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 7,
+   "static_kb": 16,
+   "functions_types": 4,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
+  "guid": "6A151CBBC7B43726",
+  "name": "GRS Armor Plates",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "6515672F96701110",
+    "name": "GRS - Essentials",
+    "version": "1.0.71"
+   },
+   {
+    "guid": "651834C8D77BF86B",
+    "name": "GRS - Modular Vests \u0026 Rigs",
+    "version": "1.0.46"
    },
    {
     "guid": "657B064AE0E231DF",
@@ -7762,7 +7936,7 @@
   "mod_version": "1.9.1",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 12,
    "classes": 14,
@@ -7871,6 +8045,37 @@
    "classes": 2,
    "static_kb": 9,
    "functions_types": 2,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6566406190232297",
+  "name": "Integrity - Desert Addon US",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.2.9",
+  "built_for": "1.6.0.119",
+  "needs": [
+   {
+    "guid": "69231459DC470DF9",
+    "name": "Integrity Script System",
+    "version": "0.4.2"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 2,
+   "classes": 6,
+   "static_kb": 11,
+   "functions_types": 3,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
    "static_initializers": 0
   },
   "ci": true
@@ -9086,6 +9291,37 @@
   "ci": true
  },
  {
+  "guid": "62E354B50264C08F",
+  "name": "Project Sonar - Radio Stations",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.1.21",
+  "built_for": "1.9.0.37",
+  "needs": [
+   {
+    "guid": "621D3771875C1D3D",
+    "name": "Car Radio4All - PARTLY BROKEN",
+    "version": "1.0.8"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 30,
+   "classes": 56,
+   "static_kb": 136,
+   "functions_types": 28,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 30,
+   "classes": 56,
+   "static_kb": 136,
+   "functions_types": 28,
+   "static_initializers": 2
+  },
+  "ci": true
+ },
+ {
   "guid": "68996556700D5CA1",
   "name": "Prontos Parachutes",
   "game_version": "1.9.0.42",
@@ -9116,7 +9352,7 @@
   "mod_version": "1.0.3",
   "built_for": "1.9.0.47",
   "status": "submitted",
-  "submissions": 5,
+  "submissions": 6,
   "values": {
    "script_files": 6,
    "classes": 9,
@@ -9238,7 +9474,7 @@
   "mod_version": "1.9.9",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 77,
    "classes": 186,
@@ -9252,6 +9488,42 @@
    "static_kb": 888,
    "functions_types": 236,
    "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AC419480B6E5844",
+  "name": "Radio Hold Animation",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.14",
+  "built_for": "1.9.0.37",
+  "needs": [
+   {
+    "guid": "61ECB5EFAA346151",
+    "name": "TacticalAnimationOverhaul TEST",
+    "version": "2.0.78"
+   },
+   {
+    "guid": "68E48106A721D64F",
+    "name": "EH_GUNPLAY",
+    "version": "1.10.0"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 43,
+   "classes": 58,
+   "static_kb": 273,
+   "functions_types": 27,
+   "static_initializers": 4
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 3,
+   "static_kb": 8,
+   "functions_types": 2,
+   "static_initializers": 0
   },
   "ci": true
  },
@@ -9926,7 +10198,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 3,
+  "submissions": 4,
   "values": {
    "script_files": 552,
    "classes": 1282,
@@ -10717,6 +10989,207 @@
   "ci": true
  },
  {
+  "guid": "69AF0C354A786ED3",
+  "name": "SFD NATO_BUNDESWEHR",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.15",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "3B8081D9CAD979D2",
+    "name": "WCS_RHS_Scopes",
+    "version": "9.1.1"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5281"
+   },
+   {
+    "guid": "59673B087BFF710C",
+    "name": "Bundeswehr Mod",
+    "version": "0.3.0"
+   },
+   {
+    "guid": "5D0551624969C92E",
+    "name": "Zeliks Character",
+    "version": "1.1.21"
+   },
+   {
+    "guid": "5E8CA06EE59E7F13",
+    "name": "Prontos Brit Kit",
+    "version": "1.2.66"
+   },
+   {
+    "guid": "606B100247F5C709",
+    "name": "Bacon Loadout Editor",
+    "version": "1.9.0"
+   },
+   {
+    "guid": "607890C143259412",
+    "name": "Bundeswehr Equipment - Stable",
+    "version": "3.0.0"
+   },
+   {
+    "guid": "6152CB0BD0684837",
+    "name": "WCS_Clothing",
+    "version": "9.1.1"
+   },
+   {
+    "guid": "615806DC6C57AF02",
+    "name": "WCS_NATO",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "615818DA7C0343FD",
+    "name": "WCS_RU",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "616D46068078051D",
+    "name": "IR Laser Light Show",
+    "version": "0.1.15"
+   },
+   {
+    "guid": "61C74A8B647617DA",
+    "name": "WCS_Attachments",
+    "version": "9.1.1"
+   },
+   {
+    "guid": "624702ECDEC10628",
+    "name": "Prontos L403A1",
+    "version": "1.0.21"
+   },
+   {
+    "guid": "629929B931C6E4C8",
+    "name": "GFO - Group Flag Overhaul",
+    "version": "1.0.4"
+   },
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   },
+   {
+    "guid": "62A668F513428630",
+    "name": "WCS_Scopes",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "631A9C6C92283C44",
+    "name": "Pronto Hub",
+    "version": "1.0.101"
+   },
+   {
+    "guid": "631C3C1AEE9C90BC",
+    "name": "WCS_Sounds",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "6453312931757090",
+    "name": "Midnights Equipment",
+    "version": "1.1.75"
+   },
+   {
+    "guid": "64656BF043969017",
+    "name": "Prontos Attachments",
+    "version": "1.0.21"
+   },
+   {
+    "guid": "65117E01FC88FE08",
+    "name": "RTG Armbands",
+    "version": "1.0.5"
+   },
+   {
+    "guid": "652C4AE57E042BFA",
+    "name": "Midnight Core",
+    "version": "2.0.31"
+   },
+   {
+    "guid": "6586079789278413",
+    "name": "ACE Medical Core Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "65CF7AE8574E06D2",
+    "name": "WCS_Weapons",
+    "version": "9.1.2"
+   },
+   {
+    "guid": "65F929DF622BAD50",
+    "name": "WCS_RHS_Weapons",
+    "version": "9.1.1"
+   },
+   {
+    "guid": "6602C1EC7E5A4A87",
+    "name": "WCS_Clothing_Assets",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "68577A6878A7ECAC",
+    "name": "Goliaths DiveSuit",
+    "version": "1.0.15"
+   },
+   {
+    "guid": "68F006D910E7546F",
+    "name": "WCS_Weapon_Scripts",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "6A6509AC32B5A49A",
+    "name": "Minnesinger Clothes",
+    "version": "0.9.11"
+   },
+   {
+    "guid": "6A717EEA63A35E67",
+    "name": "WCS_RHS_Attachments",
+    "version": "9.0.2"
+   },
+   {
+    "guid": "6AAE2A3269AD5C39",
+    "name": "WCS_RHS_Sounds",
+    "version": "9.1.0"
+   },
+   {
+    "guid": "6AAEEB19367529A1",
+    "name": "WCS_RHS_Clothing",
+    "version": "9.1.1"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5281"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 1308,
+   "classes": 3578,
+   "static_kb": 7942,
+   "functions_types": 1296,
+   "static_initializers": 87
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 43,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "69B252D91D8172C2",
   "name": "SH-SimulatedMovement",
   "game_version": "1.9.0.42",
@@ -11093,6 +11566,37 @@
   "ci": true
  },
  {
+  "guid": "6AF951B8EC906073",
+  "name": "Silence PVE - Civilians",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.104"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 54,
+   "classes": 128,
+   "static_kb": 588,
+   "functions_types": 124,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 5,
+   "classes": 10,
+   "static_kb": 23,
+   "functions_types": 5,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6AFA45C0DB47E817",
   "name": "Silence PVE - DCO Commanders",
   "game_version": "1.9.0.42",
@@ -11268,6 +11772,42 @@
    "classes": 8,
    "static_kb": 33,
    "functions_types": 9,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AFA45C0DB47E817",
+  "name": "Silence PVE - DCO Commanders",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5EDAAE0D3CC60D6B",
+    "name": "DCO_AI Reforger",
+    "version": "0.4.149"
+   },
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.104"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 455,
+   "classes": 2378,
+   "static_kb": 9470,
+   "functions_types": 1732,
+   "static_initializers": -4
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 8,
+   "static_kb": 30,
+   "functions_types": 8,
    "static_initializers": 0
   },
   "ci": true
@@ -11536,6 +12076,47 @@
   "ci": true
  },
  {
+  "guid": "6AF93E5B96F3017E",
+  "name": "Silence PVE - Kunar",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.8",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5C9691EA7FD7A79F",
+    "name": "KunarProvince",
+    "version": "1.0.51"
+   },
+   {
+    "guid": "60B524F7A5AE96A8",
+    "name": "ArmaTerrainCore",
+    "version": "1.1.10"
+   },
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.104"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 56,
+   "classes": 134,
+   "static_kb": 590,
+   "functions_types": 129,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 16,
+   "static_kb": 25,
+   "functions_types": 10,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6AF950B4F482FAFE",
   "name": "Silence PVE - Player Scaling",
   "game_version": "1.9.0.42",
@@ -11733,6 +12314,37 @@
    "classes": 3,
    "static_kb": 5,
    "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AF950B4F482FAFE",
+  "name": "Silence PVE - Player Scaling",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.2",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.104"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 52,
+   "classes": 121,
+   "static_kb": 572,
+   "functions_types": 121,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 3,
+   "static_kb": 7,
+   "functions_types": 2,
    "static_initializers": 0
   },
   "ci": true
@@ -12001,6 +12613,42 @@
    "script_files": 7,
    "classes": 25,
    "static_kb": 39,
+   "functions_types": 15,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AFB02DEE85D5A44",
+  "name": "Silence PVE - Ruha",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "653CB36244ADBE0F",
+    "name": "Ruha",
+    "version": "1.0.9"
+   },
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.104"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 58,
+   "classes": 145,
+   "static_kb": 605,
+   "functions_types": 135,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 25,
+   "static_kb": 38,
    "functions_types": 15,
    "static_initializers": 1
   },
@@ -12589,6 +13237,42 @@
    "classes": 71,
    "static_kb": 12,
    "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6B1912663B7E1342",
+  "name": "TestProjectKiezmann",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "621D3771875C1D3D",
+    "name": "Car Radio4All - PARTLY BROKEN",
+    "version": "1.0.8"
+   },
+   {
+    "guid": "62E354B50264C08F",
+    "name": "Project Sonar - Radio Stations",
+    "version": "1.1.21"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 30,
+   "classes": 56,
+   "static_kb": 136,
+   "functions_types": 28,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
    "static_initializers": 0
   },
   "ci": true

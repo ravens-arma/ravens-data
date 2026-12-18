@@ -292,6 +292,79 @@
      "world_load_ms": 2983.5
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.22",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "5ED61DC0AFE17E8E",
+     "name": "Kex Scenario Core",
+     "version": "0.4.45"
+    },
+    {
+     "guid": "60926835F4A7B0CA",
+     "name": "COE2",
+     "version": "2.3.6"
+    },
+    {
+     "guid": "65AD7C249E4ECDFB",
+     "name": "ACE Captives Dev",
+     "version": "1.5.42"
+    },
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.42"
+    },
+    {
+     "guid": "6A89697B0864AC36",
+     "name": "Deko Hacking",
+     "version": "1.0.64"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 442,
+    "classes": 922,
+    "static_kb": 2207,
+    "functions_types": 486,
+    "static_initializers": 31
+   },
+   "own": {
+    "script_files": 25,
+    "classes": 111,
+    "static_kb": 362,
+    "functions_types": 89,
+    "static_initializers": 2
+   },
+   "submissions": [
+    {
+     "issue": 57,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-16",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.27",
+     "values": {
+      "script_files": 442,
+      "classes": 922,
+      "static_kb": 2207,
+      "functions_types": 486,
+      "static_initializers": 31
+     },
+     "own": {
+      "script_files": 25,
+      "classes": 111,
+      "static_kb": 362,
+      "functions_types": 89,
+      "static_initializers": 2
+     },
+     "compile_ms": 74.5,
+     "world_load_ms": 194.6
+    }
+   ]
   }
  ]
 }

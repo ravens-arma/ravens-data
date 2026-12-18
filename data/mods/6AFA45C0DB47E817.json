@@ -291,6 +291,64 @@
      "world_load_ms": 2967.9
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.4",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "5EDAAE0D3CC60D6B",
+     "name": "DCO_AI Reforger",
+     "version": "0.4.149"
+    },
+    {
+     "guid": "69EAC5DC179C48C8",
+     "name": "Silence - PVE Remix Mod",
+     "version": "1.1.104"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 455,
+    "classes": 2378,
+    "static_kb": 9470,
+    "functions_types": 1732,
+    "static_initializers": -4
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 8,
+    "static_kb": 30,
+    "functions_types": 8,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 57,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-16",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.27",
+     "values": {
+      "script_files": 455,
+      "classes": 2378,
+      "static_kb": 9470,
+      "functions_types": 1732,
+      "static_initializers": -4
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 8,
+      "static_kb": 30,
+      "functions_types": 8,
+      "static_initializers": 0
+     },
+     "compile_ms": 361.5,
+     "world_load_ms": -41.5
+    }
+   ]
   }
  ]
 }
