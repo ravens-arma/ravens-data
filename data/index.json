@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 40,
+  "submissions": 41,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -9622,7 +9622,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 1308,
    "classes": 3578,
