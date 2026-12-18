@@ -179,6 +179,64 @@
      "world_load_ms": -2077.2
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.17.5320",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "1337C0DE5DABBEEF",
+     "name": "RHS - Content Pack 01",
+     "version": "0.17.5320"
+    },
+    {
+     "guid": "BADC0DEDABBEDA5E",
+     "name": "RHS - Content Pack 02",
+     "version": "0.17.5320"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 552,
+    "classes": 1255,
+    "static_kb": 3547,
+    "functions_types": 553,
+    "static_initializers": 57
+   },
+   "own": {
+    "script_files": 552,
+    "classes": 1255,
+    "static_kb": 3547,
+    "functions_types": 553,
+    "static_initializers": 57
+   },
+   "submissions": [
+    {
+     "issue": 63,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 552,
+      "classes": 1255,
+      "static_kb": 3547,
+      "functions_types": 553,
+      "static_initializers": 57
+     },
+     "own": {
+      "script_files": 552,
+      "classes": 1255,
+      "static_kb": 3547,
+      "functions_types": 553,
+      "static_initializers": 57
+     },
+     "compile_ms": 138.7,
+     "world_load_ms": 197.2
+    }
+   ]
   }
  ]
 }

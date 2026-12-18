@@ -1,6 +1,6 @@
 {
  "guid": "62F364B35E9B51B0",
- "name": "Wirecutters 2",
+ "name": "DEPRECATED use ACE Wirecutters",
  "entries": [
   {
    "game_version": "1.9.0.42",
@@ -97,6 +97,52 @@
      },
      "compile_ms": -32.4,
      "world_load_ms": 2286.2
+    }
+   ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.1.13",
+   "built_for": "1.9.0.42",
+   "status": "submitted",
+   "values": {
+    "script_files": 2,
+    "classes": 3,
+    "static_kb": 4,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 2,
+    "classes": 3,
+    "static_kb": 4,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 63,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 2,
+      "classes": 3,
+      "static_kb": 4,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 2,
+      "classes": 3,
+      "static_kb": 4,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "compile_ms": -177.4,
+     "world_load_ms": -619.1
     }
    ]
   }
