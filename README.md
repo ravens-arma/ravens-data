@@ -66,9 +66,12 @@ The method and every measurement: [DESIGN.md, "Script limits"](https://github.co
 
 **Measuring workflow:** every day `measure.yml` checks the mods of [watchlist.json](watchlist.json) on the Workshop
 and measures those whose current version (or the current version of a mod they need) has no value yet; after a game
-update all of them. Each group of mods runs on its own GitHub runner and ends in an issue labelled `ci-review`. The
-maintainer reviews it: the label `measurement` files it like any submission, closing it drops it. Its values are
-marked **ci** and never confirm themselves: a person's measurement confirms them.
+update all of them. Each group of mods runs on its own GitHub runner and ends in an issue labelled `ci-review`,
+filed right away when Muninn takes it and no value differs from an earlier measurement. Otherwise it waits for the
+maintainer: the label `measurement` files it like any submission, closing it drops it. Its values are marked **ci**
+and never confirm themselves: a person's measurement confirms them. A mod version that does not start (a script
+that does not compile on the current game version, a needed mod gone from the Workshop) goes into
+[ci/not-started.json](ci/not-started.json) and is tried again only when the mod or the game has a new version.
 
 **Measurement requests:** no Muninn and no server of your own needed. Open a
 [request](https://github.com/ravens-arma/ravens-data/issues/new?template=request.yml) with the mods of your modset

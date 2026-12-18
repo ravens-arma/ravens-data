@@ -5,11 +5,15 @@ name: Measure watched mods
 #            current versions of what they need) the data does not hold yet; after a game update (new Steam build of
 #            the dedicated server) every watched mod. The plan comes in groups that fit one runner.
 #   measure  one job per group, on its own runner: installs the dedicated server, measures with
-#            muninn initcost -mods <group> -alone -limits, and opens an issue with the measurement and the label
-#            ci-review. Nothing is filed yet. The runner is thrown away afterwards (downloads included).
+#            muninn initcost -mods <group> -alone -limits, opens an issue with the measurement (label ci-review)
+#            and files it right away (as github-actions[bot], shown as "ci" and never confirming itself) when
+#            Muninn takes it and no value differs from an earlier measurement. Mods that did not start for a lasting
+#            reason (compile error, needed mod gone) go into ci/not-started.json and are not planned again until the
+#            mod or the game has a new version. The runner is thrown away afterwards (downloads included).
 #   done     remembers the server build once every group measured.
-# The maintainer reviews each issue: the label "measurement" files it (workflow file.yml, as github-actions[bot],
-# shown as "ci" and never confirming itself); closing it drops it. /withdraw takes filed data back.
+# What is not filed stays open for the maintainer (since 18 December 2026; before, every issue waited for review and
+# the unreviewed ones were measured again every day): the label "measurement" files it (file.yml), closing it drops
+# it. The plan leaves out mod versions that wait in an open review issue. /withdraw takes filed data back.
 
 on:
   # four runs a day (ci/rules.json run_at and runs_per_day): the 04:17 run measures the watched mods and the
@@ -74,6 +78,7 @@ jobs:
       - name: Plan
         id: plan
         env:
+          GH_TOKEN: ${{ github.token }}
           ALL: ${{ inputs.all }}
           BUILD: ${{ steps.build.outputs.build }}
           CRON: ${{ github.event.schedule }}
@@ -89,13 +94,22 @@ jobs:
           # pinned to their versions; Muninn marks them planned in the queue file, committed below
           queue=""
           if /tmp/muninn/muninn data 2>&1 | grep -q -- '-queue'; then queue="-queue ci/requests.json -rules ci/rules.json"; fi
-          /tmp/muninn/muninn data watch -watchlist "$watchlist" -index data/index.json $flags $queue -o /tmp/plan.json
-          echo "groups=$(jq -c '[.groups[] | {id, mods, issues: (.issues // [])}]' /tmp/plan.json)" >> "$GITHUB_OUTPUT"
-          echo "count=$(jq '.groups | length' /tmp/plan.json)" >> "$GITHUB_OUTPUT"
+          # mod versions that did not start, and those waiting in an open review issue, are not planned again
+          # (Muninn 0.11.28 and later)
+          skip=""
+          if /tmp/muninn/muninn data 2>&1 | grep -q -- '-not-started'; then
+            gh issue list --repo "$GITHUB_REPOSITORY" --label ci-review --state open --limit 200 --json number,body > /tmp/review.json
+            skip="-not-started ci/not-started.json -review /tmp/review.json"
+          fi
+          /tmp/muninn/muninn data watch -watchlist "$watchlist" -index data/index.json $flags $queue $skip -o /tmp/plan.json
+          # a run without anything due has "groups": null
+          echo "groups=$(jq -c '[(.groups // [])[] | {id, mods, issues: (.issues // [])}]' /tmp/plan.json)" >> "$GITHUB_OUTPUT"
+          echo "count=$(jq '(.groups // []) | length' /tmp/plan.json)" >> "$GITHUB_OUTPUT"
           {
             echo "### Plan"
-            jq -r '"\(.watched) watched, \(.due) due, \(.groups | length) groups"' /tmp/plan.json
-            jq -r '.groups[] | "- group \(.id): \(.names | length) mods, \(.bytes / 1073741824 * 10 | floor / 10) GB"' /tmp/plan.json
+            jq -r '"\(.watched) watched, \(.due) due, \((.groups // []) | length) groups"' /tmp/plan.json
+            jq -r '(.groups // [])[] | "- group \(.id): \(.names | length) mods, \(.bytes / 1073741824 * 10 | floor / 10) GB"' /tmp/plan.json
+            jq -r '(.skipped // [])[] | "- skipped: \(.)"' /tmp/plan.json
             jq -r '(.left_out // [])[] | "- left out: \(.)"' /tmp/plan.json
             jq -r '(.errors // [])[] | "- error: \(.)"' /tmp/plan.json
           } >> "$GITHUB_STEP_SUMMARY"
@@ -106,6 +120,20 @@ jobs:
             git commit -m "ci: requests planned"
             for i in 1 2 3; do git push && break; git pull --rebase; done
           fi
+
+      - name: Close answered requests
+        # a queued request whose mods have all left the queue (filed, or measured by someone else) is done
+        if: hashFiles('ci/requests.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          left=$(jq -c '[.queue[] | .issue, (.others // [])[]] | unique' ci/requests.json)
+          for n in $(gh issue list --repo "$GITHUB_REPOSITORY" --label queued --state open --json number --jq '.[].number'); do
+            if [ "$(jq --argjson n "$n" 'index($n) != null' <<< "$left")" = false ]; then
+              gh issue comment "$n" --repo "$GITHUB_REPOSITORY" --body "Every mod of this request is measured and filed: see the [table](https://ravens-arma.github.io/ravens-data/). Thank you!"
+              gh issue close "$n" --repo "$GITHUB_REPOSITORY" --reason completed
+            fi
+          done
 
   measure:
     needs: plan
@@ -118,6 +146,8 @@ jobs:
       matrix:
         group: ${{ fromJson(needs.plan.outputs.groups) }}
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
       - name: Make room (the server and the mods need the disk)
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
@@ -155,26 +185,84 @@ jobs:
           /tmp/muninn/muninn initcost -mods "$MODS" -alone -limits -no-submit $lists -server "$HOME/server" \
             -cache "$HOME/mods" -o "$HOME/out" -timeout 20m
 
-      - name: Open the issue for review
+      - name: Open the issue and file it
         env:
           GH_TOKEN: ${{ github.token }}
           GROUP: ${{ matrix.group.id }}
           ISSUES: ${{ join(matrix.group.issues, ' ') }}
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          game=$(jq -r .game_version "$HOME/out/initcost.json")
+          out="$HOME/out/initcost.json"
+          game=$(jq -r .game_version "$out")
+          measured=$(jq '[.mods[] | select(.not_measured == null)] | length' "$out")
           {
             # "#" is not in the expression above: after a space YAML takes it for a comment
             if [ -n "$ISSUES" ]; then echo "Requested in $(printf '#%s ' $ISSUES | sed 's/ $//; s/ /, /g')."; echo; fi
-            echo "Measured by the [measuring workflow]($RUN), group $GROUP. **Review before filing**: the label"
+            echo "Measured by the [measuring workflow]($RUN), group $GROUP. Filed right away when Muninn takes it and"
+            echo "no value differs from an earlier measurement; otherwise it waits for review: the label"
             echo "\`measurement\` files it, closing the issue drops it."
             echo
-            /tmp/muninn/muninn data body "$HOME/out/initcost.json"
+            /tmp/muninn/muninn data body "$out"
           } > /tmp/body.md
           size=$(wc -c < /tmp/body.md)
           if [ "$size" -gt 65000 ]; then echo "issue body $size bytes, more than GitHub takes"; exit 1; fi
-          gh issue create --repo "$GITHUB_REPOSITORY" --title "CI measurement: group $GROUP, game $game" \
-            --label ci-review --body-file /tmp/body.md
+          issue=""
+          if [ "$measured" -gt 0 ]; then
+            url=$(gh issue create --repo "$GITHUB_REPOSITORY" --title "CI measurement: group $GROUP, game $game" \
+              --label ci-review --body-file /tmp/body.md)
+            issue=${url##*/}
+            echo "opened $url"
+          else
+            echo "no mod of the group was measured: no issue" | tee -a "$GITHUB_STEP_SUMMARY"
+            jq -r '.mods[] | "- \(.name) \(.version // ""): \(.not_measured)"' "$out" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          # Muninn 0.11.28 and later: record what did not start and file the measurement in one commit
+          if ! /tmp/muninn/muninn data 2>&1 | grep -q -- '-hold-differs'; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          set +e # the exit status of muninn data add decides below
+          status=none
+          for try in 1 2 3 4 5 6; do
+            # on the newest data; when another group pushed in between, the push fails and this is done again
+            git fetch -q origin "$GITHUB_REF_NAME" && git reset -q --hard FETCH_HEAD
+            /tmp/muninn/muninn data not-started -not-started ci/not-started.json -issue "${issue:-0}" "$out"
+            status=none
+            if [ -n "$issue" ]; then
+              /tmp/muninn/muninn data add -data data -by "github-actions[bot]" -issue "$issue" -reply /tmp/reply.md \
+                -hold-differs /tmp/body.md
+              status=$?
+              # held (4) or not taken (3): nothing of data/ goes in, the issue waits for review
+              if [ "$status" != 0 ]; then git checkout -q -- data; git clean -qfd data; fi
+              if [ "$status" = 0 ]; then /tmp/muninn/muninn data built-for -data data || true; fi
+            fi
+            git add data
+            [ -f ci/not-started.json ] && git add ci/not-started.json
+            if git diff --cached --quiet; then break; fi
+            msg="ci: mods that did not start, group $GROUP"
+            if [ "$status" = 0 ]; then msg="data: measurement from #$issue"; fi
+            git commit -q -m "$msg"
+            if git push -q; then break; fi
+            status=push
+            sleep $((try * 5 + RANDOM % 10))
+          done
+          [ -z "$issue" ] && exit 0
+          case "$status" in
+            0)
+              gh issue comment "$issue" --repo "$GITHUB_REPOSITORY" --body-file /tmp/reply.md
+              gh issue edit "$issue" --repo "$GITHUB_REPOSITORY" --add-label measurement
+              gh issue close "$issue" --repo "$GITHUB_REPOSITORY" --reason completed
+              for n in $ISSUES; do
+                gh issue comment "$n" --repo "$GITHUB_REPOSITORY" --body "Measured and filed in #$issue."
+              done ;;
+            4)
+              { echo "**Held for review:** a value differs from an earlier measurement. The label \`measurement\` files it anyway, closing the issue drops it."; echo; cat /tmp/reply.md; } > /tmp/held.md
+              gh issue comment "$issue" --repo "$GITHUB_REPOSITORY" --body-file /tmp/held.md ;;
+            3)
+              gh issue comment "$issue" --repo "$GITHUB_REPOSITORY" --body-file /tmp/reply.md
+              gh issue edit "$issue" --repo "$GITHUB_REPOSITORY" --add-label rejected ;;
+            *)
+              echo "filing failed ($status): the issue waits for review"; exit 1 ;;
+          esac
 
       - name: Keep the report
         if: always()

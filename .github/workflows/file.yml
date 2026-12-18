@@ -18,7 +18,10 @@ permissions:
 
 jobs:
   file:
-    if: github.event.issue.state == 'open' && contains(github.event.issue.labels.*.name, 'measurement')
+    # a request (label "request") carries no measurement: "measurement" on it was a mix-up (#44, #50)
+    if: >-
+      github.event.issue.state == 'open' && contains(github.event.issue.labels.*.name, 'measurement') &&
+      !contains(github.event.issue.labels.*.name, 'request')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
