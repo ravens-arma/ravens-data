@@ -1,0 +1,69 @@
+{
+ "guid": "6AB570383C76A7E4",
+ "name": "Quick Clot",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.1",
+   "built_for": "1.8.0.13",
+   "needs": [
+    {
+     "guid": "6586079789278413",
+     "name": "ACE Medical Core Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.45"
+    },
+    {
+     "guid": "65AD7D4F994EA327",
+     "name": "ACE Medical Circulation Dev",
+     "version": "1.5.44"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 268,
+    "classes": 380,
+    "static_kb": 553,
+    "functions_types": 113,
+    "static_initializers": 16
+   },
+   "own": {
+    "script_files": 9,
+    "classes": 10,
+    "static_kb": 13,
+    "functions_types": 2,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 61,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 268,
+      "classes": 380,
+      "static_kb": 553,
+      "functions_types": 113,
+      "static_initializers": 16
+     },
+     "own": {
+      "script_files": 9,
+      "classes": 10,
+      "static_kb": 13,
+      "functions_types": 2,
+      "static_initializers": 0
+     },
+     "compile_ms": 19,
+     "world_load_ms": 1522.7
+    }
+   ]
+  }
+ ]
+}

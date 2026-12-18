@@ -1,0 +1,59 @@
+{
+ "guid": "FC1402F65B2F4A45",
+ "name": "EXPBG Gamemaster Tools",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.15.2",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "AE27DCE212F2C44D",
+     "name": "EXPBG Gamemaster Data",
+     "version": "0.1.14"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 335,
+    "classes": 1221,
+    "static_kb": 5554,
+    "functions_types": 649,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 335,
+    "classes": 1221,
+    "static_kb": 5554,
+    "functions_types": 649,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 61,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 335,
+      "classes": 1221,
+      "static_kb": 5554,
+      "functions_types": 649,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 335,
+      "classes": 1221,
+      "static_kb": 5554,
+      "functions_types": 649,
+      "static_initializers": 0
+     },
+     "compile_ms": 258.2,
+     "world_load_ms": 1763
+    }
+   ]
+  }
+ ]
+}

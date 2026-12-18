@@ -1,0 +1,59 @@
+{
+ "guid": "65666CA764BB11E9",
+ "name": "RUK IED",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.19",
+   "built_for": "1.6.0.68",
+   "needs": [
+    {
+     "guid": "62F364B35E9B51B0",
+     "name": "DEPRECATED use ACE Wirecutters",
+     "version": "1.1.13"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 21,
+    "classes": 25,
+    "static_kb": 54,
+    "functions_types": 3,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 19,
+    "classes": 22,
+    "static_kb": 50,
+    "functions_types": 2,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 61,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 21,
+      "classes": 25,
+      "static_kb": 54,
+      "functions_types": 3,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 19,
+      "classes": 22,
+      "static_kb": 50,
+      "functions_types": 2,
+      "static_initializers": 0
+     },
+     "compile_ms": 120.5,
+     "world_load_ms": 2013.4
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "guid": "6ACD64D3EB4ADA44",
+ "name": "Yonkos Drinkables",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.14",
+   "built_for": "1.9.0.42",
+   "status": "submitted",
+   "values": {
+    "script_files": 39,
+    "classes": 154,
+    "static_kb": 457,
+    "functions_types": 83,
+    "static_initializers": 10
+   },
+   "own": {
+    "script_files": 39,
+    "classes": 154,
+    "static_kb": 457,
+    "functions_types": 83,
+    "static_initializers": 10
+   },
+   "submissions": [
+    {
+     "issue": 61,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 39,
+      "classes": 154,
+      "static_kb": 457,
+      "functions_types": 83,
+      "static_initializers": 10
+     },
+     "own": {
+      "script_files": 39,
+      "classes": 154,
+      "static_kb": 457,
+      "functions_types": 83,
+      "static_initializers": 10
+     },
+     "compile_ms": 12.9,
+     "world_load_ms": 1431.7
+    }
+   ]
+  }
+ ]
+}

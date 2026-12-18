@@ -1,0 +1,64 @@
+{
+ "guid": "6B16EC9CA0393A91",
+ "name": "3.FschJgRgt 91 Anizay",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.0",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "6266DCA9193C705E",
+     "name": "Anizay",
+     "version": "1.0.13"
+    },
+    {
+     "guid": "6A940DE9528954EE",
+     "name": "Terrain deformation",
+     "version": "1.0.67"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 113,
+    "classes": 494,
+    "static_kb": 5657,
+    "functions_types": 794,
+    "static_initializers": 294
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 61,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 113,
+      "classes": 494,
+      "static_kb": 5657,
+      "functions_types": 794,
+      "static_initializers": 294
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 186.6,
+     "world_load_ms": 5039.6
+    }
+   ]
+  }
+ ]
+}

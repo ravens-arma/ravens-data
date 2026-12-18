@@ -1,0 +1,64 @@
+{
+ "guid": "5D87BDD47A1214E3",
+ "name": "BELLUMAR ACM x WCS Flares",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.1.0",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "version": "9.1.2"
+    },
+    {
+     "guid": "6A391ACE98228BA0",
+     "name": "ACM Flight CORE",
+     "version": "1.0.79"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 512,
+    "classes": 1342,
+    "static_kb": 5397,
+    "functions_types": 826,
+    "static_initializers": 20
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 2,
+    "static_kb": 4,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 61,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 512,
+      "classes": 1342,
+      "static_kb": 5397,
+      "functions_types": 826,
+      "static_initializers": 20
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 2,
+      "static_kb": 4,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "compile_ms": 236.8,
+     "world_load_ms": 1610.9
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "guid": "6A940DE9528954EE",
+ "name": "Terrain deformation",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.67",
+   "built_for": "1.9.0.42",
+   "status": "submitted",
+   "values": {
+    "script_files": 113,
+    "classes": 494,
+    "static_kb": 5657,
+    "functions_types": 794,
+    "static_initializers": 294
+   },
+   "own": {
+    "script_files": 113,
+    "classes": 494,
+    "static_kb": 5657,
+    "functions_types": 794,
+    "static_initializers": 294
+   },
+   "submissions": [
+    {
+     "issue": 61,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 113,
+      "classes": 494,
+      "static_kb": 5657,
+      "functions_types": 794,
+      "static_initializers": 294
+     },
+     "own": {
+      "script_files": 113,
+      "classes": 494,
+      "static_kb": 5657,
+      "functions_types": 794,
+      "static_initializers": 294
+     },
+     "compile_ms": 220.9,
+     "world_load_ms": 5239.4
+    }
+   ]
+  }
+ ]
+}

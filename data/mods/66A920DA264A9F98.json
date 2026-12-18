@@ -1,0 +1,52 @@
+{
+ "guid": "66A920DA264A9F98",
+ "name": "More GM Props",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.2",
+   "built_for": "1.8.0.13",
+   "status": "submitted",
+   "values": {
+    "script_files": 2,
+    "classes": 5,
+    "static_kb": 11,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 2,
+    "classes": 5,
+    "static_kb": 11,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 61,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 2,
+      "classes": 5,
+      "static_kb": 11,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 2,
+      "classes": 5,
+      "static_kb": 11,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "compile_ms": -31.4,
+     "world_load_ms": 1717.5
+    }
+   ]
+  }
+ ]
+}

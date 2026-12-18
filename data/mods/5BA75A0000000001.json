@@ -1,0 +1,64 @@
+{
+ "guid": "5BA75A0000000001",
+ "name": "TOW Yars ICBM",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.9",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "5A7AAD0000000001",
+     "name": "TOW THAAD",
+     "version": "1.0.6"
+    },
+    {
+     "guid": "EA5A06A6A580126F",
+     "name": "Grom TOW",
+     "version": "1.0.13"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 21,
+    "classes": 74,
+    "static_kb": 475,
+    "functions_types": 66,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 7,
+    "classes": 29,
+    "static_kb": 173,
+    "functions_types": 27,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 61,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 21,
+      "classes": 74,
+      "static_kb": 475,
+      "functions_types": 66,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 7,
+      "classes": 29,
+      "static_kb": 173,
+      "functions_types": 27,
+      "static_initializers": 0
+     },
+     "compile_ms": -31.1,
+     "world_load_ms": 1415.2
+    }
+   ]
+  }
+ ]
+}

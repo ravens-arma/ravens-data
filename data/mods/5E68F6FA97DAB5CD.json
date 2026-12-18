@@ -1,0 +1,52 @@
+{
+ "guid": "5E68F6FA97DAB5CD",
+ "name": "GRAD Undead",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.17",
+   "built_for": "1.1.0.34",
+   "status": "submitted",
+   "values": {
+    "script_files": 2,
+    "classes": 2,
+    "static_kb": 1,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 2,
+    "classes": 2,
+    "static_kb": 1,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 61,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 2,
+      "classes": 2,
+      "static_kb": 1,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 2,
+      "classes": 2,
+      "static_kb": 1,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "compile_ms": 109.8,
+     "world_load_ms": 1942
+    }
+   ]
+  }
+ ]
+}

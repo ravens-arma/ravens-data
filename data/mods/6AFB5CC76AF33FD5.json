@@ -1,0 +1,799 @@
+{
+ "guid": "6AFB5CC76AF33FD5",
+ "name": "3. FschJgRgt 91 Modliste",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.23",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "59673B087BFF710C",
+     "name": "Bundeswehr Mod",
+     "version": "0.3.0"
+    },
+    {
+     "guid": "59673B6FBB95459F",
+     "name": "BetterTracers -ABANDONED-",
+     "version": "3.0.4"
+    },
+    {
+     "guid": "5994AD5A9F33BE57",
+     "name": "Game Master FX",
+     "version": "1.9.0"
+    },
+    {
+     "guid": "59EAA899751805DF",
+     "name": "Stun Grenade",
+     "version": "1.3.0"
+    },
+    {
+     "guid": "5ABD0CB57F7E9EB1",
+     "name": "RIS Laser Attachments",
+     "version": "1.8.0"
+    },
+    {
+     "guid": "5B0D1E4380971EBD",
+     "name": "COALITION Squad Interface",
+     "version": "1.9.14"
+    },
+    {
+     "guid": "5C9758250C8C56F1",
+     "name": "Bon Action Animations",
+     "version": "1.0.4"
+    },
+    {
+     "guid": "5C9AD9EF76F6B5EA",
+     "name": "ZU-23",
+     "version": "1.7.1"
+    },
+    {
+     "guid": "5D0551624969C92E",
+     "name": "Zeliks Character",
+     "version": "1.1.21"
+    },
+    {
+     "guid": "5DC80CC55F805CAE",
+     "name": "Suspicious Item Props",
+     "version": "1.3.4"
+    },
+    {
+     "guid": "5DCE5E0D1005E001",
+     "name": "MoreCampaignBuildingAssets",
+     "version": "1.0.0"
+    },
+    {
+     "guid": "5E389BB9F58B79A6",
+     "name": "WCS_SpaceCore",
+     "version": "9.1.0"
+    },
+    {
+     "guid": "5E524E4FEECCA92B",
+     "name": "WCS_BMP-1",
+     "version": "9.0.2"
+    },
+    {
+     "guid": "5F268647F8A1A1F4",
+     "name": "CRX Enfusion A.I.",
+     "version": "1.3.78"
+    },
+    {
+     "guid": "5F2944B7474F043F",
+     "name": "Disable Game Master Budgets",
+     "version": "1.0.5"
+    },
+    {
+     "guid": "6052A9DD45564825",
+     "name": "You can sit",
+     "version": "1.0.8"
+    },
+    {
+     "guid": "606B100247F5C709",
+     "name": "Bacon Loadout Editor",
+     "version": "1.9.0"
+    },
+    {
+     "guid": "612F512CD4CB21D5",
+     "name": "WCS_Earplugs",
+     "version": "9.0.3"
+    },
+    {
+     "guid": "61B84088181A8FA4",
+     "name": "Motorbike",
+     "version": "1.0.24"
+    },
+    {
+     "guid": "61D358A07E15C5FE",
+     "name": "Vinny - Sounds",
+     "version": "1.1.2"
+    },
+    {
+     "guid": "61ECB5EFAA346151",
+     "name": "TacticalAnimationOverhaul TEST",
+     "version": "2.0.78"
+    },
+    {
+     "guid": "621D3771875C1D3D",
+     "name": "Car Radio4All - PARTLY BROKEN",
+     "version": "1.0.8"
+    },
+    {
+     "guid": "6266DCA9193C705E",
+     "name": "Anizay",
+     "version": "1.0.13"
+    },
+    {
+     "guid": "628933A0D3A0D700",
+     "name": "WCS_Mi-24V",
+     "version": "9.1.0"
+    },
+    {
+     "guid": "628F720BC527C143",
+     "name": "Rayzis Optics",
+     "version": "1.3.85"
+    },
+    {
+     "guid": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "version": "9.1.2"
+    },
+    {
+     "guid": "62CCD69DD17E4F2F",
+     "name": "AKI_Core",
+     "version": "9.0.2"
+    },
+    {
+     "guid": "62E354B50264C08F",
+     "name": "Project Sonar - Radio Stations",
+     "version": "1.1.21"
+    },
+    {
+     "guid": "62F364B35E9B51B0",
+     "name": "DEPRECATED use ACE Wirecutters",
+     "version": "1.1.13"
+    },
+    {
+     "guid": "632759EBF041FA2D",
+     "name": "CM-SquadRadioSound",
+     "version": "0.0.11"
+    },
+    {
+     "guid": "632F64CB7D65D1FC",
+     "name": "TraceVehCore",
+     "version": "1.0.67"
+    },
+    {
+     "guid": "633D67EA4C3EDB17",
+     "name": "T.A.O DEV",
+     "version": "1.0.64"
+    },
+    {
+     "guid": "645F08FA9E7CDEDE",
+     "name": "Attachment Framework",
+     "version": "1.0.43"
+    },
+    {
+     "guid": "646B350F36C6D3E4",
+     "name": "Breachable Doors",
+     "version": "1.1.11"
+    },
+    {
+     "guid": "64722DADC53CB75E",
+     "name": "NV-System",
+     "version": "1.0.40"
+    },
+    {
+     "guid": "648297C0F03CE43A",
+     "name": "ModularVoiceRange",
+     "version": "0.0.19"
+    },
+    {
+     "guid": "648D682E7038491E",
+     "name": "ADSSway - Core",
+     "version": "0.3.42"
+    },
+    {
+     "guid": "6497438B19727E0D",
+     "name": "MG3 with RIS rail",
+     "version": "1.0.10"
+    },
+    {
+     "guid": "64C4C737F0774668",
+     "name": "CM-SquadRadioSound-Addon",
+     "version": "0.0.8"
+    },
+    {
+     "guid": "64CEC8E005828E5D",
+     "name": "Middle East Insurgents",
+     "version": "1.3.6"
+    },
+    {
+     "guid": "64DE57C0A1601D14",
+     "name": "Lunacy Audio",
+     "version": "2.2.0"
+    },
+    {
+     "guid": "64F869693699EEA7",
+     "name": "Identity \u0026 Character Selector",
+     "version": "1.0.12"
+    },
+    {
+     "guid": "650F545AB9B7E3CD",
+     "name": "Lunacy Overdrive",
+     "version": "1.0.1"
+    },
+    {
+     "guid": "6515672F96701110",
+     "name": "GRS - Essentials",
+     "version": "1.0.71"
+    },
+    {
+     "guid": "65157D09F042428A",
+     "name": "GRS - Apparel",
+     "version": "1.0.69"
+    },
+    {
+     "guid": "651834C8D77BF86B",
+     "name": "GRS - Modular Vests \u0026 Rigs",
+     "version": "1.0.46"
+    },
+    {
+     "guid": "65183608D6DA5728",
+     "name": "GRS - Belts \u0026 Bags \u0026 Droplegs",
+     "version": "1.0.62"
+    },
+    {
+     "guid": "6518EA4DDEA42E15",
+     "name": "GRS - Bundle",
+     "version": "1.0.12"
+    },
+    {
+     "guid": "65230646E58B2EE7",
+     "name": "No More GM Voting",
+     "version": "1.0.3"
+    },
+    {
+     "guid": "6529635700E0B228",
+     "name": "SBBG - Wrecks",
+     "version": "1.1.4"
+    },
+    {
+     "guid": "652CFB1896E2AA24",
+     "name": "More Vanilla Vehicles",
+     "version": "1.0.29"
+    },
+    {
+     "guid": "6566406190232297",
+     "name": "Integrity - Desert Addon US",
+     "version": "0.2.9"
+    },
+    {
+     "guid": "657B064AE0E231DF",
+     "name": "GRS - Patches",
+     "version": "1.0.27"
+    },
+    {
+     "guid": "6586079789278413",
+     "name": "ACE Medical Core Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD60E204191D37",
+     "name": "Realistic Combat Drones",
+     "version": "2.3.9"
+    },
+    {
+     "guid": "65AD7BCC9F6B3B4E",
+     "name": "ACE Chopping Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD7C139EB4C1A1",
+     "name": "ACE Backblast Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD7C249E4ECDFB",
+     "name": "ACE Captives Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD7C379CBD394D",
+     "name": "ACE Carrying Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD7CB89F219E38",
+     "name": "ACE Tactical Ladder Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD7CE59E8DB349",
+     "name": "ACE Trenches Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD7CF69FAF1FDD",
+     "name": "ACE Compass Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.45"
+    },
+    {
+     "guid": "65AD7D1E9EEAFA53",
+     "name": "ACE Explosives Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD7D2E9866FA6E",
+     "name": "ACE Finger Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD7D4099944EBD",
+     "name": "ACE Magazine Repack Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65AD7D4F994EA327",
+     "name": "ACE Medical Circulation Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65B343F799FB521B",
+     "name": "ACE Medical Hitzones Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65B8EA178A3E94E3",
+     "name": "ACE Overheating Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "65D050C86106E5BC",
+     "name": "Smokeable Smokes",
+     "version": "3.2.7"
+    },
+    {
+     "guid": "65DACC64CE785B6C",
+     "name": "GRS - Dev Framework",
+     "version": "1.0.56"
+    },
+    {
+     "guid": "65EF16962A8D9840",
+     "name": "Press Gear - Expanded",
+     "version": "2.2.5"
+    },
+    {
+     "guid": "6608FD6F58F3B90A",
+     "name": "ADSSway - PIP DOF - TEST",
+     "version": "1.0.9"
+    },
+    {
+     "guid": "661B062B26BDB12F",
+     "name": "Catch a Ride",
+     "version": "1.0.5"
+    },
+    {
+     "guid": "661C43ABD9F97106",
+     "name": "No Speaking when unconscious",
+     "version": "0.0.1"
+    },
+    {
+     "guid": "6632F94B46173164",
+     "name": "Rayzi Utils",
+     "version": "1.0.12"
+    },
+    {
+     "guid": "664AFDC993C9CE1A",
+     "name": "ACE Cook-Off Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "6659622FA432A13D",
+     "name": "Used Civilian Vehicles",
+     "version": "1.0.1"
+    },
+    {
+     "guid": "666947D8218E3B3F",
+     "name": "GM Trenches",
+     "version": "1.0.0"
+    },
+    {
+     "guid": "667B230F9505C8BA",
+     "name": "ACE Weather Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "66AC017A37713A62",
+     "name": "BetterSounds Voice overhaul",
+     "version": "1.0.0"
+    },
+    {
+     "guid": "66C2ED22F25B05C9",
+     "name": "FORTEX Framework",
+     "version": "1.0.48"
+    },
+    {
+     "guid": "671F73D99978B4F2",
+     "name": "ACE Medical Breathing Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "672EBE927A8B6D96",
+     "name": "Zagoria 89 T80U",
+     "version": "1.0.22"
+    },
+    {
+     "guid": "6738DB574AAA1CB4",
+     "name": "Advanced Zeroing System",
+     "version": "1.0.22"
+    },
+    {
+     "guid": "684608DD7C7E0DFB",
+     "name": "Aiming Deadzone",
+     "version": "1.0.21"
+    },
+    {
+     "guid": "684CE8AA3B1D6573",
+     "name": "GC Suppression",
+     "version": "1.7.2"
+    },
+    {
+     "guid": "685AEB9991A56FC2",
+     "name": "RBR Lunacy Audio Adjustments",
+     "version": "1.0.1"
+    },
+    {
+     "guid": "6864C085DBF0E9D5",
+     "name": "SimMovement - Headbob",
+     "version": "2.0.17"
+    },
+    {
+     "guid": "6867754CA817D856",
+     "name": "6TP - Military Free Fall",
+     "version": "1.0.16"
+    },
+    {
+     "guid": "68746C2DCDABB93D",
+     "name": "REAPER_NH-90 HQ",
+     "version": "1.0.10"
+    },
+    {
+     "guid": "6877455D094BA18C",
+     "name": "AI Horny Mute",
+     "version": "1.0.8"
+    },
+    {
+     "guid": "687CD5AF7A229911",
+     "name": "better bullet crack sound",
+     "version": "1.0.50"
+    },
+    {
+     "guid": "687CD82F6E41D627",
+     "name": "Attachment Framework-Core",
+     "version": "1.0.20"
+    },
+    {
+     "guid": "68996556700D5CA1",
+     "name": "Prontos Parachutes",
+     "version": "1.0.3"
+    },
+    {
+     "guid": "68AB562502EB08A3",
+     "name": "GRS_BEARDS",
+     "version": "1.0.8"
+    },
+    {
+     "guid": "68B2E735099BA541",
+     "name": "AI Using Stingers",
+     "version": "1.0.39"
+    },
+    {
+     "guid": "68D8F6DC0619FF94",
+     "name": "Ambient Civilians",
+     "version": "1.0.24"
+    },
+    {
+     "guid": "68DEB9C2C5D3754A",
+     "name": "Whiskey Middle East Ambience",
+     "version": "1.0.2"
+    },
+    {
+     "guid": "68E48106A721D64F",
+     "name": "EH_GUNPLAY",
+     "version": "1.10.0"
+    },
+    {
+     "guid": "68EAA4B96976D557",
+     "name": "ACE Facepaint Dev",
+     "version": "1.5.44"
+    },
+    {
+     "guid": "68FCF11534562F2E",
+     "name": "Competent AI driving",
+     "version": "1.0.0"
+    },
+    {
+     "guid": "69054D896595F18D",
+     "name": "Ambient Middle East Civilians",
+     "version": "1.0.4"
+    },
+    {
+     "guid": "69231459DC470DF9",
+     "name": "Integrity Script System",
+     "version": "0.4.2"
+    },
+    {
+     "guid": "694EFBCC38E93D25",
+     "name": "Air Assets and Operations",
+     "version": "0.5.8"
+    },
+    {
+     "guid": "6956FBD66C7A5A4E",
+     "name": "Throw Back Grenade",
+     "version": "1.0.8"
+    },
+    {
+     "guid": "695CF766C1D378B4",
+     "name": "BFS - Custom Player Names",
+     "version": "0.0.5"
+    },
+    {
+     "guid": "695F3EBA39E5AC0F",
+     "name": "BFS - Custom Player Names CSI",
+     "version": "0.0.4"
+    },
+    {
+     "guid": "696AFA6207142000",
+     "name": "TALOS",
+     "version": "1.0.90"
+    },
+    {
+     "guid": "697CC096F5E423E0",
+     "name": "SplintACE",
+     "version": "1.0.7"
+    },
+    {
+     "guid": "6996E9DDF9E5F3BF",
+     "name": "G-Series G300",
+     "version": "1.0.13"
+    },
+    {
+     "guid": "699D00EDF70C6394",
+     "name": "No Weapon HUD",
+     "version": "1.0.6"
+    },
+    {
+     "guid": "69A4D664A6284E06",
+     "name": "REAPER_AiHelicopters - WCS",
+     "version": "1.0.11"
+    },
+    {
+     "guid": "69AD494695BAEAE4",
+     "name": "Defused",
+     "version": "1.0.0"
+    },
+    {
+     "guid": "69E67B11DA454B9E",
+     "name": "Screams of War",
+     "version": "1.0.3"
+    },
+    {
+     "guid": "69EEAA01F4A11001",
+     "name": "Grey Mans Chute Framework",
+     "version": "0.2.8"
+    },
+    {
+     "guid": "69F0D100D10A0001",
+     "name": "VCRP Taser D10",
+     "version": "1.0.14"
+    },
+    {
+     "guid": "6A02B35D22BF34F1",
+     "name": "FORTEX - RTG TEST Delete",
+     "version": "1.0.22"
+    },
+    {
+     "guid": "6A05287AF042071B",
+     "name": "NIRE - Expanded Saline Bags",
+     "version": "1.2.3"
+    },
+    {
+     "guid": "6A06D038F879DCFB",
+     "name": "FORTEX RTG Asset pack",
+     "version": "1.0.10"
+    },
+    {
+     "guid": "6A1201C8CBEE7A5D",
+     "name": "ServerPerformanceByCryneX",
+     "version": "1.0.20"
+    },
+    {
+     "guid": "6A151CBBC7B43726",
+     "name": "GRS Armor Plates",
+     "version": "1.0.1"
+    },
+    {
+     "guid": "6A1B0DB0AD60C4AF",
+     "name": "Russian_flag",
+     "version": "1.0.0"
+    },
+    {
+     "guid": "6A295E0AF0B307E7",
+     "name": "RUVicExpansion",
+     "version": "1.0.8"
+    },
+    {
+     "guid": "6A2975EAD3E138CE",
+     "name": "arsenal",
+     "version": "0.0.44"
+    },
+    {
+     "guid": "6A3CCEC67529CE12",
+     "name": "Nested Attachments - Core",
+     "version": "1.0.1"
+    },
+    {
+     "guid": "6A46D7D65A7A5C9A",
+     "name": "Nested Attachments - Content",
+     "version": "1.0.0"
+    },
+    {
+     "guid": "6A4C66E4F04065A3",
+     "name": "GRS - Watches",
+     "version": "1.0.6"
+    },
+    {
+     "guid": "6A4F3EF9908A604F",
+     "name": "Congos Tactical Graphics",
+     "version": "3.2.0"
+    },
+    {
+     "guid": "6A50B44B4570559A",
+     "name": "Russian Armed Forces - Core",
+     "version": "1.0.5"
+    },
+    {
+     "guid": "6A50E40BA3B94A4F",
+     "name": "Milsim Creator Framework-Core",
+     "version": "0.0.62"
+    },
+    {
+     "guid": "6A50E40BA3B94B03",
+     "name": "Milsim Creator Framework-Intel",
+     "version": "0.0.52"
+    },
+    {
+     "guid": "6A96F9F356F9C960",
+     "name": "Cookies 1.8 Realistic Ragdolls",
+     "version": "1.0.3"
+    },
+    {
+     "guid": "6AAB77ACAAAE062E",
+     "name": "Realistic Rotor Wash",
+     "version": "1.0.1"
+    },
+    {
+     "guid": "6AC31403A357B39A",
+     "name": "Dead Body Drag",
+     "version": "1.0.1"
+    },
+    {
+     "guid": "6AC419480B6E5844",
+     "name": "Radio Hold Animation",
+     "version": "1.0.14"
+    },
+    {
+     "guid": "6ACF34A9864D2487",
+     "name": "Congos Weather System",
+     "version": "0.1.5"
+    },
+    {
+     "guid": "6AD6C63AAC2A63D1",
+     "name": "Congos Mission Architect",
+     "version": "1.2.0"
+    },
+    {
+     "guid": "6AD7687665EA87C1",
+     "name": "HX77",
+     "version": "1.0.6"
+    },
+    {
+     "guid": "6ADC9436545B8161",
+     "name": "Julimond_Getraenke",
+     "version": "1.1.3"
+    },
+    {
+     "guid": "6B0708ABB92631FE",
+     "name": "HLS Feldjaeger",
+     "version": "1.0.0"
+    },
+    {
+     "guid": "6B0B5C75E278A8F2",
+     "name": "Huginn - Ravens Server Monitor",
+     "version": "1.9.1"
+    },
+    {
+     "guid": "6B1912663B7E1342",
+     "name": "TestProjectKiezmann",
+     "version": "1.0.3"
+    },
+    {
+     "guid": "92D0A12C5DDB2DD2",
+     "name": "Dynamic Wounds and Bleeding",
+     "version": "1.0.6"
+    },
+    {
+     "guid": "B076785601A267E3",
+     "name": "Kinetic SFX",
+     "version": "1.0.2"
+    },
+    {
+     "guid": "B597D022F33EA9DC",
+     "name": "Bifrost View Distance",
+     "version": "1.9.1"
+    },
+    {
+     "guid": "B96FB253D82E7CE1",
+     "name": "Congos Weather System - Desert",
+     "version": "0.1.0"
+    },
+    {
+     "guid": "D36C5B996922FFDE",
+     "name": "NIRE - Medical Interface",
+     "version": "1.4.0"
+    },
+    {
+     "guid": "F583B9B2D9C0B25B",
+     "name": "Triad ACE Trenches",
+     "version": "1.0.4"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 2537,
+    "classes": 5973,
+    "static_kb": 19842,
+    "functions_types": 3284,
+    "static_initializers": 378
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 61,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 2537,
+      "classes": 5973,
+      "static_kb": 19842,
+      "functions_types": 3284,
+      "static_initializers": 378
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 984.1,
+     "world_load_ms": 167.7
+    }
+   ]
+  }
+ ]
+}

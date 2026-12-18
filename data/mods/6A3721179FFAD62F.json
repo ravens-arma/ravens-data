@@ -1,0 +1,52 @@
+{
+ "guid": "6A3721179FFAD62F",
+ "name": "Advance GM Enitiy cleaner",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.3",
+   "built_for": "1.8.0.13",
+   "status": "submitted",
+   "values": {
+    "script_files": 4,
+    "classes": 33,
+    "static_kb": 49,
+    "functions_types": 10,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 4,
+    "classes": 33,
+    "static_kb": 49,
+    "functions_types": 10,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 61,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 4,
+      "classes": 33,
+      "static_kb": 49,
+      "functions_types": 10,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 4,
+      "classes": 33,
+      "static_kb": 49,
+      "functions_types": 10,
+      "static_initializers": 0
+     },
+     "compile_ms": -36.6,
+     "world_load_ms": 1346.5
+    }
+   ]
+  }
+ ]
+}

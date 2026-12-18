@@ -1,0 +1,52 @@
+{
+ "guid": "6A4D3594D51201E5",
+ "name": "RNR_Realism_Functions",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.0",
+   "built_for": "1.8.0.13",
+   "status": "submitted",
+   "values": {
+    "script_files": 6,
+    "classes": 8,
+    "static_kb": 17,
+    "functions_types": 4,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 6,
+    "classes": 8,
+    "static_kb": 17,
+    "functions_types": 4,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 61,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 6,
+      "classes": 8,
+      "static_kb": 17,
+      "functions_types": 4,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 6,
+      "classes": 8,
+      "static_kb": 17,
+      "functions_types": 4,
+      "static_initializers": 0
+     },
+     "compile_ms": -3.2,
+     "world_load_ms": 621.5
+    }
+   ]
+  }
+ ]
+}

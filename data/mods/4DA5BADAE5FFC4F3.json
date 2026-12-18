@@ -1,0 +1,74 @@
+{
+ "guid": "4DA5BADAE5FFC4F3",
+ "name": "SOFLAM Integration X ACM Strik",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.0.1",
+   "built_for": "1.9.0.37",
+   "needs": [
+    {
+     "guid": "6A1502DE87DE7924",
+     "name": "ACM Strike Package",
+     "version": "1.0.31"
+    },
+    {
+     "guid": "6A391ACE98228BA0",
+     "name": "ACM Flight CORE",
+     "version": "1.0.79"
+    },
+    {
+     "guid": "6A48B52029EA0F9A",
+     "name": "SOFLAM Integration Core",
+     "version": "3.2.1"
+    },
+    {
+     "guid": "6A48B5AFEAF2488C",
+     "name": "GTG Thermal Framework",
+     "version": "1.2.1"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 307,
+    "classes": 792,
+    "static_kb": 4070,
+    "functions_types": 567,
+    "static_initializers": 61
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 6,
+    "static_kb": 17,
+    "functions_types": 5,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 61,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-18",
+     "added": "2026-12-18",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 307,
+      "classes": 792,
+      "static_kb": 4070,
+      "functions_types": 567,
+      "static_initializers": 61
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 6,
+      "static_kb": 17,
+      "functions_types": 5,
+      "static_initializers": 0
+     },
+     "compile_ms": 143.5,
+     "world_load_ms": 1409.8
+    }
+   ]
+  }
+ ]
+}
