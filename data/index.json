@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 38,
+  "submissions": 39,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -3476,6 +3476,30 @@
   "ci": true
  },
  {
+  "guid": "621D3771875C1D3D",
+  "name": "Car Radio4All - PARTLY BROKEN",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.8",
+  "built_for": "1.7.0.49",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "661B062B26BDB12F",
   "name": "Catch a Ride",
   "game_version": "1.9.0.42",
@@ -4986,6 +5010,30 @@
    "classes": 4,
    "static_kb": 12,
    "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "68E48106A721D64F",
+  "name": "EH_GUNPLAY",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.10.0",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 24,
+   "classes": 32,
+   "static_kb": 178,
+   "functions_types": 12,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 24,
+   "classes": 32,
+   "static_kb": 178,
+   "functions_types": 12,
    "static_initializers": 0
   },
   "ci": true
@@ -8006,7 +8054,7 @@
   "mod_version": "1.0.3",
   "built_for": "1.9.0.47",
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 6,
    "classes": 9,
