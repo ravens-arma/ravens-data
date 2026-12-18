@@ -198,6 +198,33 @@
    "issue": 50,
    "by": "JemsKeks",
    "added": "2026-12-18"
+  },
+  {
+   "guid": "6B16EC9CA0393A91",
+   "version": "1.0.0",
+   "name": "3.FschJgRgt 91 Anizay",
+   "bytes": 1657907949,
+   "issue": 44,
+   "by": "dasdasdghedh",
+   "added": "2026-12-18"
+  },
+  {
+   "guid": "6AFB5CC76AF33FD5",
+   "version": "1.0.23",
+   "name": "3. FschJgRgt 91 Modliste",
+   "bytes": 16277476616,
+   "issue": 44,
+   "by": "dasdasdghedh",
+   "added": "2026-12-18"
+  },
+  {
+   "guid": "6A940DE9528954EE",
+   "version": "1.0.67",
+   "name": "Terrain deformation",
+   "bytes": 234882950,
+   "issue": 44,
+   "by": "dasdasdghedh",
+   "added": "2026-12-18"
   }
  ],
  "log": [
@@ -209,6 +236,11 @@
   {
    "by": "JemsKeks",
    "issue": 50,
+   "date": "2026-12-18"
+  },
+  {
+   "by": "dasdasdghedh",
+   "issue": 44,
    "date": "2026-12-18"
   }
  ]
