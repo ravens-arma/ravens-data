@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 41,
+  "submissions": 42,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -3263,6 +3263,62 @@
   "ci": true
  },
  {
+  "guid": "69ED10425AD6AD4C",
+  "name": "Bundeswehr PvE Conflict",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "built_for": "1.7.0.54",
+  "needs": [
+   {
+    "guid": "60B524F7A5AE96A8",
+    "name": "ArmaTerrainCore",
+    "version": "1.1.10"
+   },
+   {
+    "guid": "615EEBD9BDFEEE9B",
+    "name": "Takistan",
+    "version": "1.0.6"
+   },
+   {
+    "guid": "61B514B96692C049",
+    "name": "ConflictPVERemixedVanilla2.0",
+    "version": "2.6.30"
+   },
+   {
+    "guid": "61F0D506562D9BC9",
+    "name": "Outside Terrain Core",
+    "version": "1.1.0"
+   },
+   {
+    "guid": "628729E87E79DA7F",
+    "name": "LinearConflictPVE",
+    "version": "1.5.30"
+   },
+   {
+    "guid": "69E17553CC7F23BA",
+    "name": "PVE_Takistan",
+    "version": "1.0.0"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 31,
+   "classes": 45,
+   "static_kb": 319,
+   "functions_types": 48,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "64DAF13861D46EC1",
   "name": "Bundeswehr Soldat Spawn US",
   "game_version": "1.9.0.42",
@@ -3609,7 +3665,7 @@
   "mod_version": "1.0.15",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 60,
    "classes": 159,
@@ -4163,6 +4219,57 @@
    "classes": 104,
    "static_kb": 345,
    "functions_types": 85,
+   "static_initializers": 2
+  },
+  "ci": true
+ },
+ {
+  "guid": "6A935A70063F13E8",
+  "name": "COE2 x Deko Hacking",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.22",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5ED61DC0AFE17E8E",
+    "name": "Kex Scenario Core",
+    "version": "0.4.45"
+   },
+   {
+    "guid": "60926835F4A7B0CA",
+    "name": "COE2",
+    "version": "2.3.6"
+   },
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.42"
+   },
+   {
+    "guid": "6A89697B0864AC36",
+    "name": "Deko Hacking",
+    "version": "1.0.63"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 443,
+   "classes": 951,
+   "static_kb": 2213,
+   "functions_types": 491,
+   "static_initializers": 33
+  },
+  "own": {
+   "script_files": 25,
+   "classes": 111,
+   "static_kb": 362,
+   "functions_types": 90,
    "static_initializers": 2
   },
   "ci": true
@@ -4894,7 +5001,7 @@
   "mod_version": "1.0.6",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 3,
+  "submissions": 4,
   "values": {
    "script_files": 38,
    "classes": 175,
@@ -5717,7 +5824,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 3,
+  "submissions": 4,
   "values": {
    "script_files": 36,
    "classes": 55,
@@ -5861,7 +5968,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 33,
    "classes": 99,
@@ -6105,7 +6212,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 40,
    "classes": 120,
@@ -6191,7 +6298,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 3,
+  "submissions": 4,
   "values": {
    "script_files": 33,
    "classes": 99,
@@ -6315,7 +6422,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 35,
    "classes": 101,
@@ -6886,7 +6993,7 @@
   "mod_version": "1.9.1",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 12,
    "classes": 14,
@@ -8240,7 +8347,7 @@
   "mod_version": "1.0.3",
   "built_for": "1.9.0.47",
   "status": "submitted",
-  "submissions": 4,
+  "submissions": 5,
   "values": {
    "script_files": 6,
    "classes": 9,
@@ -8362,7 +8469,7 @@
   "mod_version": "1.9.9",
   "built_for": "1.9.0.42",
   "status": "submitted",
-  "submissions": 1,
+  "submissions": 2,
   "values": {
    "script_files": 77,
    "classes": 186,
@@ -9050,7 +9157,7 @@
    }
   ],
   "status": "submitted",
-  "submissions": 2,
+  "submissions": 3,
   "values": {
    "script_files": 552,
    "classes": 1282,
@@ -10186,6 +10293,37 @@
   "ci": true
  },
  {
+  "guid": "6AF951B8EC906073",
+  "name": "Silence PVE - Civilians",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.99"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 51,
+   "classes": 125,
+   "static_kb": 555,
+   "functions_types": 117,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 5,
+   "classes": 10,
+   "static_kb": 20,
+   "functions_types": 4,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6AFA45C0DB47E817",
   "name": "Silence PVE - DCO Commanders",
   "game_version": "1.9.0.42",
@@ -10324,6 +10462,42 @@
    "script_files": 1,
    "classes": 8,
    "static_kb": 31,
+   "functions_types": 9,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AFA45C0DB47E817",
+  "name": "Silence PVE - DCO Commanders",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5EDAAE0D3CC60D6B",
+    "name": "DCO_AI Reforger",
+    "version": "0.4.149"
+   },
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.99"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 452,
+   "classes": 2375,
+   "static_kb": 9441,
+   "functions_types": 1726,
+   "static_initializers": -4
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 8,
+   "static_kb": 33,
    "functions_types": 9,
    "static_initializers": 0
   },
@@ -10552,6 +10726,47 @@
   "ci": true
  },
  {
+  "guid": "6AF93E5B96F3017E",
+  "name": "Silence PVE - Kunar",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.8",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5C9691EA7FD7A79F",
+    "name": "KunarProvince",
+    "version": "1.0.51"
+   },
+   {
+    "guid": "60B524F7A5AE96A8",
+    "name": "ArmaTerrainCore",
+    "version": "1.1.10"
+   },
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.99"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 53,
+   "classes": 131,
+   "static_kb": 558,
+   "functions_types": 120,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 16,
+   "static_kb": 23,
+   "functions_types": 7,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6AF950B4F482FAFE",
   "name": "Silence PVE - Player Scaling",
   "game_version": "1.9.0.42",
@@ -10717,6 +10932,37 @@
    "script_files": 3,
    "classes": 3,
    "static_kb": 6,
+   "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AF950B4F482FAFE",
+  "name": "Silence PVE - Player Scaling",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.2",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.99"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 49,
+   "classes": 118,
+   "static_kb": 540,
+   "functions_types": 114,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 3,
+   "static_kb": 5,
    "functions_types": 1,
    "static_initializers": 0
   },
@@ -10951,6 +11197,42 @@
    "classes": 25,
    "static_kb": 40,
    "functions_types": 14,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AFB02DEE85D5A44",
+  "name": "Silence PVE - Ruha",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "653CB36244ADBE0F",
+    "name": "Ruha",
+    "version": "1.0.9"
+   },
+   {
+    "guid": "69EAC5DC179C48C8",
+    "name": "Silence - PVE Remix Mod",
+    "version": "1.1.99"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 55,
+   "classes": 142,
+   "static_kb": 575,
+   "functions_types": 127,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 25,
+   "static_kb": 39,
+   "functions_types": 15,
    "static_initializers": 1
   },
   "ci": true
