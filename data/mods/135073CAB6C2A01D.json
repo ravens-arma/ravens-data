@@ -1,0 +1,52 @@
+{
+ "guid": "135073CAB6C2A01D",
+ "name": "ACM ATV 6x6",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.1",
+   "built_for": "1.9.0.42",
+   "status": "submitted",
+   "values": {
+    "script_files": 13,
+    "classes": 35,
+    "static_kb": 207,
+    "functions_types": 15,
+    "static_initializers": 15
+   },
+   "own": {
+    "script_files": 13,
+    "classes": 35,
+    "static_kb": 207,
+    "functions_types": 15,
+    "static_initializers": 15
+   },
+   "submissions": [
+    {
+     "issue": 64,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-19",
+     "added": "2026-12-19",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 13,
+      "classes": 35,
+      "static_kb": 207,
+      "functions_types": 15,
+      "static_initializers": 15
+     },
+     "own": {
+      "script_files": 13,
+      "classes": 35,
+      "static_kb": 207,
+      "functions_types": 15,
+      "static_initializers": 15
+     },
+     "compile_ms": -2.2,
+     "world_load_ms": -134.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "guid": "6AA4A11EDDD3894F",
+ "name": "A10 CAS Call-In",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.4.4",
+   "built_for": "1.9.0.37",
+   "status": "submitted",
+   "values": {
+    "script_files": 2,
+    "classes": 34,
+    "static_kb": 233,
+    "functions_types": 31,
+    "static_initializers": 13
+   },
+   "own": {
+    "script_files": 2,
+    "classes": 34,
+    "static_kb": 233,
+    "functions_types": 31,
+    "static_initializers": 13
+   },
+   "submissions": [
+    {
+     "issue": 64,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-19",
+     "added": "2026-12-19",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 2,
+      "classes": 34,
+      "static_kb": 233,
+      "functions_types": 31,
+      "static_initializers": 13
+     },
+     "own": {
+      "script_files": 2,
+      "classes": 34,
+      "static_kb": 233,
+      "functions_types": 31,
+      "static_initializers": 13
+     },
+     "compile_ms": 38,
+     "world_load_ms": 11.5
+    }
+   ]
+  }
+ ]
+}

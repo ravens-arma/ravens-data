@@ -169,6 +169,74 @@
      "world_load_ms": 2177.1
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "3.0.0",
+   "built_for": "1.4.0.53",
+   "needs": [
+    {
+     "guid": "1337C0DE5DABBEEF",
+     "name": "RHS - Content Pack 01",
+     "version": "0.17.5320"
+    },
+    {
+     "guid": "595F2BF2F44836FB",
+     "name": "RHS - Status Quo",
+     "version": "0.17.5320"
+    },
+    {
+     "guid": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "version": "9.1.2"
+    },
+    {
+     "guid": "BADC0DEDABBEDA5E",
+     "name": "RHS - Content Pack 02",
+     "version": "0.17.5320"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 825,
+    "classes": 2019,
+    "static_kb": 5588,
+    "functions_types": 930,
+    "static_initializers": 58
+   },
+   "own": {
+    "script_files": 10,
+    "classes": 71,
+    "static_kb": 11,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 64,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-19",
+     "added": "2026-12-19",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 825,
+      "classes": 2019,
+      "static_kb": 5588,
+      "functions_types": 930,
+      "static_initializers": 58
+     },
+     "own": {
+      "script_files": 10,
+      "classes": 71,
+      "static_kb": 11,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 401.4,
+     "world_load_ms": -119.7
+    }
+   ]
   }
  ]
 }

@@ -134,6 +134,74 @@
      "world_load_ms": 238.6
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.5",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "1337C0DE5DABBEEF",
+     "name": "RHS - Content Pack 01",
+     "version": "0.17.5320"
+    },
+    {
+     "guid": "595F2BF2F44836FB",
+     "name": "RHS - Status Quo",
+     "version": "0.17.5320"
+    },
+    {
+     "guid": "59673B087BFF710C",
+     "name": "Bundeswehr Mod",
+     "version": "0.3.0"
+    },
+    {
+     "guid": "BADC0DEDABBEDA5E",
+     "name": "RHS - Content Pack 02",
+     "version": "0.17.5320"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 673,
+    "classes": 1604,
+    "static_kb": 4464,
+    "functions_types": 690,
+    "static_initializers": 62
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 7,
+    "static_kb": 11,
+    "functions_types": 2,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 64,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-19",
+     "added": "2026-12-19",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 673,
+      "classes": 1604,
+      "static_kb": 4464,
+      "functions_types": 690,
+      "static_initializers": 62
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 7,
+      "static_kb": 11,
+      "functions_types": 2,
+      "static_initializers": 0
+     },
+     "compile_ms": 313.1,
+     "world_load_ms": -435.6
+    }
+   ]
   }
  ]
 }

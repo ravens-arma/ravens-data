@@ -95,6 +95,59 @@
      "world_load_ms": 1209.1
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.0",
+   "built_for": "1.8.0.13",
+   "needs": [
+    {
+     "guid": "62F364B35E9B51B0",
+     "name": "DEPRECATED use ACE Wirecutters",
+     "version": "1.1.13"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 6,
+    "classes": 9,
+    "static_kb": 9,
+    "functions_types": 2,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 4,
+    "classes": 6,
+    "static_kb": 5,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 64,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-19",
+     "added": "2026-12-19",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 6,
+      "classes": 9,
+      "static_kb": 9,
+      "functions_types": 2,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 4,
+      "classes": 6,
+      "static_kb": 5,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "compile_ms": -44.8,
+     "world_load_ms": -60.3
+    }
+   ]
   }
  ]
 }

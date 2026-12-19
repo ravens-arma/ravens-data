@@ -1,0 +1,59 @@
+{
+ "guid": "6B0E9D21A1E87823",
+ "name": "EH_Gunplay_Anims",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.4",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "68E48106A721D64F",
+     "name": "EH_GUNPLAY",
+     "version": "1.10.0"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 27,
+    "classes": 36,
+    "static_kb": 200,
+    "functions_types": 16,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 3,
+    "classes": 4,
+    "static_kb": 22,
+    "functions_types": 4,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 64,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-19",
+     "added": "2026-12-19",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 27,
+      "classes": 36,
+      "static_kb": 200,
+      "functions_types": 16,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 3,
+      "classes": 4,
+      "static_kb": 22,
+      "functions_types": 4,
+      "static_initializers": 0
+     },
+     "compile_ms": 11.9,
+     "world_load_ms": -218.5
+    }
+   ]
+  }
+ ]
+}

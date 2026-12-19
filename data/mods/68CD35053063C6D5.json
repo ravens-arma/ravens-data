@@ -1,0 +1,59 @@
+{
+ "guid": "68CD35053063C6D5",
+ "name": "CIE Tracked Core",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.0.139",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "68F8A813D7EF1E30",
+     "name": "CIE_Thermal",
+     "version": "1.0.75"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 95,
+    "classes": 227,
+    "static_kb": 1584,
+    "functions_types": 228,
+    "static_initializers": 2
+   },
+   "own": {
+    "script_files": 84,
+    "classes": 192,
+    "static_kb": 1279,
+    "functions_types": 180,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 64,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-19",
+     "added": "2026-12-19",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 95,
+      "classes": 227,
+      "static_kb": 1584,
+      "functions_types": 228,
+      "static_initializers": 2
+     },
+     "own": {
+      "script_files": 84,
+      "classes": 192,
+      "static_kb": 1279,
+      "functions_types": 180,
+      "static_initializers": 0
+     },
+     "compile_ms": 127.5,
+     "world_load_ms": -32.7
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "guid": "6618D00B1C61A18A",
+ "name": "CIE T72B",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.66",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "68CD35053063C6D5",
+     "name": "CIE Tracked Core",
+     "version": "0.0.139"
+    },
+    {
+     "guid": "68F8A813D7EF1E30",
+     "name": "CIE_Thermal",
+     "version": "1.0.75"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 97,
+    "classes": 234,
+    "static_kb": 1587,
+    "functions_types": 228,
+    "static_initializers": 2
+   },
+   "own": {
+    "script_files": 2,
+    "classes": 7,
+    "static_kb": 3,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 64,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-19",
+     "added": "2026-12-19",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 97,
+      "classes": 234,
+      "static_kb": 1587,
+      "functions_types": 228,
+      "static_initializers": 2
+     },
+     "own": {
+      "script_files": 2,
+      "classes": 7,
+      "static_kb": 3,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 129.8,
+     "world_load_ms": 237
+    }
+   ]
+  }
+ ]
+}

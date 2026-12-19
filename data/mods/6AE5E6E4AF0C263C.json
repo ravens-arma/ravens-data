@@ -1,0 +1,59 @@
+{
+ "guid": "6AE5E6E4AF0C263C",
+ "name": "Zagoria 89 BMP-3",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.3",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "696AFA6207142000",
+     "name": "TALOS",
+     "version": "1.0.90"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 93,
+    "classes": 264,
+    "static_kb": 1615,
+    "functions_types": 165,
+    "static_initializers": 39
+   },
+   "own": {
+    "script_files": 3,
+    "classes": 10,
+    "static_kb": 9,
+    "functions_types": 2,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 64,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-19",
+     "added": "2026-12-19",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 93,
+      "classes": 264,
+      "static_kb": 1615,
+      "functions_types": 165,
+      "static_initializers": 39
+     },
+     "own": {
+      "script_files": 3,
+      "classes": 10,
+      "static_kb": 9,
+      "functions_types": 2,
+      "static_initializers": 0
+     },
+     "compile_ms": 27.4,
+     "world_load_ms": -170
+    }
+   ]
+  }
+ ]
+}

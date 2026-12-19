@@ -1,0 +1,52 @@
+{
+ "guid": "6B241A052745DC8E",
+ "name": "Smokeable Smokes Core",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "3.3.3",
+   "built_for": "unknown",
+   "status": "submitted",
+   "values": {
+    "script_files": 52,
+    "classes": 65,
+    "static_kb": 171,
+    "functions_types": 33,
+    "static_initializers": 3
+   },
+   "own": {
+    "script_files": 52,
+    "classes": 65,
+    "static_kb": 171,
+    "functions_types": 33,
+    "static_initializers": 3
+   },
+   "submissions": [
+    {
+     "issue": 64,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-19",
+     "added": "2026-12-19",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 52,
+      "classes": 65,
+      "static_kb": 171,
+      "functions_types": 33,
+      "static_initializers": 3
+     },
+     "own": {
+      "script_files": 52,
+      "classes": 65,
+      "static_kb": 171,
+      "functions_types": 33,
+      "static_initializers": 3
+     },
+     "compile_ms": 76.6,
+     "world_load_ms": 660.3
+    }
+   ]
+  }
+ ]
+}
