@@ -181,6 +181,84 @@
      "world_load_ms": -85.5
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "0.0.1",
+   "built_for": "1.3.0.130",
+   "needs": [
+    {
+     "guid": "1337C0DE5DABBEEF",
+     "name": "RHS - Content Pack 01",
+     "version": "0.17.5320"
+    },
+    {
+     "guid": "595F2BF2F44836FB",
+     "name": "RHS - Status Quo",
+     "version": "0.17.5335"
+    },
+    {
+     "guid": "607890C143259412",
+     "name": "Bundeswehr Equipment - Stable",
+     "version": "3.0.0"
+    },
+    {
+     "guid": "60D23A92813D0C8E",
+     "name": "Country Flag Patches",
+     "version": "1.0.22"
+    },
+    {
+     "guid": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "version": "9.1.2"
+    },
+    {
+     "guid": "BADC0DEDABBEDA5E",
+     "name": "RHS - Content Pack 02",
+     "version": "0.17.5320"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 830,
+    "classes": 2030,
+    "static_kb": 5618,
+    "functions_types": 937,
+    "static_initializers": 60
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 65,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-20",
+     "added": "2026-12-20",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 830,
+      "classes": 2030,
+      "static_kb": 5618,
+      "functions_types": 937,
+      "static_initializers": 60
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 323.7,
+     "world_load_ms": -885.7
+    }
+   ]
   }
  ]
 }
