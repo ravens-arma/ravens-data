@@ -250,6 +250,74 @@
      "world_load_ms": -562.4
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.5.34",
+   "built_for": "1.7.0.54",
+   "needs": [
+    {
+     "guid": "1337C0DE5DABBEEF",
+     "name": "RHS - Content Pack 01",
+     "version": "0.17.5320"
+    },
+    {
+     "guid": "595F2BF2F44836FB",
+     "name": "RHS - Status Quo",
+     "version": "0.17.5335"
+    },
+    {
+     "guid": "65AD7D0D9941A380",
+     "name": "ACE Core Dev",
+     "version": "1.5.45"
+    },
+    {
+     "guid": "BADC0DEDABBEDA5E",
+     "name": "RHS - Content Pack 02",
+     "version": "0.17.5320"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 679,
+    "classes": 1464,
+    "static_kb": 3843,
+    "functions_types": 616,
+    "static_initializers": 71
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 66,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-21",
+     "added": "2026-12-21",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 679,
+      "classes": 1464,
+      "static_kb": 3843,
+      "functions_types": 616,
+      "static_initializers": 71
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 228.7,
+     "world_load_ms": 215.2
+    }
+   ]
   }
  ]
 }

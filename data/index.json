@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 51,
+  "submissions": 52,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -3682,6 +3682,52 @@
   "ci": true
  },
  {
+  "guid": "69D0C0E789FF456C",
+  "name": "ACE RHS Compat Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.5.34",
+  "built_for": "1.7.0.54",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5320"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5335"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5320"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 679,
+   "classes": 1464,
+   "static_kb": 3843,
+   "functions_types": 616,
+   "static_initializers": 71
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "68FC0EDE9F677A3C",
   "name": "ACE Scopes Dev",
   "game_version": "1.9.0.42",
@@ -4874,6 +4920,37 @@
    "classes": 32,
    "static_kb": 139,
    "functions_types": 27,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
+  "guid": "68B2E735099BA541",
+  "name": "AI Using Stingers",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.40",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 278,
+   "classes": 725,
+   "static_kb": 2174,
+   "functions_types": 406,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 15,
+   "classes": 32,
+   "static_kb": 139,
+   "functions_types": 28,
    "static_initializers": 1
   },
   "ci": true
@@ -7205,6 +7282,42 @@
   "ci": true
  },
  {
+  "guid": "6618D00B1C61A18A",
+  "name": "CIE T72B",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.66",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "68CD35053063C6D5",
+    "name": "CIE Tracked Core",
+    "version": "0.0.140"
+   },
+   {
+    "guid": "68F8A813D7EF1E30",
+    "name": "CIE_Thermal",
+    "version": "1.0.77"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 104,
+   "classes": 253,
+   "static_kb": 1678,
+   "functions_types": 240,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 7,
+   "static_kb": 3,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6A0356261E486B6F",
   "name": "CIE T90A",
   "game_version": "1.9.0.42",
@@ -7287,6 +7400,47 @@
   "ci": true
  },
  {
+  "guid": "6A0356261E486B6F",
+  "name": "CIE T90A",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.8",
+  "built_for": "1.8.0.13",
+  "needs": [
+   {
+    "guid": "6618D00B1C61A18A",
+    "name": "CIE T72B",
+    "version": "1.0.66"
+   },
+   {
+    "guid": "68CD35053063C6D5",
+    "name": "CIE Tracked Core",
+    "version": "0.0.140"
+   },
+   {
+    "guid": "68F8A813D7EF1E30",
+    "name": "CIE_Thermal",
+    "version": "1.0.77"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 104,
+   "classes": 253,
+   "static_kb": 1678,
+   "functions_types": 240,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "68CD35053063C6D5",
   "name": "CIE Tracked Core",
   "game_version": "1.9.0.42",
@@ -7344,6 +7498,37 @@
    "classes": 195,
    "static_kb": 1283,
    "functions_types": 181,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "68CD35053063C6D5",
+  "name": "CIE Tracked Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.140",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "68F8A813D7EF1E30",
+    "name": "CIE_Thermal",
+    "version": "1.0.77"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 102,
+   "classes": 246,
+   "static_kb": 1675,
+   "functions_types": 240,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 85,
+   "classes": 195,
+   "static_kb": 1283,
+   "functions_types": 180,
    "static_initializers": 0
   },
   "ci": true
@@ -13314,6 +13499,30 @@
   "ci": true
  },
  {
+  "guid": "64EE818E08AFCF94",
+  "name": "MFD Framework",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.5.14",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 35,
+   "classes": 141,
+   "static_kb": 792,
+   "functions_types": 117,
+   "static_initializers": 16
+  },
+  "own": {
+   "script_files": 35,
+   "classes": 141,
+   "static_kb": 792,
+   "functions_types": 117,
+   "static_initializers": 16
+  },
+  "ci": true
+ },
+ {
   "guid": "6497438B19727E0D",
   "name": "MG3 with RIS rail",
   "game_version": "1.9.0.42",
@@ -15533,6 +15742,67 @@
    "static_kb": 3645,
    "functions_types": 568,
    "static_initializers": 57
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6A547BE1D26B67E3",
+  "name": "RHS X GRS",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "built_for": "1.8.0.13",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5320"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5335"
+   },
+   {
+    "guid": "6515672F96701110",
+    "name": "GRS - Essentials",
+    "version": "1.0.71"
+   },
+   {
+    "guid": "651834C8D77BF86B",
+    "name": "GRS - Modular Vests \u0026 Rigs",
+    "version": "1.0.46"
+   },
+   {
+    "guid": "657B064AE0E231DF",
+    "name": "GRS - Patches",
+    "version": "1.0.27"
+   },
+   {
+    "guid": "65DACC64CE785B6C",
+    "name": "GRS - Dev Framework",
+    "version": "1.0.56"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5320"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 592,
+   "classes": 1367,
+   "static_kb": 3675,
+   "functions_types": 575,
+   "static_initializers": 59
   },
   "own": {
    "script_files": 0,
@@ -19336,6 +19606,52 @@
   "ci": true
  },
  {
+  "guid": "61074E6967AF669F",
+  "name": "TC Bundeswehr Mod-Experimental",
+  "game_version": "1.9.0.42",
+  "mod_version": "3.0.0",
+  "built_for": "1.4.0.53",
+  "needs": [
+   {
+    "guid": "1337C0DE5DABBEEF",
+    "name": "RHS - Content Pack 01",
+    "version": "0.17.5320"
+   },
+   {
+    "guid": "595F2BF2F44836FB",
+    "name": "RHS - Status Quo",
+    "version": "0.17.5335"
+   },
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   },
+   {
+    "guid": "BADC0DEDABBEDA5E",
+    "name": "RHS - Content Pack 02",
+    "version": "0.17.5320"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 830,
+   "classes": 2030,
+   "static_kb": 5618,
+   "functions_types": 937,
+   "static_initializers": 60
+  },
+  "own": {
+   "script_files": 10,
+   "classes": 71,
+   "static_kb": 11,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6A940DE9528954EE",
   "name": "Terrain deformation",
   "game_version": "1.9.0.42",
@@ -19570,6 +19886,92 @@
    "classes": 8,
    "static_kb": 29,
    "functions_types": 3,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "79EB5C72D4EE1F0D",
+  "name": "TTT Factions - Bundeswehr",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "built_for": "unknown",
+  "needs": [
+   {
+    "guid": "59673B087BFF710C",
+    "name": "Bundeswehr Mod",
+    "version": "0.3.0"
+   },
+   {
+    "guid": "6586079789278413",
+    "name": "ACE Medical Core Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD60E204191D37",
+    "name": "Realistic Combat Drones",
+    "version": "2.3.9"
+   },
+   {
+    "guid": "65AD7CB89F219E38",
+    "name": "ACE Tactical Ladder Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   },
+   {
+    "guid": "65AD7D1E9EEAFA53",
+    "name": "ACE Explosives Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D4F994EA327",
+    "name": "ACE Medical Circulation Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65B8EA178A3E94E3",
+    "name": "ACE Overheating Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "667B230F9505C8BA",
+    "name": "ACE Weather Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "671F73D99978B4F2",
+    "name": "ACE Medical Breathing Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "68EAA4B96976D557",
+    "name": "ACE Facepaint Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "6A6B47EE931B1A21",
+    "name": "ACE Wirecutters Dev",
+    "version": "1.5.44"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 556,
+   "classes": 954,
+   "static_kb": 2011,
+   "functions_types": 345,
+   "static_initializers": 23
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 2,
+   "functions_types": 0,
    "static_initializers": 0
   },
   "ci": true

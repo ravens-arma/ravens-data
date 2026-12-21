@@ -172,6 +172,59 @@
      "world_load_ms": -1720.4
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.40",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "629B2BA37EFFD577",
+     "name": "WCS_Armaments",
+     "version": "9.1.2"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 278,
+    "classes": 725,
+    "static_kb": 2174,
+    "functions_types": 406,
+    "static_initializers": 2
+   },
+   "own": {
+    "script_files": 15,
+    "classes": 32,
+    "static_kb": 139,
+    "functions_types": 28,
+    "static_initializers": 1
+   },
+   "submissions": [
+    {
+     "issue": 66,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-21",
+     "added": "2026-12-21",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 278,
+      "classes": 725,
+      "static_kb": 2174,
+      "functions_types": 406,
+      "static_initializers": 2
+     },
+     "own": {
+      "script_files": 15,
+      "classes": 32,
+      "static_kb": 139,
+      "functions_types": 28,
+      "static_initializers": 1
+     },
+     "compile_ms": 48.5,
+     "world_load_ms": -36.5
+    }
+   ]
   }
  ]
 }
