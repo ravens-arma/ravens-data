@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 52,
+  "submissions": 53,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -981,6 +981,37 @@
    "functions_types": 83,
    "static_initializers": 1
   }
+ },
+ {
+  "guid": "6ACA3B4F91F80724",
+  "name": "AAV",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 270,
+   "classes": 936,
+   "static_kb": 5050,
+   "functions_types": 632,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "60C4E0B49618CC62",
@@ -7558,6 +7589,30 @@
   "ci": true
  },
  {
+  "guid": "68F8A813D7EF1E30",
+  "name": "CIE_Thermal",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.80",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 17,
+   "classes": 51,
+   "static_kb": 401,
+   "functions_types": 60,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 17,
+   "classes": 51,
+   "static_kb": 401,
+   "functions_types": 60,
+   "static_initializers": 2
+  },
+  "ci": true
+ },
+ {
   "guid": "7ED0C1A9B42F6385",
   "name": "Civilian Escort",
   "game_version": "1.9.0.42",
@@ -10214,6 +10269,37 @@
    "classes": 2,
    "static_kb": 5,
    "functions_types": 1,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "DA5B3C640D7B9DCE",
+  "name": "Flakpanzer Gepard",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "built_for": "unknown",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 270,
+   "classes": 936,
+   "static_kb": 5050,
+   "functions_types": 632,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
    "static_initializers": 0
   },
   "ci": true
@@ -13286,6 +13372,61 @@
   "ci": true
  },
  {
+  "guid": "692829D79F7A3D48",
+  "name": "LatinaCore",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.42",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 270,
+   "classes": 936,
+   "static_kb": 5050,
+   "functions_types": 632,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 270,
+   "classes": 936,
+   "static_kb": 5050,
+   "functions_types": 632,
+   "static_initializers": 24
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AC7C56D5FA2935D",
+  "name": "Leopard 2A6",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.9",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 270,
+   "classes": 936,
+   "static_kb": 5050,
+   "functions_types": 632,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "628729E87E79DA7F",
   "name": "LinearConflictPVE",
   "game_version": "1.9.0.42",
@@ -14377,6 +14518,37 @@
   "ci": true
  },
  {
+  "guid": "6B914B5924CC3F21",
+  "name": "Panzerhaubitze 2000",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 270,
+   "classes": 936,
+   "static_kb": 5050,
+   "functions_types": 632,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "69956405999E4756",
   "name": "Pezinho",
   "game_version": "1.9.0.42",
@@ -14590,6 +14762,37 @@
    "functions_types": 16,
    "static_initializers": 0
   }
+ },
+ {
+  "guid": "5A7E3C1D9B2F4E61",
+  "name": "Puma IFV",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.5",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 270,
+   "classes": 936,
+   "static_kb": 5050,
+   "functions_types": 632,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
  },
  {
   "guid": "69E17553CC7F23BA",
@@ -20008,6 +20211,37 @@
   "ci": true
  },
  {
+  "guid": "688D66CBCE3CFA42",
+  "name": "UH-60",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.65",
+  "built_for": "1.9.0.37",
+  "needs": [
+   {
+    "guid": "64EE818E08AFCF94",
+    "name": "MFD Framework",
+    "version": "0.5.14"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 40,
+   "classes": 167,
+   "static_kb": 868,
+   "functions_types": 127,
+   "static_initializers": 16
+  },
+  "own": {
+   "script_files": 5,
+   "classes": 26,
+   "static_kb": 76,
+   "functions_types": 10,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6659622FA432A13D",
   "name": "Used Civilian Vehicles",
   "game_version": "1.9.0.42",
@@ -20354,6 +20588,37 @@
    "static_kb": 72,
    "functions_types": 14,
    "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AC61D35BB048BD2",
+  "name": "Wiesel AWC",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.7",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.42"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 270,
+   "classes": 936,
+   "static_kb": 5050,
+   "functions_types": 632,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
   },
   "ci": true
  },
