@@ -13,7 +13,7 @@
      "version": "1.0.42"
     }
    ],
-   "status": "submitted",
+   "status": "confirmed",
    "values": {
     "script_files": 270,
     "classes": 936,
@@ -52,6 +52,30 @@
      },
      "compile_ms": 291.8,
      "world_load_ms": 1291.7
+    },
+    {
+     "issue": 68,
+     "by": "0xmex",
+     "measured": "2026-12-21",
+     "added": "2026-12-21",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 270,
+      "classes": 936,
+      "static_kb": 5050,
+      "functions_types": 632,
+      "static_initializers": 24
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 211.1,
+     "world_load_ms": 41.2
     }
    ]
   }

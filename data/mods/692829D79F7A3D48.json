@@ -6,7 +6,7 @@
    "game_version": "1.9.0.42",
    "mod_version": "1.0.42",
    "built_for": "1.9.0.42",
-   "status": "submitted",
+   "status": "confirmed",
    "values": {
     "script_files": 270,
     "classes": 936,
@@ -45,6 +45,30 @@
      },
      "compile_ms": 313.1,
      "world_load_ms": 1223.7
+    },
+    {
+     "issue": 68,
+     "by": "0xmex",
+     "measured": "2026-12-21",
+     "added": "2026-12-21",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 270,
+      "classes": 936,
+      "static_kb": 5050,
+      "functions_types": 632,
+      "static_initializers": 24
+     },
+     "own": {
+      "script_files": 270,
+      "classes": 936,
+      "static_kb": 5050,
+      "functions_types": 632,
+      "static_initializers": 24
+     },
+     "compile_ms": 197,
+     "world_load_ms": -7.7
     }
    ]
   }

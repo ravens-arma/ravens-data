@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 53,
+  "submissions": 54,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -995,8 +995,8 @@
     "version": "1.0.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 270,
    "classes": 936,
@@ -10286,8 +10286,8 @@
     "version": "1.0.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 270,
    "classes": 936,
@@ -13377,8 +13377,8 @@
   "game_version": "1.9.0.42",
   "mod_version": "1.0.42",
   "built_for": "1.9.0.42",
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 270,
    "classes": 936,
@@ -13408,8 +13408,8 @@
     "version": "1.0.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 270,
    "classes": 936,
@@ -14530,8 +14530,8 @@
     "version": "1.0.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 270,
    "classes": 936,
@@ -14776,8 +14776,8 @@
     "version": "1.0.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 270,
    "classes": 936,
@@ -20604,8 +20604,8 @@
     "version": "1.0.42"
    }
   ],
-  "status": "submitted",
-  "submissions": 1,
+  "status": "confirmed",
+  "submissions": 2,
   "values": {
    "script_files": 270,
    "classes": 936,
