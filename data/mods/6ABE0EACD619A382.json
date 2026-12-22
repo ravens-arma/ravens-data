@@ -1,0 +1,69 @@
+{
+ "guid": "6ABE0EACD619A382",
+ "name": "1-11th Tracked Artillery",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.1",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "692829D79F7A3D48",
+     "name": "LatinaCore",
+     "version": "1.0.46"
+    },
+    {
+     "guid": "6ABE0D909FA7CCDA",
+     "name": "M109A7",
+     "version": "1.0.4"
+    },
+    {
+     "guid": "6ABE0E05898AA90F",
+     "name": "M270A2",
+     "version": "1.0.3"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 271,
+    "classes": 938,
+    "static_kb": 5055,
+    "functions_types": 633,
+    "static_initializers": 24
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 69,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-22",
+     "added": "2026-12-22",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 271,
+      "classes": 938,
+      "static_kb": 5055,
+      "functions_types": 633,
+      "static_initializers": 24
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 243.4,
+     "world_load_ms": 697.8
+    }
+   ]
+  }
+ ]
+}

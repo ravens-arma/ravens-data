@@ -1,0 +1,59 @@
+{
+ "guid": "0F499C934E3B6CE2",
+ "name": "X-BAT",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.2",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "692829D79F7A3D48",
+     "name": "LatinaCore",
+     "version": "1.0.46"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 280,
+    "classes": 971,
+    "static_kb": 5197,
+    "functions_types": 649,
+    "static_initializers": 24
+   },
+   "own": {
+    "script_files": 9,
+    "classes": 33,
+    "static_kb": 142,
+    "functions_types": 16,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 69,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-22",
+     "added": "2026-12-22",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 280,
+      "classes": 971,
+      "static_kb": 5197,
+      "functions_types": 649,
+      "static_initializers": 24
+     },
+     "own": {
+      "script_files": 9,
+      "classes": 33,
+      "static_kb": 142,
+      "functions_types": 16,
+      "static_initializers": 0
+     },
+     "compile_ms": 262.1,
+     "world_load_ms": 691.6
+    }
+   ]
+  }
+ ]
+}

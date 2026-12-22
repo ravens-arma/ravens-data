@@ -175,6 +175,64 @@
      "world_load_ms": 335.9
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.66",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "68CD35053063C6D5",
+     "name": "CIE Tracked Core",
+     "version": "0.0.140"
+    },
+    {
+     "guid": "68F8A813D7EF1E30",
+     "name": "CIE_Thermal",
+     "version": "1.0.80"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 104,
+    "classes": 253,
+    "static_kb": 1686,
+    "functions_types": 241,
+    "static_initializers": 2
+   },
+   "own": {
+    "script_files": 2,
+    "classes": 7,
+    "static_kb": 3,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 69,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-22",
+     "added": "2026-12-22",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 104,
+      "classes": 253,
+      "static_kb": 1686,
+      "functions_types": 241,
+      "static_initializers": 2
+     },
+     "own": {
+      "script_files": 2,
+      "classes": 7,
+      "static_kb": 3,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 142.2,
+     "world_load_ms": 1251.3
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,59 @@
+{
+ "guid": "52FF461F93D25F50",
+ "name": "AH-64E Apache",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.25",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "692829D79F7A3D48",
+     "name": "LatinaCore",
+     "version": "1.0.46"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 278,
+    "classes": 958,
+    "static_kb": 5276,
+    "functions_types": 651,
+    "static_initializers": 24
+   },
+   "own": {
+    "script_files": 7,
+    "classes": 20,
+    "static_kb": 221,
+    "functions_types": 18,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 69,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-22",
+     "added": "2026-12-22",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 278,
+      "classes": 958,
+      "static_kb": 5276,
+      "functions_types": 651,
+      "static_initializers": 24
+     },
+     "own": {
+      "script_files": 7,
+      "classes": 20,
+      "static_kb": 221,
+      "functions_types": 18,
+      "static_initializers": 0
+     },
+     "compile_ms": 200.3,
+     "world_load_ms": -391.3
+    }
+   ]
+  }
+ ]
+}

@@ -4,13 +4,54 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 54,
+  "submissions": 55,
   "values": {
    "script_files": 5779,
    "classes": 11215,
    "static_kb": 26091,
    "functions_types": 4557,
    "static_initializers": 774
+  },
+  "ci": true
+ },
+ {
+  "guid": "6ABE0EACD619A382",
+  "name": "1-11th Tracked Artillery",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   },
+   {
+    "guid": "6ABE0D909FA7CCDA",
+    "name": "M109A7",
+    "version": "1.0.4"
+   },
+   {
+    "guid": "6ABE0E05898AA90F",
+    "name": "M270A2",
+    "version": "1.0.3"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
   },
   "ci": true
  },
@@ -1002,6 +1043,37 @@
    "classes": 936,
    "static_kb": 5050,
    "functions_types": 632,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6ACA3B4F91F80724",
+  "name": "AAV",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
    "static_initializers": 24
   },
   "own": {
@@ -4541,6 +4613,37 @@
   "ci": true
  },
  {
+  "guid": "6AC8D27E41B3F09A",
+  "name": "ACV",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.7",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "648D682E7038491E",
   "name": "ADSSway - Core",
   "game_version": "1.9.0.42",
@@ -4778,6 +4881,37 @@
    "classes": 0,
    "static_kb": 0,
    "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "52FF461F93D25F50",
+  "name": "AH-64E Apache",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.25",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 278,
+   "classes": 958,
+   "static_kb": 5276,
+   "functions_types": 651,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 20,
+   "static_kb": 221,
+   "functions_types": 18,
    "static_initializers": 0
   },
   "ci": true
@@ -5579,6 +5713,37 @@
    "static_kb": 331,
    "functions_types": 61,
    "static_initializers": 11
+  },
+  "ci": true
+ },
+ {
+  "guid": "A2947FA26D0B931A",
+  "name": "BeerConfigs",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.12",
+  "built_for": "unknown",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 272,
+   "classes": 939,
+   "static_kb": 5063,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 8,
+   "functions_types": 0,
+   "static_initializers": 0
   },
   "ci": true
  },
@@ -7349,6 +7514,42 @@
   "ci": true
  },
  {
+  "guid": "6618D00B1C61A18A",
+  "name": "CIE T72B",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.66",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "68CD35053063C6D5",
+    "name": "CIE Tracked Core",
+    "version": "0.0.140"
+   },
+   {
+    "guid": "68F8A813D7EF1E30",
+    "name": "CIE_Thermal",
+    "version": "1.0.80"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 104,
+   "classes": 253,
+   "static_kb": 1686,
+   "functions_types": 241,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 7,
+   "static_kb": 3,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6A0356261E486B6F",
   "name": "CIE T90A",
   "game_version": "1.9.0.42",
@@ -7472,6 +7673,47 @@
   "ci": true
  },
  {
+  "guid": "6A0356261E486B6F",
+  "name": "CIE T90A",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.8",
+  "built_for": "1.8.0.13",
+  "needs": [
+   {
+    "guid": "6618D00B1C61A18A",
+    "name": "CIE T72B",
+    "version": "1.0.66"
+   },
+   {
+    "guid": "68CD35053063C6D5",
+    "name": "CIE Tracked Core",
+    "version": "0.0.140"
+   },
+   {
+    "guid": "68F8A813D7EF1E30",
+    "name": "CIE_Thermal",
+    "version": "1.0.80"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 104,
+   "classes": 253,
+   "static_kb": 1686,
+   "functions_types": 241,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "68CD35053063C6D5",
   "name": "CIE Tracked Core",
   "game_version": "1.9.0.42",
@@ -7560,6 +7802,37 @@
    "classes": 195,
    "static_kb": 1283,
    "functions_types": 180,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "68CD35053063C6D5",
+  "name": "CIE Tracked Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.140",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "68F8A813D7EF1E30",
+    "name": "CIE_Thermal",
+    "version": "1.0.80"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 102,
+   "classes": 246,
+   "static_kb": 1683,
+   "functions_types": 241,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 85,
+   "classes": 195,
+   "static_kb": 1282,
+   "functions_types": 181,
    "static_initializers": 0
   },
   "ci": true
@@ -8709,6 +8982,57 @@
   "ci": true
  },
  {
+  "guid": "6A935A70063F13E8",
+  "name": "COE2 x Deko Hacking",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.22",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5ED61DC0AFE17E8E",
+    "name": "Kex Scenario Core",
+    "version": "0.4.45"
+   },
+   {
+    "guid": "60926835F4A7B0CA",
+    "name": "COE2",
+    "version": "2.3.6"
+   },
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   },
+   {
+    "guid": "6A89697B0864AC36",
+    "name": "Deko Hacking",
+    "version": "1.0.66"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 442,
+   "classes": 926,
+   "static_kb": 2227,
+   "functions_types": 491,
+   "static_initializers": 31
+  },
+  "own": {
+   "script_files": 25,
+   "classes": 111,
+   "static_kb": 361,
+   "functions_types": 89,
+   "static_initializers": 2
+  },
+  "ci": true
+ },
+ {
   "guid": "68FCF11534562F2E",
   "name": "Competent AI driving",
   "game_version": "1.9.0.42",
@@ -9189,6 +9513,37 @@
   "ci": true
  },
  {
+  "guid": "1F6C92849FDF6275",
+  "name": "CV90 Strf 90 Mk IV",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "66E37EA95CE3245F",
   "name": "Date Sync",
   "game_version": "1.9.0.42",
@@ -9385,6 +9740,37 @@
   "ci": true
  },
  {
+  "guid": "6AC61CF89C7D252F",
+  "name": "Defenture Mammoth",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.7",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "69AD494695BAEAE4",
   "name": "Defused",
   "game_version": "1.9.0.42",
@@ -9539,6 +9925,30 @@
   "name": "Deko Hacking",
   "game_version": "1.9.0.42",
   "mod_version": "1.0.65",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 99,
+   "classes": 304,
+   "static_kb": 1065,
+   "functions_types": 240,
+   "static_initializers": 8
+  },
+  "own": {
+   "script_files": 99,
+   "classes": 304,
+   "static_kb": 1065,
+   "functions_types": 240,
+   "static_initializers": 8
+  },
+  "ci": true
+ },
+ {
+  "guid": "6A89697B0864AC36",
+  "name": "Deko Hacking",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.66",
   "built_for": "1.9.0.42",
   "status": "submitted",
   "submissions": 1,
@@ -10305,6 +10715,37 @@
   "ci": true
  },
  {
+  "guid": "DA5B3C640D7B9DCE",
+  "name": "Flakpanzer Gepard",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "unknown",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "68514742B24D56B7",
   "name": "FOF Game Master",
   "game_version": "1.9.0.42",
@@ -10596,6 +11037,68 @@
    "static_kb": 3578,
    "functions_types": 560,
    "static_initializers": 59
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AD1711454CEEBB3",
+  "name": "FT. Irwin - MTC",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.6",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "F2F592BB21D6BCF5",
+  "name": "FV107 Scimitar",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
   },
   "own": {
    "script_files": 0,
@@ -12998,6 +13501,37 @@
   "ci": true
  },
  {
+  "guid": "6AC80C3780600AAB",
+  "name": "InfantrySquadVehicle",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.7",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "65AF216E36F839F6",
   "name": "INK Map Markers For GM Only",
   "game_version": "1.9.0.42",
@@ -13257,6 +13791,68 @@
   "ci": true
  },
  {
+  "guid": "97DD041C5E2A28FB",
+  "name": "KF41 Lynx",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "A43DB47DB65AC434",
+  "name": "KF51 Panther",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.6",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "B076785601A267E3",
   "name": "Kinetic SFX",
   "game_version": "1.9.0.42",
@@ -13396,6 +13992,92 @@
   "ci": true
  },
  {
+  "guid": "692829D79F7A3D48",
+  "name": "LatinaCore",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.46",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "ci": true
+ },
+ {
+  "guid": "6972201FBFA915C8",
+  "name": "LatinaDrones",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "7CFA94A776FECECA",
+  "name": "LatinaFalcon",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6AC7C56D5FA2935D",
   "name": "Leopard 2A6",
   "game_version": "1.9.0.42",
@@ -13415,6 +14097,68 @@
    "classes": 936,
    "static_kb": 5050,
    "functions_types": 632,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AC7C56D5FA2935D",
+  "name": "Leopard 2A6",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.9",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "9B385815DE53F287",
+  "name": "Lightning II",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.16",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
    "static_initializers": 24
   },
   "own": {
@@ -13526,6 +14270,310 @@
    "static_kb": 0,
    "functions_types": 0,
    "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AC8E1554873F6A4",
+  "name": "M1 Chassis",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.8",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6ABE0E679E47461F",
+  "name": "M10 Booker",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.8",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AC8185F4B6AF4D0",
+  "name": "M1074 JAB",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.5",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   },
+   {
+    "guid": "6AC8E1554873F6A4",
+    "name": "M1 Chassis",
+    "version": "1.0.8"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6ABE0D909FA7CCDA",
+  "name": "M109A7",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AC8A1DC51B28801",
+  "name": "M1150 ABV",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   },
+   {
+    "guid": "6AC8E1554873F6A4",
+    "name": "M1 Chassis",
+    "version": "1.0.8"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AC8640C5C631F7D",
+  "name": "M1A2 SEP V3",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   },
+   {
+    "guid": "6AC8E1554873F6A4",
+    "name": "M1 Chassis",
+    "version": "1.0.8"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AC8322139725FC8",
+  "name": "M1E3 Abrams",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.13",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   },
+   {
+    "guid": "6AC8E1554873F6A4",
+    "name": "M1 Chassis",
+    "version": "1.0.8"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6ABE0E05898AA90F",
+  "name": "M270A2",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6ACF2A378BC671CD",
+  "name": "M548",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.4",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   },
+   {
+    "guid": "6ABE0E05898AA90F",
+    "name": "M270A2",
+    "version": "1.0.3"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
   },
   "own": {
    "script_files": 0,
@@ -14089,6 +15137,37 @@
   "ci": true
  },
  {
+  "guid": "DE10ADC6510BDF76",
+  "name": "MV-75 Cheyenne II",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.10",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 273,
+   "classes": 942,
+   "static_kb": 5142,
+   "functions_types": 639,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 4,
+   "static_kb": 87,
+   "functions_types": 6,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6A46D7D65A7A5C9A",
   "name": "Nested Attachments - Content",
   "game_version": "1.9.0.42",
@@ -14549,6 +15628,37 @@
   "ci": true
  },
  {
+  "guid": "6B914B5924CC3F21",
+  "name": "Panzerhaubitze 2000",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "69956405999E4756",
   "name": "Pezinho",
   "game_version": "1.9.0.42",
@@ -14783,6 +15893,37 @@
    "classes": 936,
    "static_kb": 5050,
    "functions_types": 632,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "5A7E3C1D9B2F4E61",
+  "name": "Puma IFV",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.5",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 271,
+   "classes": 938,
+   "static_kb": 5055,
+   "functions_types": 633,
    "static_initializers": 24
   },
   "own": {
@@ -15683,6 +16824,42 @@
    "static_kb": 3541,
    "functions_types": 552,
    "static_initializers": 57
+  },
+  "ci": true
+ },
+ {
+  "guid": "5CF4A61BE1D960C6",
+  "name": "RHS - Status Quo Dev",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.17.5335",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "ACCE55EDFACE4201",
+    "name": "RHS - Content Pack 01 Dev",
+    "version": "0.17.5312"
+   },
+   {
+    "guid": "B00BFACE420DABE1",
+    "name": "RHS - Content Pack 02 Dev",
+    "version": "0.17.5335"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 557,
+   "classes": 1266,
+   "static_kb": 3576,
+   "functions_types": 559,
+   "static_initializers": 59
+  },
+  "own": {
+   "script_files": 557,
+   "classes": 1266,
+   "static_kb": 3576,
+   "functions_types": 559,
+   "static_initializers": 59
   },
   "ci": true
  },
@@ -20618,6 +21795,68 @@
    "classes": 0,
    "static_kb": 0,
    "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "0F499C934E3B6CE2",
+  "name": "X-BAT",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.2",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 280,
+   "classes": 971,
+   "static_kb": 5197,
+   "functions_types": 649,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 9,
+   "classes": 33,
+   "static_kb": 142,
+   "functions_types": 16,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6ACE7050A174A2B4",
+  "name": "XM30",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.8",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "692829D79F7A3D48",
+    "name": "LatinaCore",
+    "version": "1.0.46"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 274,
+   "classes": 945,
+   "static_kb": 5082,
+   "functions_types": 635,
+   "static_initializers": 24
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 7,
+   "static_kb": 27,
+   "functions_types": 2,
    "static_initializers": 0
   },
   "ci": true
