@@ -95,6 +95,59 @@
      "world_load_ms": 1462.4
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.13",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "65AD60E204191D37",
+     "name": "Realistic Combat Drones",
+     "version": "2.3.9"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 51,
+    "classes": 85,
+    "static_kb": 256,
+    "functions_types": 40,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 4,
+    "classes": 11,
+    "static_kb": 32,
+    "functions_types": 7,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 70,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-23",
+     "added": "2026-12-23",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 51,
+      "classes": 85,
+      "static_kb": 256,
+      "functions_types": 40,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 4,
+      "classes": 11,
+      "static_kb": 32,
+      "functions_types": 7,
+      "static_initializers": 0
+     },
+     "compile_ms": 17.4,
+     "world_load_ms": -30.9
+    }
+   ]
   }
  ]
 }

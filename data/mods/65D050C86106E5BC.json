@@ -189,6 +189,64 @@
      "world_load_ms": 15
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "3.3.2",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "5D0551624969C92E",
+     "name": "Zeliks Character",
+     "version": "1.1.21"
+    },
+    {
+     "guid": "6B241A052745DC8E",
+     "name": "Smokeable Smokes Core",
+     "version": "3.3.4"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 56,
+    "classes": 80,
+    "static_kb": 174,
+    "functions_types": 33,
+    "static_initializers": 3
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 1,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 70,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-23",
+     "added": "2026-12-23",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 56,
+      "classes": 80,
+      "static_kb": 174,
+      "functions_types": 33,
+      "static_initializers": 3
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 1,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 24.1,
+     "world_load_ms": -79.7
+    }
+   ]
   }
  ]
 }
