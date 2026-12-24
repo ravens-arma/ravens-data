@@ -184,6 +184,59 @@
      "world_load_ms": -189.5
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.5",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "692829D79F7A3D48",
+     "name": "LatinaCore",
+     "version": "1.0.50"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 275,
+    "classes": 946,
+    "static_kb": 5119,
+    "functions_types": 640,
+    "static_initializers": 24
+   },
+   "own": {
+    "script_files": 3,
+    "classes": 5,
+    "static_kb": 19,
+    "functions_types": 2,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 72,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-24",
+     "added": "2026-12-24",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 275,
+      "classes": 946,
+      "static_kb": 5119,
+      "functions_types": 640,
+      "static_initializers": 24
+     },
+     "own": {
+      "script_files": 3,
+      "classes": 5,
+      "static_kb": 19,
+      "functions_types": 2,
+      "static_initializers": 0
+     },
+     "compile_ms": 287.1,
+     "world_load_ms": -284.5
+    }
+   ]
   }
  ]
 }

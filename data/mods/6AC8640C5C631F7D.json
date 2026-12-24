@@ -59,6 +59,64 @@
      "world_load_ms": 657.5
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.4",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "692829D79F7A3D48",
+     "name": "LatinaCore",
+     "version": "1.0.50"
+    },
+    {
+     "guid": "6AC8E1554873F6A4",
+     "name": "M1 Chassis",
+     "version": "1.0.8"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 272,
+    "classes": 941,
+    "static_kb": 5100,
+    "functions_types": 638,
+    "static_initializers": 24
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 72,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-24",
+     "added": "2026-12-24",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 272,
+      "classes": 941,
+      "static_kb": 5100,
+      "functions_types": 638,
+      "static_initializers": 24
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 302.7,
+     "world_load_ms": -201.7
+    }
+   ]
   }
  ]
 }

@@ -229,6 +229,84 @@
      "world_load_ms": 3465.8
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.0",
+   "built_for": "1.7.0.54",
+   "needs": [
+    {
+     "guid": "60B524F7A5AE96A8",
+     "name": "ArmaTerrainCore",
+     "version": "1.1.10"
+    },
+    {
+     "guid": "615EEBD9BDFEEE9B",
+     "name": "Takistan",
+     "version": "1.0.6"
+    },
+    {
+     "guid": "61B514B96692C049",
+     "name": "ConflictPVERemixedVanilla2.0",
+     "version": "2.6.32"
+    },
+    {
+     "guid": "61F0D506562D9BC9",
+     "name": "Outside Terrain Core",
+     "version": "1.1.0"
+    },
+    {
+     "guid": "628729E87E79DA7F",
+     "name": "LinearConflictPVE",
+     "version": "1.5.30"
+    },
+    {
+     "guid": "69E17553CC7F23BA",
+     "name": "PVE_Takistan",
+     "version": "1.0.0"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 31,
+    "classes": 45,
+    "static_kb": 324,
+    "functions_types": 49,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 72,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-24",
+     "added": "2026-12-24",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 31,
+      "classes": 45,
+      "static_kb": 324,
+      "functions_types": 49,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 30.9,
+     "world_load_ms": -451.5
+    }
+   ]
   }
  ]
 }
