@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 56,
+  "submissions": 57,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -6658,6 +6658,37 @@
    "static_kb": 912,
    "functions_types": 141,
    "static_initializers": 5
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6AE6D9F7429E117F",
+  "name": "Bundeswehr Gebirgsjaeger",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "built_for": "1.9.0.37",
+  "needs": [
+   {
+    "guid": "59673B087BFF710C",
+    "name": "Bundeswehr Mod",
+    "version": "0.4.0"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 174,
+   "classes": 489,
+   "static_kb": 1409,
+   "functions_types": 223,
+   "static_initializers": 31
   },
   "own": {
    "script_files": 0,
