@@ -107,6 +107,59 @@
      "world_load_ms": 1146
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.65",
+   "built_for": "1.9.0.37",
+   "needs": [
+    {
+     "guid": "64EE818E08AFCF94",
+     "name": "MFD Framework",
+     "version": "0.5.15"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 40,
+    "classes": 167,
+    "static_kb": 873,
+    "functions_types": 127,
+    "static_initializers": 16
+   },
+   "own": {
+    "script_files": 5,
+    "classes": 26,
+    "static_kb": 75,
+    "functions_types": 10,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 73,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-25",
+     "added": "2026-12-25",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 40,
+      "classes": 167,
+      "static_kb": 873,
+      "functions_types": 127,
+      "static_initializers": 16
+     },
+     "own": {
+      "script_files": 5,
+      "classes": 26,
+      "static_kb": 75,
+      "functions_types": 10,
+      "static_initializers": 0
+     },
+     "compile_ms": -1.4,
+     "world_load_ms": -76.1
+    }
+   ]
   }
  ]
 }

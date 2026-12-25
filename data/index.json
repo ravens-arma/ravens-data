@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 58,
+  "submissions": 59,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -23777,6 +23777,37 @@
    "script_files": 5,
    "classes": 26,
    "static_kb": 76,
+   "functions_types": 10,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "688D66CBCE3CFA42",
+  "name": "UH-60",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.65",
+  "built_for": "1.9.0.37",
+  "needs": [
+   {
+    "guid": "64EE818E08AFCF94",
+    "name": "MFD Framework",
+    "version": "0.5.15"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 40,
+   "classes": 167,
+   "static_kb": 873,
+   "functions_types": 127,
+   "static_initializers": 16
+  },
+  "own": {
+   "script_files": 5,
+   "classes": 26,
+   "static_kb": 75,
    "functions_types": 10,
    "static_initializers": 0
   },
