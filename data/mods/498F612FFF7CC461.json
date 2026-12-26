@@ -1,0 +1,64 @@
+{
+ "guid": "498F612FFF7CC461",
+ "name": "WARBOX Bundeswehr",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.0",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "59673B087BFF710C",
+     "name": "Bundeswehr Mod",
+     "version": "0.4.0"
+    },
+    {
+     "guid": "A24F691B580FF8A6",
+     "name": "WARBOX",
+     "version": "0.5.1"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 194,
+    "classes": 568,
+    "static_kb": 1987,
+    "functions_types": 306,
+    "static_initializers": 71
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 75,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-26",
+     "added": "2026-12-26",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 194,
+      "classes": 568,
+      "static_kb": 1987,
+      "functions_types": 306,
+      "static_initializers": 71
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 159.4,
+     "world_load_ms": 1241.8
+    }
+   ]
+  }
+ ]
+}
