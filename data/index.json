@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 61,
+  "submissions": 62,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -5682,6 +5682,30 @@
   "ci": true
  },
  {
+  "guid": "69A510CE600D1126",
+  "name": "Anarchy Map Markers \u0026 Drawings",
+  "game_version": "1.9.0.42",
+  "mod_version": "2.0.26",
+  "built_for": "1.8.0.13",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 46,
+   "classes": 160,
+   "static_kb": 1191,
+   "functions_types": 227,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 46,
+   "classes": 160,
+   "static_kb": 1191,
+   "functions_types": 227,
+   "static_initializers": 10
+  },
+  "ci": true
+ },
+ {
   "guid": "6266DCA9193C705E",
   "name": "Anizay",
   "game_version": "1.9.0.42",
@@ -7845,6 +7869,30 @@
    "classes": 0,
    "static_kb": 0,
    "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "4435CF3492BA2A69",
+  "name": "BUSHWAR Signal Panel",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "built_for": "unknown",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 3,
+   "classes": 10,
+   "static_kb": 23,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 3,
+   "classes": 10,
+   "static_kb": 23,
+   "functions_types": 3,
    "static_initializers": 0
   },
   "ci": true

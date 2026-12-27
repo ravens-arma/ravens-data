@@ -1,0 +1,52 @@
+{
+ "guid": "4435CF3492BA2A69",
+ "name": "BUSHWAR Signal Panel",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.3",
+   "built_for": "unknown",
+   "status": "submitted",
+   "values": {
+    "script_files": 3,
+    "classes": 10,
+    "static_kb": 23,
+    "functions_types": 3,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 3,
+    "classes": 10,
+    "static_kb": 23,
+    "functions_types": 3,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 76,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-27",
+     "added": "2026-12-27",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 3,
+      "classes": 10,
+      "static_kb": 23,
+      "functions_types": 3,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 3,
+      "classes": 10,
+      "static_kb": 23,
+      "functions_types": 3,
+      "static_initializers": 0
+     },
+     "compile_ms": -7,
+     "world_load_ms": 1518.3
+    }
+   ]
+  }
+ ]
+}
