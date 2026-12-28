@@ -1,0 +1,59 @@
+{
+ "guid": "69C76E4277167581",
+ "name": "Anarchy Markers Compatibility",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.6",
+   "built_for": "1.7.0.54",
+   "needs": [
+    {
+     "guid": "69A510CE600D1126",
+     "name": "Anarchy Map Markers \u0026 Drawings",
+     "version": "2.0.26"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 48,
+    "classes": 163,
+    "static_kb": 1197,
+    "functions_types": 229,
+    "static_initializers": 10
+   },
+   "own": {
+    "script_files": 2,
+    "classes": 3,
+    "static_kb": 6,
+    "functions_types": 2,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 77,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-28",
+     "added": "2026-12-28",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 48,
+      "classes": 163,
+      "static_kb": 1197,
+      "functions_types": 229,
+      "static_initializers": 10
+     },
+     "own": {
+      "script_files": 2,
+      "classes": 3,
+      "static_kb": 6,
+      "functions_types": 2,
+      "static_initializers": 0
+     },
+     "compile_ms": 125.2,
+     "world_load_ms": -984.3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "guid": "653942F38B7C23DE",
+ "name": "Realism Overhaul - Map",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.8.4",
+   "built_for": "1.8.0.13",
+   "status": "submitted",
+   "values": {
+    "script_files": 30,
+    "classes": 57,
+    "static_kb": 214,
+    "functions_types": 42,
+    "static_initializers": 4
+   },
+   "own": {
+    "script_files": 30,
+    "classes": 57,
+    "static_kb": 214,
+    "functions_types": 42,
+    "static_initializers": 4
+   },
+   "submissions": [
+    {
+     "issue": 77,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-28",
+     "added": "2026-12-28",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 30,
+      "classes": 57,
+      "static_kb": 214,
+      "functions_types": 42,
+      "static_initializers": 4
+     },
+     "own": {
+      "script_files": 30,
+      "classes": 57,
+      "static_kb": 214,
+      "functions_types": 42,
+      "static_initializers": 4
+     },
+     "compile_ms": 22.3,
+     "world_load_ms": -735.5
+    }
+   ]
+  }
+ ]
+}

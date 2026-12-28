@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 62,
+  "submissions": 63,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -5706,6 +5706,37 @@
   "ci": true
  },
  {
+  "guid": "69C76E4277167581",
+  "name": "Anarchy Markers Compatibility",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.6",
+  "built_for": "1.7.0.54",
+  "needs": [
+   {
+    "guid": "69A510CE600D1126",
+    "name": "Anarchy Map Markers \u0026 Drawings",
+    "version": "2.0.26"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 48,
+   "classes": 163,
+   "static_kb": 1197,
+   "functions_types": 229,
+   "static_initializers": 10
+  },
+  "own": {
+   "script_files": 2,
+   "classes": 3,
+   "static_kb": 6,
+   "functions_types": 2,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6266DCA9193C705E",
   "name": "Anizay",
   "game_version": "1.9.0.42",
@@ -8887,6 +8918,37 @@
    "classes": 198,
    "static_kb": 1290,
    "functions_types": 181,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "68CD35053063C6D5",
+  "name": "CIE Tracked Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.144",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "68F8A813D7EF1E30",
+    "name": "CIE_Thermal",
+    "version": "1.0.81"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 104,
+   "classes": 250,
+   "static_kb": 1702,
+   "functions_types": 243,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 87,
+   "classes": 199,
+   "static_kb": 1300,
+   "functions_types": 182,
    "static_initializers": 0
   },
   "ci": true
@@ -18216,6 +18278,30 @@
   "ci": true
  },
  {
+  "guid": "686AC479236F235D",
+  "name": "M777 Howitzer Artillery",
+  "game_version": "1.9.0.42",
+  "mod_version": "2.2.6",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 112,
+   "classes": 234,
+   "static_kb": 871,
+   "functions_types": 122,
+   "static_initializers": 15
+  },
+  "own": {
+   "script_files": 112,
+   "classes": 234,
+   "static_kb": 871,
+   "functions_types": 122,
+   "static_initializers": 15
+  },
+  "ci": true
+ },
+ {
   "guid": "6896852984E00689",
   "name": "M777 Lunacy Compatibility",
   "game_version": "1.9.0.42",
@@ -18236,6 +18322,37 @@
    "static_kb": 867,
    "functions_types": 121,
    "static_initializers": 14
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "6896852984E00689",
+  "name": "M777 Lunacy Compatibility",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.1",
+  "built_for": "1.6.0.119",
+  "needs": [
+   {
+    "guid": "686AC479236F235D",
+    "name": "M777 Howitzer Artillery",
+    "version": "2.2.6"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 112,
+   "classes": 234,
+   "static_kb": 871,
+   "functions_types": 122,
+   "static_initializers": 15
   },
   "own": {
    "script_files": 0,
@@ -20258,6 +20375,30 @@
    "static_kb": 8,
    "functions_types": 1,
    "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "653942F38B7C23DE",
+  "name": "Realism Overhaul - Map",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.8.4",
+  "built_for": "1.8.0.13",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 30,
+   "classes": 57,
+   "static_kb": 214,
+   "functions_types": 42,
+   "static_initializers": 4
+  },
+  "own": {
+   "script_files": 30,
+   "classes": 57,
+   "static_kb": 214,
+   "functions_types": 42,
+   "static_initializers": 4
   },
   "ci": true
  },
@@ -25766,6 +25907,42 @@
    "static_kb": 1987,
    "functions_types": 306,
    "static_initializers": 71
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "498F612FFF7CC461",
+  "name": "WARBOX Bundeswehr",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "59673B087BFF710C",
+    "name": "Bundeswehr Mod",
+    "version": "0.4.0"
+   },
+   {
+    "guid": "A24F691B580FF8A6",
+    "name": "WARBOX",
+    "version": "0.7.1"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 206,
+   "classes": 635,
+   "static_kb": 2459,
+   "functions_types": 402,
+   "static_initializers": 149
   },
   "own": {
    "script_files": 0,

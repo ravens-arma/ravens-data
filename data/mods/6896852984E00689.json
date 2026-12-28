@@ -80,6 +80,59 @@
      "world_load_ms": -223.3
     }
    ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.1",
+   "built_for": "1.6.0.119",
+   "needs": [
+    {
+     "guid": "686AC479236F235D",
+     "name": "M777 Howitzer Artillery",
+     "version": "2.2.6"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 112,
+    "classes": 234,
+    "static_kb": 871,
+    "functions_types": 122,
+    "static_initializers": 15
+   },
+   "own": {
+    "script_files": 0,
+    "classes": 0,
+    "static_kb": 0,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 77,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-28",
+     "added": "2026-12-28",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 112,
+      "classes": 234,
+      "static_kb": 871,
+      "functions_types": 122,
+      "static_initializers": 15
+     },
+     "own": {
+      "script_files": 0,
+      "classes": 0,
+      "static_kb": 0,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 54.5,
+     "world_load_ms": -807.3
+    }
+   ]
   }
  ]
 }
