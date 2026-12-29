@@ -1,0 +1,64 @@
+{
+ "guid": "6A9944AA06AA6D59",
+ "name": "GRS Radio Inspect",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.6",
+   "built_for": "1.9.0.42",
+   "needs": [
+    {
+     "guid": "6515672F96701110",
+     "name": "GRS - Essentials",
+     "version": "1.0.71"
+    },
+    {
+     "guid": "65DACC64CE785B6C",
+     "name": "GRS - Dev Framework",
+     "version": "1.0.56"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 34,
+    "classes": 100,
+    "static_kb": 94,
+    "functions_types": 18,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 1,
+    "static_kb": 0,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 78,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-29",
+     "added": "2026-12-29",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 34,
+      "classes": 100,
+      "static_kb": 94,
+      "functions_types": 18,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 1,
+      "static_kb": 0,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "compile_ms": -0.2,
+     "world_load_ms": -234.9
+    }
+   ]
+  }
+ ]
+}

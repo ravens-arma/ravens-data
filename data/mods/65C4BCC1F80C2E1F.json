@@ -1,0 +1,79 @@
+{
+ "guid": "65C4BCC1F80C2E1F",
+ "name": "BM - Gear Tex Additions - GRS",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.22",
+   "built_for": "1.7.0.49",
+   "needs": [
+    {
+     "guid": "6515672F96701110",
+     "name": "GRS - Essentials",
+     "version": "1.0.71"
+    },
+    {
+     "guid": "651834C8D77BF86B",
+     "name": "GRS - Modular Vests \u0026 Rigs",
+     "version": "1.0.46"
+    },
+    {
+     "guid": "65183608D6DA5728",
+     "name": "GRS - Belts \u0026 Bags \u0026 Droplegs",
+     "version": "1.0.62"
+    },
+    {
+     "guid": "657B064AE0E231DF",
+     "name": "GRS - Patches",
+     "version": "1.0.27"
+    },
+    {
+     "guid": "65DACC64CE785B6C",
+     "name": "GRS - Dev Framework",
+     "version": "1.0.56"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 36,
+    "classes": 102,
+    "static_kb": 96,
+    "functions_types": 17,
+    "static_initializers": 0
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 1,
+    "static_kb": 1,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 78,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-29",
+     "added": "2026-12-29",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 36,
+      "classes": 102,
+      "static_kb": 96,
+      "functions_types": 17,
+      "static_initializers": 0
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 1,
+      "static_kb": 1,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": -6.9,
+     "world_load_ms": -1586.5
+    }
+   ]
+  }
+ ]
+}

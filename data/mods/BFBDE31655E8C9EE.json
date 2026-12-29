@@ -1,0 +1,52 @@
+{
+ "guid": "BFBDE31655E8C9EE",
+ "name": "CD Stretcher Mod",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.4",
+   "built_for": "1.9.0.37",
+   "status": "submitted",
+   "values": {
+    "script_files": 9,
+    "classes": 26,
+    "static_kb": 98,
+    "functions_types": 15,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 9,
+    "classes": 26,
+    "static_kb": 98,
+    "functions_types": 15,
+    "static_initializers": 1
+   },
+   "submissions": [
+    {
+     "issue": 78,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-29",
+     "added": "2026-12-29",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 9,
+      "classes": 26,
+      "static_kb": 98,
+      "functions_types": 15,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 9,
+      "classes": 26,
+      "static_kb": 98,
+      "functions_types": 15,
+      "static_initializers": 1
+     },
+     "compile_ms": 27.4,
+     "world_load_ms": -470.8
+    }
+   ]
+  }
+ ]
+}
