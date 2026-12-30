@@ -1,0 +1,84 @@
+{
+ "guid": "AF8A093A19E8A1BC",
+ "name": "Bundeswehr GRS Attachment",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.3",
+   "built_for": "unknown",
+   "needs": [
+    {
+     "guid": "59673B087BFF710C",
+     "name": "Bundeswehr Mod",
+     "version": "0.4.0"
+    },
+    {
+     "guid": "6515672F96701110",
+     "name": "GRS - Essentials",
+     "version": "1.0.71"
+    },
+    {
+     "guid": "651834C8D77BF86B",
+     "name": "GRS - Modular Vests \u0026 Rigs",
+     "version": "1.0.46"
+    },
+    {
+     "guid": "657B064AE0E231DF",
+     "name": "GRS - Patches",
+     "version": "1.0.27"
+    },
+    {
+     "guid": "65DACC64CE785B6C",
+     "name": "GRS - Dev Framework",
+     "version": "1.0.56"
+    },
+    {
+     "guid": "6A2A460F6FE4B59A",
+     "name": "GRS NVGS",
+     "version": "1.1.4"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 252,
+    "classes": 709,
+    "static_kb": 2015,
+    "functions_types": 313,
+    "static_initializers": 37
+   },
+   "own": {
+    "script_files": 2,
+    "classes": 3,
+    "static_kb": 4,
+    "functions_types": 1,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 79,
+     "by": "github-actions[bot]",
+     "measured": "2026-12-30",
+     "added": "2026-12-30",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 252,
+      "classes": 709,
+      "static_kb": 2015,
+      "functions_types": 313,
+      "static_initializers": 37
+     },
+     "own": {
+      "script_files": 2,
+      "classes": 3,
+      "static_kb": 4,
+      "functions_types": 1,
+      "static_initializers": 0
+     },
+     "compile_ms": 24.1,
+     "world_load_ms": 62.7
+    }
+   ]
+  }
+ ]
+}
