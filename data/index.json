@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 65,
+  "submissions": 66,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -5724,6 +5724,37 @@
   "ci": true
  },
  {
+  "guid": "68B2E735099BA541",
+  "name": "AI Using Stingers",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.42",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "629B2BA37EFFD577",
+    "name": "WCS_Armaments",
+    "version": "9.1.2"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 278,
+   "classes": 725,
+   "static_kb": 2174,
+   "functions_types": 406,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 15,
+   "classes": 32,
+   "static_kb": 139,
+   "functions_types": 28,
+   "static_initializers": 1
+  },
+  "ci": true
+ },
+ {
   "guid": "684608DD7C7E0DFB",
   "name": "Aiming Deadzone",
   "game_version": "1.9.0.42",
@@ -8945,6 +8976,42 @@
   "ci": true
  },
  {
+  "guid": "6618D00B1C61A18A",
+  "name": "CIE T72B",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.72",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "68CD35053063C6D5",
+    "name": "CIE Tracked Core",
+    "version": "0.0.144"
+   },
+   {
+    "guid": "68F8A813D7EF1E30",
+    "name": "CIE_Thermal",
+    "version": "1.0.82"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 111,
+   "classes": 270,
+   "static_kb": 1733,
+   "functions_types": 247,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 7,
+   "classes": 20,
+   "static_kb": 29,
+   "functions_types": 3,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "6A0356261E486B6F",
   "name": "CIE T90A",
   "game_version": "1.9.0.42",
@@ -9232,6 +9299,47 @@
   "ci": true
  },
  {
+  "guid": "6A0356261E486B6F",
+  "name": "CIE T90A",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.13",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "6618D00B1C61A18A",
+    "name": "CIE T72B",
+    "version": "1.0.72"
+   },
+   {
+    "guid": "68CD35053063C6D5",
+    "name": "CIE Tracked Core",
+    "version": "0.0.144"
+   },
+   {
+    "guid": "68F8A813D7EF1E30",
+    "name": "CIE_Thermal",
+    "version": "1.0.82"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 112,
+   "classes": 271,
+   "static_kb": 1733,
+   "functions_types": 247,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "68CD35053063C6D5",
   "name": "CIE Tracked Core",
   "game_version": "1.9.0.42",
@@ -9449,6 +9557,37 @@
   "ci": true
  },
  {
+  "guid": "68CD35053063C6D5",
+  "name": "CIE Tracked Core",
+  "game_version": "1.9.0.42",
+  "mod_version": "0.0.144",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "68F8A813D7EF1E30",
+    "name": "CIE_Thermal",
+    "version": "1.0.82"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 104,
+   "classes": 250,
+   "static_kb": 1704,
+   "functions_types": 244,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 87,
+   "classes": 199,
+   "static_kb": 1301,
+   "functions_types": 183,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "68F8A813D7EF1E30",
   "name": "CIE_Thermal",
   "game_version": "1.9.0.42",
@@ -9515,6 +9654,30 @@
    "script_files": 17,
    "classes": 51,
    "static_kb": 402,
+   "functions_types": 61,
+   "static_initializers": 2
+  },
+  "ci": true
+ },
+ {
+  "guid": "68F8A813D7EF1E30",
+  "name": "CIE_Thermal",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.82",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 17,
+   "classes": 51,
+   "static_kb": 403,
+   "functions_types": 61,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 17,
+   "classes": 51,
+   "static_kb": 403,
    "functions_types": 61,
    "static_initializers": 2
   },
@@ -10765,6 +10928,57 @@
    "classes": 111,
    "static_kb": 360,
    "functions_types": 89,
+   "static_initializers": 2
+  },
+  "ci": true
+ },
+ {
+  "guid": "6A935A70063F13E8",
+  "name": "COE2 x Deko Hacking",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.23",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5ED61DC0AFE17E8E",
+    "name": "Kex Scenario Core",
+    "version": "0.4.45"
+   },
+   {
+    "guid": "60926835F4A7B0CA",
+    "name": "COE2",
+    "version": "2.3.6"
+   },
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   },
+   {
+    "guid": "6A89697B0864AC36",
+    "name": "Deko Hacking",
+    "version": "1.0.69"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 451,
+   "classes": 953,
+   "static_kb": 2320,
+   "functions_types": 509,
+   "static_initializers": 44
+  },
+  "own": {
+   "script_files": 25,
+   "classes": 111,
+   "static_kb": 361,
+   "functions_types": 87,
    "static_initializers": 2
   },
   "ci": true
