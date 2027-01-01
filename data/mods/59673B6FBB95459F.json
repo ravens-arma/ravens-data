@@ -1,6 +1,6 @@
 {
  "guid": "59673B6FBB95459F",
- "name": "BetterTracers -ABANDONED-",
+ "name": "BetterTracers v4",
  "entries": [
   {
    "game_version": "1.9.0.42",
@@ -97,6 +97,52 @@
      },
      "compile_ms": -49.5,
      "world_load_ms": 2013.1
+    }
+   ]
+  },
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "3.0.5",
+   "built_for": "1.9.0.42",
+   "status": "submitted",
+   "values": {
+    "script_files": 9,
+    "classes": 19,
+    "static_kb": 76,
+    "functions_types": 9,
+    "static_initializers": 2
+   },
+   "own": {
+    "script_files": 9,
+    "classes": 19,
+    "static_kb": 76,
+    "functions_types": 9,
+    "static_initializers": 2
+   },
+   "submissions": [
+    {
+     "issue": 81,
+     "by": "github-actions[bot]",
+     "measured": "2027-01-01",
+     "added": "2027-01-01",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 9,
+      "classes": 19,
+      "static_kb": 76,
+      "functions_types": 9,
+      "static_initializers": 2
+     },
+     "own": {
+      "script_files": 9,
+      "classes": 19,
+      "static_kb": 76,
+      "functions_types": 9,
+      "static_initializers": 2
+     },
+     "compile_ms": -7.9,
+     "world_load_ms": 2777.1
     }
    ]
   }

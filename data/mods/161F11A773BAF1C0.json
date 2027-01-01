@@ -1,0 +1,52 @@
+{
+ "guid": "161F11A773BAF1C0",
+ "name": "Zetros 1833 Bundeswehr",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.0",
+   "built_for": "1.9.0.42",
+   "status": "submitted",
+   "values": {
+    "script_files": 18,
+    "classes": 27,
+    "static_kb": 76,
+    "functions_types": 13,
+    "static_initializers": 1
+   },
+   "own": {
+    "script_files": 18,
+    "classes": 27,
+    "static_kb": 76,
+    "functions_types": 13,
+    "static_initializers": 1
+   },
+   "submissions": [
+    {
+     "issue": 81,
+     "by": "github-actions[bot]",
+     "measured": "2027-01-01",
+     "added": "2027-01-01",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 18,
+      "classes": 27,
+      "static_kb": 76,
+      "functions_types": 13,
+      "static_initializers": 1
+     },
+     "own": {
+      "script_files": 18,
+      "classes": 27,
+      "static_kb": 76,
+      "functions_types": 13,
+      "static_initializers": 1
+     },
+     "compile_ms": 35.3,
+     "world_load_ms": 2919.6
+    }
+   ]
+  }
+ ]
+}

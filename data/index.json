@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 66,
+  "submissions": 67,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -6747,7 +6747,7 @@
  },
  {
   "guid": "59673B6FBB95459F",
-  "name": "BetterTracers -ABANDONED-",
+  "name": "BetterTracers v4",
   "game_version": "1.9.0.42",
   "mod_version": "3.0.4",
   "built_for": "1.6.0.68",
@@ -6766,6 +6766,30 @@
    "static_kb": 27,
    "functions_types": 2,
    "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "59673B6FBB95459F",
+  "name": "BetterTracers v4",
+  "game_version": "1.9.0.42",
+  "mod_version": "3.0.5",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 9,
+   "classes": 19,
+   "static_kb": 76,
+   "functions_types": 9,
+   "static_initializers": 2
+  },
+  "own": {
+   "script_files": 9,
+   "classes": 19,
+   "static_kb": 76,
+   "functions_types": 9,
+   "static_initializers": 2
   },
   "ci": true
  },
@@ -12243,6 +12267,30 @@
    "static_kb": 1109,
    "functions_types": 248,
    "static_initializers": 20
+  },
+  "ci": true
+ },
+ {
+  "guid": "6A89697B0864AC36",
+  "name": "Deko Hacking",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.69",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 108,
+   "classes": 331,
+   "static_kb": 1159,
+   "functions_types": 259,
+   "static_initializers": 21
+  },
+  "own": {
+   "script_files": 108,
+   "classes": 331,
+   "static_kb": 1159,
+   "functions_types": 259,
+   "static_initializers": 21
   },
   "ci": true
  },
@@ -24665,6 +24713,30 @@
   "ci": true
  },
  {
+  "guid": "59BA048FA618471A",
+  "name": "Shrapnel 2.1",
+  "game_version": "1.9.0.42",
+  "mod_version": "2.1.7",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "own": {
+   "script_files": 0,
+   "classes": 0,
+   "static_kb": 0,
+   "functions_types": 0,
+   "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
   "guid": "688719AD953F7AD6",
   "name": "SHS Modular Framework",
   "game_version": "1.9.0.42",
@@ -28853,6 +28925,30 @@
    "static_kb": 2,
    "functions_types": 1,
    "static_initializers": 0
+  },
+  "ci": true
+ },
+ {
+  "guid": "161F11A773BAF1C0",
+  "name": "Zetros 1833 Bundeswehr",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.0",
+  "built_for": "1.9.0.42",
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 18,
+   "classes": 27,
+   "static_kb": 76,
+   "functions_types": 13,
+   "static_initializers": 1
+  },
+  "own": {
+   "script_files": 18,
+   "classes": 27,
+   "static_kb": 76,
+   "functions_types": 13,
+   "static_initializers": 1
   },
   "ci": true
  },
