@@ -1,0 +1,59 @@
+{
+ "guid": "3D259A38B7C14E39",
+ "name": "dco_aiattr_fix",
+ "entries": [
+  {
+   "game_version": "1.9.0.42",
+   "mod_version": "1.0.3",
+   "built_for": "unknown",
+   "needs": [
+    {
+     "guid": "5EDAAE0D3CC60D6B",
+     "name": "DCO_AI Reforger",
+     "version": "0.4.149"
+    }
+   ],
+   "status": "submitted",
+   "values": {
+    "script_files": 406,
+    "classes": 2254,
+    "static_kb": 8882,
+    "functions_types": 1611,
+    "static_initializers": -4
+   },
+   "own": {
+    "script_files": 1,
+    "classes": 1,
+    "static_kb": 4,
+    "functions_types": 0,
+    "static_initializers": 0
+   },
+   "submissions": [
+    {
+     "issue": 82,
+     "by": "github-actions[bot]",
+     "measured": "2027-01-02",
+     "added": "2027-01-02",
+     "platform": "linux",
+     "muninn": "0.11.28",
+     "values": {
+      "script_files": 406,
+      "classes": 2254,
+      "static_kb": 8882,
+      "functions_types": 1611,
+      "static_initializers": -4
+     },
+     "own": {
+      "script_files": 1,
+      "classes": 1,
+      "static_kb": 4,
+      "functions_types": 0,
+      "static_initializers": 0
+     },
+     "compile_ms": 487.4,
+     "world_load_ms": 2285.4
+    }
+   ]
+  }
+ ]
+}

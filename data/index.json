@@ -4,7 +4,7 @@
   "name": "Arma Reforger (no mods)",
   "game_version": "1.9.0.42",
   "status": "confirmed",
-  "submissions": 67,
+  "submissions": 68,
   "values": {
    "script_files": 5779,
    "classes": 11215,
@@ -11008,6 +11008,57 @@
   "ci": true
  },
  {
+  "guid": "6A935A70063F13E8",
+  "name": "COE2 x Deko Hacking",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.23",
+  "built_for": "1.9.0.42",
+  "needs": [
+   {
+    "guid": "5ED61DC0AFE17E8E",
+    "name": "Kex Scenario Core",
+    "version": "0.4.45"
+   },
+   {
+    "guid": "60926835F4A7B0CA",
+    "name": "COE2",
+    "version": "2.3.6"
+   },
+   {
+    "guid": "65AD7C249E4ECDFB",
+    "name": "ACE Captives Dev",
+    "version": "1.5.44"
+   },
+   {
+    "guid": "65AD7D0D9941A380",
+    "name": "ACE Core Dev",
+    "version": "1.5.45"
+   },
+   {
+    "guid": "6A89697B0864AC36",
+    "name": "Deko Hacking",
+    "version": "1.0.70"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 452,
+   "classes": 958,
+   "static_kb": 2353,
+   "functions_types": 518,
+   "static_initializers": 45
+  },
+  "own": {
+   "script_files": 25,
+   "classes": 111,
+   "static_kb": 360,
+   "functions_types": 88,
+   "static_initializers": 2
+  },
+  "ci": true
+ },
+ {
   "guid": "68FCF11534562F2E",
   "name": "Competent AI driving",
   "game_version": "1.9.0.42",
@@ -11734,6 +11785,37 @@
    "static_kb": 9055,
    "functions_types": 1624,
    "static_initializers": -4
+  },
+  "ci": true
+ },
+ {
+  "guid": "3D259A38B7C14E39",
+  "name": "dco_aiattr_fix",
+  "game_version": "1.9.0.42",
+  "mod_version": "1.0.3",
+  "built_for": "unknown",
+  "needs": [
+   {
+    "guid": "5EDAAE0D3CC60D6B",
+    "name": "DCO_AI Reforger",
+    "version": "0.4.149"
+   }
+  ],
+  "status": "submitted",
+  "submissions": 1,
+  "values": {
+   "script_files": 406,
+   "classes": 2254,
+   "static_kb": 8882,
+   "functions_types": 1611,
+   "static_initializers": -4
+  },
+  "own": {
+   "script_files": 1,
+   "classes": 1,
+   "static_kb": 4,
+   "functions_types": 0,
+   "static_initializers": 0
   },
   "ci": true
  },
